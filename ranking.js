@@ -4,7 +4,6 @@
 // requisição cruzada no navegador do visitante. A busca tenta de novo
 // em falha passageira, em vez de desistir na primeira tentativa.
 (function () {
-  var medal = ['🥇', '🥈', '🥉'];
   var logo = (window.MV_ASSETS && window.MV_ASSETS.logo) || '';
   function esc(s) {
     return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
@@ -19,12 +18,11 @@
   }
   function pos(e) {
     var p = num(e.position);
-    // Computador: só o número da colocação, premium (sem ícone de medalha).
-    // Celular: como estava (medalha do pódio). O CSS alterna pela largura.
-    return '<span class="rank-pos-num">' + (p ? p + 'º' : '—') + '</span>' +
-      '<span class="rank-pos-medal">' + (medal[p - 1] || (p ? p + 'º' : '—')) + '</span>';
+    // Mesmo padrão no computador e no celular: só o número da colocação,
+    // premium, sem ícone de medalha.
+    return '<span class="rank-pos-num">' + (p ? p + 'º' : '—') + '</span>';
   }
-  // Medalhas conquistadas (só computador, via CSS): até 7 brasões de maior
+  // Medalhas conquistadas: até 7 brasões de maior
   // pontuação no espaço central; a contagem real total fica no final da
   // linha (rank-ach / coluna Conquistas). Miniaturas moram no próprio site
   // (medalhas.js, carregado só em tela larga).
@@ -100,11 +98,21 @@
   var lastData = null;
   var renderOrig = render;
   render = function (d) { lastData = d; renderOrig(d); };
-  if (window.matchMedia && window.matchMedia('(min-width:901px)').matches && !window.MV_MEDALHAS) {
-    var sc = document.createElement('script');
-    sc.src = 'medalhas.js?v=20261217-1';
-    sc.onload = function () { if (lastData) renderOrig(lastData); };
-    document.head.appendChild(sc);
-  }
+  // Miniaturas das medalhas: carrega em qualquer largura (computador e
+  // celular no mesmo padrão), só quando algum piloto tiver medalha.
+  var medalhasPedidas = false;
+  var renderComMedalhas = render;
+  render = function (d) {
+    renderComMedalhas(d);
+    var temMedalha = d && Array.isArray(d.entries) &&
+      d.entries.some(function (e) { return Array.isArray(e.medals) && e.medals.length; });
+    if (temMedalha && !window.MV_MEDALHAS && !medalhasPedidas) {
+      medalhasPedidas = true;
+      var sc = document.createElement('script');
+      sc.src = 'medalhas.js?v=20261217-1';
+      sc.onload = function () { if (lastData) renderOrig(lastData); };
+      document.head.appendChild(sc);
+    }
+  };
   carregar(1);
 })();
