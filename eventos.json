@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-17T00:53:32.984Z",
+ "updatedAt": "2026-12-17T06:11:19.070Z",
  "source": "https://motovoz.com.br/api/public-places",
  "count": 237,
  "stats": {
-  "totalPlaces": 1903,
+  "totalPlaces": 2073,
   "totalEvents": 237,
   "categories": {
    "Mirante": 86,
-   "Ponto de visitação": 446,
+   "Ponto de visitação": 550,
    "Praia": 204,
    "Cachoeira": 155,
    "Evento": 237,
-   "Motoclube": 729,
+   "Motoclube": 795,
    "Monumento Biker": 46
   }
  },
