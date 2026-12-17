@@ -119,10 +119,12 @@ footer{border-top:1px solid #26221c;padding:36px 0 24px;background:#0a0a0b}
 .cal-dots i{width:7px;height:7px;border-radius:50%;display:block}
 .cal .ev-chip{margin-top:16px}
 .ev-list-title{font-size:24px;margin-bottom:18px}
-.ev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.ev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
 .ev-card{background:linear-gradient(180deg,#151311,#100f0e);border:1px solid #2a251d;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
 .ev-card:hover{border-color:#ff7a00}
-.ev-card img{width:100%;aspect-ratio:1;object-fit:cover}
+.ev-photo{margin:0;overflow:hidden;background:#0d0b09;border-bottom:1px solid #2a251d}
+.ev-photo img{width:100%;aspect-ratio:1;object-fit:cover;display:block;transition:transform .35s ease}
+.ev-card:hover .ev-photo img{transform:scale(1.04)}
 .ev-body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
 .ev-meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px;font-weight:800}
 .ev-badge{background:#ff7a00;color:#fff;border-radius:999px;padding:3px 10px;font-size:11px;letter-spacing:.06em}
