@@ -87,6 +87,7 @@
     var holidays = holidaysOf(y);
     list.forEach(function (ev) { eventDays(ev).forEach(function (d) { (byDay[d] = byDay[d] || []).push(ev); }); });
     var monthName = new Intl.DateTimeFormat('pt-BR', { month: 'long', year: 'numeric' }).format(first);
+    monthName = monthName.charAt(0).toUpperCase() + monthName.slice(1);
     var cells = '';
     for (var i = 0; i < startPad; i++) cells += '<span class="cal-cell empty"></span>';
     for (var d = 1; d <= daysInMonth; d++) {
