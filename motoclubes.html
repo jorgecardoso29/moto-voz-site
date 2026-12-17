@@ -2,12 +2,79 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Para Motoclubes — Moto Voz</title><meta name="description" content="Seu motoclube no mapa do Moto Voz, de graça, com check-in e divulgação.">
 <meta name="theme-color" content="#070708"><link rel="icon" data-asset="logo">
-<link rel="stylesheet" href="style.css?v=20261217-8"></head><body>
+<link rel="stylesheet" href="style.css?v=20261217-11"></head><body>
 <header class="top"><a class="brand" href="index.html"><img data-asset="logo" alt="Moto Voz"><span>MOTO<b>VOZ</b></span></a>
 <nav class="nav" id="nav"><a href="index.html" class="">Início</a><a href="aplicativo.html" class="">O Aplicativo</a><a href="eventos.html" class="">Calendário</a><a href="passaporte.html" class="">Passaporte</a><a href="conquistas.html">Conquistas</a><a href="motoclubes.html" class="on">Motoclubes</a><a href="restaurantes.html" class="">Restaurantes</a><a href="ranking.html" class="">Ranking</a><a href="faq.html" class="">FAQ</a></nav>
 <a class="btn small" href="https://motovoz.com.br">Abrir o app</a>
 <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><i></i><i></i><i></i></button></header>
-<main><section class="hero"><div class="wrap hero-grid"><div><span class="kick">Para Motoclubes</span><h1>Seu motoclube no mapa, <em>de graça</em>.</h1><p class="lead">Motoclubes entram no Moto Voz sem custo: presença no mapa, check-in dos visitantes e divulgação dos seus eventos.</p><div class="actions"><a class="btn" href="https://motovoz.com.br">Abrir o Moto Voz</a><a class="btn ghost" href="aplicativo.html">Conhecer as funções</a></div></div></div></section><section class="sec"><div class="wrap"><span class="kick">Por que entrar</span><h2>Quem roda, encontra vocês</h2><p class="sub">O piloto procura destino, vê o motoclube no mapa, traça a rota e chega.</p><div class="grid"><article class="card"><span class="ico">🗺️</span><h3>No mapa</h3><p>Foto, nome e localização na frente de quem está rodando pela região. O @ do Instagram de vocês na descrição vira link clicável direto para o perfil.</p></article><article class="card"><span class="ico">📅</span><h3>Eventos divulgados</h3><p>Aniversário e encontro no calendário e no mapa enquanto acontecem.</p></article><article class="card"><span class="ico">📍</span><h3>Check-in</h3><p>Ao chegar e parar, o piloto confirma a visita com um toque e leva os pontos no Passaporte — presença de verdade, não só passar na frente.</p></article><article class="card"><span class="ico">🏍️</span><h3>Grupos chegando</h3><p>Salas de passeio traçam rota direto para a sede de vocês.</p></article></div></div></section><section class="cta"><div class="wrap"><h2>Quer o seu motoclube no mapa?</h2><p>Parceiros e motoclubes: escrevam para <a href="mailto:app.motovoz@gmail.com?subject=Parceria%20Motoclube%20no%20Moto%20Voz">app.motovoz@gmail.com</a> e a gente coloca vocês no mapa.</p><a class="btn big" href="mailto:app.motovoz@gmail.com?subject=Parceria%20Motoclube%20no%20Moto%20Voz">Enviar e-mail</a> <a class="btn big ghost" href="https://motovoz.com.br">Abrir o Moto Voz</a></div></section></main>
+<main><section class="hero"><div class="wrap hero-grid"><div><span class="kick">Para Motoclubes</span><h1>Sua sede no mapa, <em>pilotos chegando</em>.</h1><p class="lead">Cadastre a sede do seu motoclube no Moto Voz, de graça: quem roda pela região encontra vocês no mapa, traça a rota até a porta, confirma a visita com check-in no Passaporte e abre o Instagram de vocês com um toque. É só preencher o formulário abaixo — aprovado o cadastro, a sede entra no mapa.</p><div class="actions"><a class="btn" href="#cadastrar">Cadastrar a sede agora</a></div></div></div></section>
+<section class="sec" id="cadastrar"><div class="wrap"><span class="kick">Cadastro gratuito</span><h2>Cadastre a sede do seu motoclube</h2><p class="sub">Preencha abaixo: o cadastro chega para revisão e, aprovado, a sede entra no mapa do Moto Voz com foto, endereço e Instagram. O contato do responsável não é publicado.</p>
+<form class="club-form" id="clubForm" novalidate>
+<div class="row"><label>Nome do motoclube *<input name="name" maxlength="80" required placeholder="Ex.: Motoclube Estradeiros"></label>
+<label>Instagram da sede<input name="instagram" maxlength="40" placeholder="@seumotoclube"></label></div>
+<div class="row3"><label>Cidade *<input name="city" maxlength="60" required placeholder="Ex.: Rio de Janeiro"></label>
+<label>Estado (UF) *<select name="uf" required><option value="">Escolha</option></select></label></div>
+<label>Endereço completo da sede *<small>Rua, número, bairro e CEP se tiver — é o que posiciona a sede no mapa.</small><input name="address" maxlength="180" required placeholder="Ex.: Rua das Motos, 123 — Centro"></label>
+<div class="row"><label>Site ou página (se houver)<input name="site" maxlength="160" inputmode="url" placeholder="https://..."></label>
+<label>Foto ou brasão da sede *<small>A imagem é cortada em quadrado automaticamente.</small><span class="club-photo"><input name="photo" type="file" accept="image/*" required><img id="clubPreview" alt="Prévia da foto da sede" hidden></span></label></div>
+<label>Como é a sede *<small>Dias e horários de encontro, e o que o motociclista visitante encontra (bar, oficina, área de descanso...).</small><textarea name="description" maxlength="700" required placeholder="Ex.: Encontro toda sexta a partir das 19h. Sede com bar, churrasqueira e espaço para receber grupos em viagem."></textarea></label>
+<div class="row"><label>Nome do responsável *<input name="responsible" maxlength="80" required autocomplete="name"></label>
+<label>Telefone / WhatsApp com DDD *<input name="phone" maxlength="20" required inputmode="tel" autocomplete="tel" placeholder="(21) 99999-9999"></label></div>
+<label>E-mail do responsável *<small>Só para conferência do cadastro. Não é publicado.</small><input name="email" type="email" maxlength="120" required autocomplete="email"></label>
+<label class="club-honey">Empresa<input name="empresa" tabindex="-1" autocomplete="off"></label>
+<label class="club-accept"><input name="accept" type="checkbox" required><span>Declaro que as informações são verdadeiras, que represento este motoclube e que a foto enviada pode ser publicada no Moto Voz.</span></label>
+<button class="btn big" type="submit" id="clubSubmit">Enviar cadastro da sede</button>
+<div class="club-msg" id="clubMsg" hidden role="status"></div>
+</form>
+<p class="sub" style="margin-top:22px">Prefere falar antes? Escreva para <a href="mailto:app.motovoz@gmail.com?subject=Parceria%20Motoclube%20no%20Moto%20Voz">app.motovoz@gmail.com</a>.</p>
+</div></section>
+<script>
+(function(){
+var ufs=['AC','AL','AP','AM','BA','CE','DF','ES','GO','MA','MT','MS','MG','PA','PB','PR','PE','PI','RJ','RN','RS','RO','RR','SC','SP','SE','TO'];
+var sel=document.querySelector('select[name=uf]'); ufs.forEach(function(u){var o=document.createElement('option');o.value=u;o.textContent=u;sel.appendChild(o);});
+var form=document.getElementById('clubForm'),msg=document.getElementById('clubMsg'),btn=document.getElementById('clubSubmit'),preview=document.getElementById('clubPreview'),photoData='';
+function show(text,ok){msg.hidden=false;msg.className='club-msg '+(ok?'ok':'err');msg.textContent=text;msg.scrollIntoView({behavior:'smooth',block:'center'});}
+form.photo.addEventListener('change',function(){
+  var file=form.photo.files[0]; photoData=''; preview.hidden=true;
+  if(!file)return;
+  var img=new Image(),url=URL.createObjectURL(file);
+  img.onload=function(){
+    var side=Math.min(img.width,img.height),size=Math.min(720,side),c=document.createElement('canvas');
+    c.width=size;c.height=size;
+    c.getContext('2d').drawImage(img,(img.width-side)/2,(img.height-side)/2,side,side,0,0,size,size);
+    URL.revokeObjectURL(url);
+    var q=0.85; photoData=c.toDataURL('image/jpeg',q);
+    while(photoData.length>460000&&q>0.4){q-=0.1;photoData=c.toDataURL('image/jpeg',q);}
+    preview.src=photoData; preview.hidden=false;
+  };
+  img.onerror=function(){show('Não consegui ler essa imagem. Tente outra foto.',false);};
+  img.src=url;
+});
+form.addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var d={name:form.name.value.trim(),instagram:form.instagram.value.trim(),city:form.city.value.trim(),uf:form.uf.value,
+    address:form.address.value.trim(),site:form.site.value.trim(),description:form.description.value.trim(),
+    responsible:form.responsible.value.trim(),phone:form.phone.value.trim(),email:form.email.value.trim(),
+    empresa:form.empresa.value,accept:form.accept.checked,image:photoData};
+  if(d.name.length<3)return show('Informe o nome do motoclube.',false);
+  if(!d.city||!d.uf)return show('Informe a cidade e o estado (UF) da sede.',false);
+  if(d.address.length<8)return show('Informe o endereço completo da sede (rua, número e bairro).',false);
+  if(d.description.length<10)return show('Conte um pouco da sede: dias de encontro e o que o visitante encontra.',false);
+  if(d.responsible.length<3)return show('Informe o nome do responsável pelo cadastro.',false);
+  if(d.phone.replace(/\D/g,'').length<10)return show('Informe um telefone/WhatsApp válido com DDD.',false);
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email))return show('Informe um e-mail válido do responsável.',false);
+  if(!d.image)return show('Envie a foto ou o brasão da sede.',false);
+  if(!d.accept)return show('Confirme a declaração no final do formulário.',false);
+  btn.disabled=true;btn.textContent='Enviando…';
+  fetch('https://motovoz.com.br/api/motoclube-cadastro',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+    .then(function(r){return r.json().catch(function(){return{};}).then(function(j){if(!r.ok)throw new Error(j.error||'Não foi possível enviar agora. Tente de novo em instantes.');});})
+    .then(function(){form.reset();preview.hidden=true;photoData='';show('Cadastro recebido! 🏍️ Ele passa por uma revisão rápida e, aprovado, a sede entra no mapa do Moto Voz. Obrigado por fortalecer a estrada.',true);})
+    .catch(function(e){show(e.message,false);})
+    .finally(function(){btn.disabled=false;btn.textContent='Enviar cadastro da sede';});
+});
+})();
+</script>
+</main>
 <footer><div class="wrap foot"><img data-asset="logo" alt="Moto Voz"><div><b>MOTO VOZ</b><p>Voz em grupo e localização ao vivo para quem roda junto.</p></div>
 <nav><a href="index.html" class="">Início</a><a href="aplicativo.html" class="">O Aplicativo</a><a href="eventos.html" class="">Calendário</a><a href="passaporte.html" class="">Passaporte</a><a href="conquistas.html">Conquistas</a><a href="motoclubes.html" class="on">Motoclubes</a><a href="restaurantes.html" class="">Restaurantes</a><a href="ranking.html" class="">Ranking</a><a href="faq.html" class="">FAQ</a><a href="baixar.html">Baixar / Acessar</a></nav></div>
 <div class="wrap copy">© 2026 Moto Voz · motovoz.com.br · Contato: <a href="mailto:app.motovoz@gmail.com">app.motovoz@gmail.com</a></div></footer>
