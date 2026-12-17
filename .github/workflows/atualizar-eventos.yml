@@ -33,12 +33,12 @@ jobs:
         run: node scripts/atualizar-eventos.mjs
       - name: Commitar se mudou
         run: |
-          if git diff --quiet -- eventos.json ranking.json; then
-            echo "Sem mudanças nos eventos e no ranking."
+          git add -A eventos.json ranking.json banners
+          if git diff --cached --quiet; then
+            echo "Sem mudanças nos eventos, banners e no ranking."
             exit 0
           fi
           git config user.name "Moto Voz Site"
           git config user.email "actions@github.com"
-          git add eventos.json ranking.json
-          git commit -m "Eventos, números e ranking atualizados do aplicativo"
+          git commit -m "Eventos, banners, números e ranking atualizados do aplicativo"
           git push
