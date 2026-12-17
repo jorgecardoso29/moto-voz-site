@@ -173,3 +173,8 @@ button.brasao{font:inherit;color:inherit;cursor:pointer;text-align:center}
 .rank-table th{font-size:12px;letter-spacing:1px;text-transform:uppercase;opacity:.65}
 .rank-table td:nth-child(4){font-weight:900;color:#ff8c1a}
 .rank-table tr.podio td{background:rgba(255,140,26,.08);font-weight:700}
+
+.rank-photo{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:0 0 46px;border:2px solid rgba(255,140,26,.65);background:#1b1b20}
+.rank-pilot{display:inline-flex;align-items:center;gap:10px}
+.rank-table .rank-photo{width:40px;height:40px;flex-basis:40px}
+@media(max-width:560px){.rank-row{gap:9px;padding:10px 12px}.rank-photo{width:40px;height:40px;flex-basis:40px}.rank-pos{min-width:30px}.rank-ach{min-width:0}}

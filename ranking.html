@@ -1,13 +1,13 @@
 <!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ranking — Moto Voz</title><meta name="description" content="Ranking semanal dos pilotos do Moto Voz: nome, estado, pontuação e conquistas.">
+<title>Ranking — Moto Voz</title><meta name="description" content="Ranking semanal dos pilotos do Moto Voz: foto, nome, estado, pontuação e conquistas.">
 <meta name="theme-color" content="#070708"><link rel="icon" data-asset="logo">
 <link rel="stylesheet" href="style.css"></head><body>
 <header class="top"><a class="brand" href="index.html"><img data-asset="logo" alt="Moto Voz"><span>MOTO<b>VOZ</b></span></a>
 <nav class="nav" id="nav"><a href="index.html" class="">Início</a><a href="aplicativo.html" class="">O Aplicativo</a><a href="eventos.html" class="">Eventos</a><a href="passaporte.html" class="">Passaporte</a><a href="conquistas.html">Conquistas</a><a href="motoclubes.html" class="">Motoclubes</a><a href="restaurantes.html" class="">Restaurantes</a><a href="ranking.html" class="on">Ranking</a><a href="faq.html" class="">FAQ</a></nav>
 <a class="btn small" href="https://motovoz.com.br">Abrir o app</a>
 <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><i></i><i></i><i></i></button></header>
-<main><section class="hero"><div class="wrap"><span class="kick">🏆 Ranking</span><h1>Quem mais rodou, <em>no topo</em>.</h1><p class="lead">Nome, estado, pontuação e conquistas dos pilotos que aceitaram participar pelo Passaporte do aplicativo. Nada além disso é publicado.</p><p class="sub" id="rankWeek">Atualizado semanalmente</p><div id="rankFull" class="rank-list"><p class="sub">Carregando ranking…</p></div><div class="actions"><a class="btn" href="https://motovoz.com.br">Abrir o Moto Voz e participar</a></div></div></section></main>
+<main><section class="hero"><div class="wrap"><span class="kick">🏆 Ranking</span><h1>Quem mais rodou, <em>no topo</em>.</h1><p class="lead">Foto do Passaporte (ou a logo do Moto Voz), nome, estado, pontuação e conquistas dos pilotos que aceitaram participar pelo aplicativo. Nada além disso é publicado.</p><p class="sub" id="rankWeek">Atualizado semanalmente</p><div id="rankFull" class="rank-list"><p class="sub">Carregando ranking…</p></div><div class="actions"><a class="btn" href="https://motovoz.com.br">Abrir o Moto Voz e participar</a></div></div></section></main>
 <footer><div class="wrap foot"><img data-asset="logo" alt="Moto Voz"><div><b>MOTO VOZ</b><p>Voz em grupo e localização ao vivo para quem roda junto.</p></div>
 <nav><a href="index.html" class="">Início</a><a href="aplicativo.html" class="">O Aplicativo</a><a href="eventos.html" class="">Eventos</a><a href="passaporte.html" class="">Passaporte</a><a href="conquistas.html">Conquistas</a><a href="motoclubes.html" class="">Motoclubes</a><a href="restaurantes.html" class="">Restaurantes</a><a href="ranking.html" class="on">Ranking</a><a href="faq.html" class="">FAQ</a><a href="baixar.html">Baixar / Acessar</a></nav></div>
 <div class="wrap copy">© 2026 Moto Voz · motovoz.com.br · Contato: <a href="mailto:app.motovoz@gmail.com">app.motovoz@gmail.com</a></div></footer>
@@ -15,6 +15,8 @@
 <script>
 (async () => {
   const medal = ['🥇','🥈','🥉'];
+  const logo = (window.MV_ASSETS && window.MV_ASSETS.logo) || '';
+  const photo = e => '<img class="rank-photo" alt="" loading="lazy" src="' + ((typeof e.photo === 'string' && e.photo.startsWith('data:image/jpeg;base64,')) ? e.photo : logo) + '">';
   try {
     const r = await fetch('https://motovoz.com.br/api/ranking');
     const d = await r.json();
@@ -23,7 +25,7 @@
     const top5 = document.getElementById('rankTop5');
     if (top5) {
       top5.innerHTML = d.entries.length ? d.entries.slice(0,5).map(e =>
-        '<div class="rank-row"><span class="rank-pos">' + (medal[e.position-1] || e.position + 'º') + '</span>' +
+        '<div class="rank-row"><span class="rank-pos">' + (medal[e.position-1] || e.position + 'º') + '</span>' + photo(e) +
         '<span class="rank-name">' + e.name.replace(/</g,'&lt;') + ' <small>(' + e.uf + ')</small></span>' +
         '<span class="rank-pts">' + fmt(e.points) + ' pts</span><span class="rank-ach">🏅 ' + e.achievements + '</span></div>').join('')
         : '<p class="sub">O ranking está começando — aceite participar no Passaporte do app e seja o primeiro.</p>';
@@ -33,8 +35,8 @@
     if (full) {
       full.innerHTML = d.entries.length ? '<table class="rank-table"><thead><tr><th>#</th><th>Piloto</th><th>Estado</th><th>Pontuação</th><th>Conquistas</th></tr></thead><tbody>' +
         d.entries.map(e => '<tr class="' + (e.position <= 3 ? 'podio' : '') + '"><td>' + (medal[e.position-1] || e.position) + '</td><td>' +
-          e.name.replace(/</g,'&lt;') + '</td><td>' + e.uf + '</td><td>' + fmt(e.points) + '</td><td>🏅 ' + e.achievements + '</td></tr>').join('') + '</tbody></table>'
-        : '<p class="sub">Ainda ninguém no ranking. Abra o Moto Voz, vá ao Passaporte e aceite participar — só nome, estado, pontuação e conquistas.</p>';
+          '<span class="rank-pilot">' + photo(e) + e.name.replace(/</g,'&lt;') + '</span></td><td>' + e.uf + '</td><td>' + fmt(e.points) + '</td><td>🏅 ' + e.achievements + '</td></tr>').join('') + '</tbody></table>'
+        : '<p class="sub">Ainda ninguém no ranking. Abra o Moto Voz, vá ao Passaporte e aceite participar — nome, estado, foto do Passaporte (ou a logo), pontuação e conquistas.</p>';
       const w = document.getElementById('rankWeek'); if (w && week) w.textContent = 'Semana de ' + week + ' · a lista é atualizada semanalmente';
     }
   } catch (e) {
