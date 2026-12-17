@@ -68,7 +68,7 @@ const events = (data.places || [])
     id: p.id,
     name: p.name,
     description: String(p.description || '').slice(0, 600),
-    branch: ['moto', 'carros', 'rock', 'feiras'].includes(p.eventBranch) ? p.eventBranch : 'moto',
+    branch: ['moto', 'carros', 'rock', 'feiras', 'comida', 'solidario', 'religiao'].includes(p.eventBranch) ? p.eventBranch : 'moto',
     startAt: p.eventStartAt,
     endAt: p.eventEndAt,
     lat: p.lat,

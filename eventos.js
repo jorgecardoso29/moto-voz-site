@@ -3,12 +3,18 @@
 (function () {
   var root = document.getElementById('calendario-eventos');
   if (!root) return;
+  // 7 temas do Moto Voz (ids antigos preservados no aplicativo).
   var BRANCH = {
-    moto: { label: 'Moto', color: '#f5b921' },
-    carros: { label: 'Carros antigos', color: '#ff3b30' },
-    rock: { label: 'Rock ao vivo', color: '#e8e8e8' },
-    feiras: { label: 'Feiras e festas', color: '#ff5fa2' }
+    moto: { label: 'Moto', color: '#ffd43b', desc: 'Encontros, aniversários de motoclube e passeios' },
+    carros: { label: 'Carro', color: '#2f7bff', desc: 'Carros antigos, clássicos e encontros automotivos' },
+    rock: { label: 'Show e Festival', color: '#111111', outline: '#ffffff', desc: 'Música ao vivo, shows e festivais' },
+    feiras: { label: 'Feiras e Festa Locais', color: '#9b5cff', desc: 'Feiras, festas da cidade e quermesses' },
+    comida: { label: 'Comida de Rua', color: '#35c759', desc: 'Food trucks e festivais gastronômicos' },
+    solidario: { label: 'Solidário', color: '#ff2b2b', desc: 'Ações sociais, arrecadações e doações' },
+    religiao: { label: 'Religião e Fé', color: '#ffffff', outline: '#111111', desc: 'Festas de padroeiro, procissões e motarias' }
   };
+  function branchOf(ev) { return BRANCH[ev.branch] ? ev.branch : 'moto'; }
+  function starHtml(b) { var shadow = b.outline ? 'text-shadow:-1px -1px 0 ' + b.outline + ',1px -1px 0 ' + b.outline + ',-1px 1px 0 ' + b.outline + ',1px 1px 0 ' + b.outline + ';' : ''; return '<span style="color:' + b.color + ';' + shadow + '">★</span> '; }
   var TZ = 'America/Sao_Paulo';
   var events = [], branch = 'todos', uf = 'todos', cursor = null, selectedDay = null;
 
@@ -34,7 +40,7 @@
   }
   function filtered() {
     return events.filter(function (ev) {
-      return (branch === 'todos' || ev.branch === branch) && (uf === 'todos' || ev.uf === uf);
+      return (branch === 'todos' || branchOf(ev) === branch) && (uf === 'todos' || ev.uf === uf);
     });
   }
   function eventDays(ev) {
@@ -63,7 +69,7 @@
       var key = y + '-' + String(m + 1).padStart(2, '0') + '-' + String(d).padStart(2, '0');
       var evs = byDay[key] || [];
       var dots = evs.slice(0, 4).map(function (ev) {
-        return '<i style="background:' + BRANCH[ev.branch].color + '"></i>'; }).join('');
+        var bb = BRANCH[branchOf(ev)]; return '<i style="background:' + bb.color + (bb.outline ? ';box-shadow:0 0 0 1px ' + bb.outline : '') + '"></i>'; }).join('');
       cells += '<button type="button" class="cal-cell' + (key === dayKey(now) ? ' today' : '')
         + (key === selectedDay ? ' sel' : '') + (evs.length ? ' has' : '') + '" data-day="' + key + '">'
         + '<b>' + d + '</b><span class="cal-dots">' + dots + '</span></button>';
@@ -71,16 +77,16 @@
 
     var ufs = Array.from(new Set(events.map(function (e) { return e.uf; }).filter(Boolean))).sort();
     var chips = ['todos'].concat(Object.keys(BRANCH)).map(function (b) {
-      var n = b === 'todos' ? events.length : events.filter(function (e) { return e.branch === b; }).length;
-      return '<button type="button" class="ev-chip' + (branch === b ? ' on' : '') + '" data-branch="' + b + '">'
-        + (b === 'todos' ? 'Todos' : BRANCH[b].label) + ' · ' + n + '</button>';
+      var n = b === 'todos' ? events.length : events.filter(function (e) { return branchOf(e) === b; }).length;
+      return '<button type="button" class="ev-chip' + (branch === b ? ' on' : '') + '" data-branch="' + b + '" title="' + esc(b === 'todos' ? 'Todos os temas de evento' : BRANCH[b].label + ' — ' + BRANCH[b].desc) + '">'
+        + (b === 'todos' ? 'Todos' : starHtml(BRANCH[b]) + BRANCH[b].label) + ' · ' + n + '</button>';
     }).join('');
 
     var cards = upcoming.slice(0, 60).map(function (ev) {
-      var b = BRANCH[ev.branch];
+      var b = BRANCH[branchOf(ev)];
       return '<article class="ev-card">'
         + (ev.imageUrl ? '<img loading="lazy" src="' + esc(ev.imageUrl) + '" alt="">' : '')
-        + '<div class="ev-body"><div class="ev-meta"><span class="ev-branch" style="color:' + b.color + '">● ' + b.label + '</span>'
+        + '<div class="ev-body"><div class="ev-meta"><span class="ev-branch">' + starHtml(b) + b.label + '</span>'
         + badge(ev) + (ev.uf ? '<span class="ev-uf">' + esc(ev.uf) + '</span>' : '') + '</div>'
         + '<h3>' + esc(ev.name) + '</h3>'
         + '<p class="ev-when">📅 ' + fmtDate(ev.startAt) + ' · ' + fmtTime(ev.startAt)
@@ -92,6 +98,7 @@
 
     root.innerHTML =
       '<div class="ev-filters">' + chips
+      + '<p class="sub" style="flex-basis:100%;margin:2px 0 0">' + (branch === 'todos' ? 'Moto, Carro, Show e Festival, Feiras e Festa Locais, Comida de Rua, Solidário e Religião e Fé — toque num tema para filtrar.' : '<b>' + BRANCH[branch].label + ':</b> ' + BRANCH[branch].desc + '.') + '</p>'
       + '<select id="ev-uf" aria-label="Filtrar por estado"><option value="todos">Todos os estados</option>'
       + ufs.map(function (u) { return '<option value="' + u + '"' + (uf === u ? ' selected' : '') + '>' + u + '</option>'; }).join('')
       + '</select></div>'
