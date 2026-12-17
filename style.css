@@ -410,3 +410,15 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
 /* Motoclubes: convite sem botão, formulário logo abaixo */
 .hero-club{padding-bottom:8px}
 .hero-club .lead{margin-bottom:0}
+
+/* Motoclubes: motociclista sem fundo ocupando o lado direito da abertura */
+.hero-club{padding:52px 0 24px}
+.hero-club .hero-grid{grid-template-columns:1.02fr .98fr;gap:28px}
+.club-art{position:relative;display:flex;justify-content:center;align-items:center;min-width:0}
+.club-art::before{content:"";position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,122,0,.28),rgba(255,122,0,.08) 46%,transparent 70%);filter:blur(6px)}
+.club-art img{position:relative;width:min(560px,100%);height:auto;filter:drop-shadow(0 28px 42px rgba(0,0,0,.62)) drop-shadow(0 0 26px rgba(255,122,0,.16))}
+@media(max-width:900px){
+ .hero-club{padding:40px 0 10px}
+ .hero-club .hero-grid{grid-template-columns:1fr;gap:18px}
+ .club-art img{width:min(430px,100%)}
+}
