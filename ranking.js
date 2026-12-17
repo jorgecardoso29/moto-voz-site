@@ -1,7 +1,8 @@
-// Ranking do site: busca os usuários na API pública do aplicativo e
-// mostra o top 5 na inicial e a tabela completa na página de ranking.
-// A busca tenta de novo em falha de rede/servidor (o servidor pode
-// demorar a acordar), em vez de desistir na primeira tentativa.
+// Ranking do site: lê ranking.json do próprio site (atualizado de hora
+// em hora a partir da API pública do aplicativo) e mostra o top 5 na
+// inicial e a tabela completa na página de ranking. Mesma origem, sem
+// requisição cruzada no navegador do visitante. A busca tenta de novo
+// em falha passageira, em vez de desistir na primeira tentativa.
 (function () {
   var medal = ['🥇', '🥈', '🥉'];
   var logo = (window.MV_ASSETS && window.MV_ASSETS.logo) || '';
@@ -46,7 +47,7 @@
         : '<p class="sub">Ainda ninguém no ranking. Abra o Moto Voz, aceite o Ranking na entrada ou no Passaporte, preencha o Passaporte e participe — nome, estado, foto do Passaporte (ou a logo), pontuação e conquistas.</p>';
     }
     var w = document.getElementById('rankWeek');
-    if (w && week) w.textContent = 'Semana de ' + week + ' · atualizado semanalmente';
+    if (w && week) w.textContent = 'Semana de ' + week + ' · atualizado toda hora';
     // Foto que falhar ao carregar cai para a logo, sem quebrar a linha.
     document.querySelectorAll('.rank-photo').forEach(function (img) {
       img.addEventListener('error', function () { if (logo && img.src !== logo) img.src = logo; });
@@ -66,7 +67,7 @@
   function carregar(tentativa) {
     var ctrl = ('AbortController' in window) ? new AbortController() : null;
     var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 10000) : null;
-    fetch('https://motovoz.com.br/api/ranking', {
+    fetch('ranking.json', {
       cache: 'no-store',
       signal: ctrl ? ctrl.signal : undefined
     }).then(function (r) {

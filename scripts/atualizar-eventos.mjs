@@ -1,4 +1,5 @@
-// Atualiza eventos.json a partir do endpoint PÚBLICO do Moto Voz.
+// Atualiza eventos.json e ranking.json a partir dos endpoints PÚBLICOS
+// do Moto Voz.
 // Roda no GitHub Actions (agendado de hora em hora): o site nunca precisa
 // de edição manual quando um evento entra, muda ou sai do aplicativo.
 // Só dados públicos de marcações de evento são copiados.
@@ -87,3 +88,32 @@ const stats = {
 const out = { updatedAt: new Date(now).toISOString(), source: SOURCE, count: events.length, stats, events };
 await writeFile(new URL('../eventos.json', import.meta.url), JSON.stringify(out, null, 1) + '\n');
 console.log('eventos.json atualizado:', events.length, 'eventos,', stats.totalPlaces, 'lugares');
+
+// Ranking: copiado para o próprio site (ranking.json) para a página nunca
+// depender de requisição cruzada no navegador do visitante. Se a busca
+// falhar numa rodada, o ranking.json anterior fica como está (último bom)
+// e a atualização de eventos não é derrubada.
+try {
+  const rres = await fetch('https://motovoz.com.br/api/ranking', {
+    headers: { 'User-Agent': 'moto-voz-site ranking sync' },
+  });
+  if (!rres.ok) throw new Error('Fonte do ranking respondeu ' + rres.status);
+  const rdata = await rres.json();
+  if (!rdata || !Array.isArray(rdata.entries)) throw new Error('Ranking sem lista de usuários');
+  const ranking = {
+    week: typeof rdata.week === 'string' ? rdata.week : null,
+    generatedAt: Number.isFinite(rdata.generatedAt) ? rdata.generatedAt : null,
+    entries: rdata.entries.map(e => ({
+      position: Number(e.position) || 0,
+      name: String(e.name || '').slice(0, 40),
+      uf: String(e.uf || '').slice(0, 2),
+      photo: (typeof e.photo === 'string' && /^data:image\/(jpeg|png|webp);base64,/.test(e.photo)) ? e.photo : null,
+      points: Number(e.points) || 0,
+      achievements: Number(e.achievements) || 0,
+    })),
+  };
+  await writeFile(new URL('../ranking.json', import.meta.url), JSON.stringify(ranking, null, 1) + '\n');
+  console.log('ranking.json atualizado:', ranking.entries.length, 'usuários');
+} catch (err) {
+  console.warn('Ranking não atualizado nesta rodada (mantido o anterior):', err.message);
+}

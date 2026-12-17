@@ -187,7 +187,7 @@ button.brasao{font:inherit;color:inherit;cursor:pointer;text-align:center}
 .rank-photo{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,140,26,.65);background:#1b1b20;justify-self:center}
 .rank-pilot{display:flex;align-items:center;gap:10px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .rank-table .rank-photo{width:40px;height:40px;flex:0 0 40px}
-@media(max-width:560px){.rank-row{grid-template-columns:34px 40px minmax(0,1fr) 72px 52px;column-gap:8px;padding:10px 10px}.rank-photo{width:40px;height:40px}.rank-pos{font-size:17px}.rank-pts{font-size:14px}.rank-ach{font-size:14px}.rank-table th,.rank-table td{padding:10px 4px;font-size:14px}.rank-table th{font-size:10px;letter-spacing:.5px}.rank-table .rank-photo{width:34px;height:34px;flex-basis:34px}.rank-pilot{gap:7px}}
+@media(max-width:560px){.rank-row{grid-template-columns:34px 40px minmax(0,1fr) 72px 52px;column-gap:8px;padding:10px 10px}.rank-photo{width:40px;height:40px}.rank-pos{font-size:17px}.rank-pts{font-size:14px}.rank-ach{font-size:14px}.rank-table th,.rank-table td{padding:10px 4px;font-size:14px}.rank-table th{font-size:9px;letter-spacing:0;overflow-wrap:anywhere}.rank-table .rank-photo{width:34px;height:34px;flex-basis:34px}.rank-pilot{gap:7px}}
 
 /* Abertura da inicial: total em destaque + quantidades do filtro do app */
 .home-numbers{margin-top:38px}
