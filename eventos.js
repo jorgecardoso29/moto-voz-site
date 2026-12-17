@@ -28,7 +28,9 @@
     return new Intl.DateTimeFormat('pt-BR', { timeZone: TZ, weekday: 'short', day: '2-digit', month: 'short' }).format(new Date(ts));
   }
   function fmtTime(ts) {
-    return new Intl.DateTimeFormat('pt-BR', { timeZone: TZ, hour: '2-digit', minute: '2-digit' }).format(new Date(ts));
+    var t = new Intl.DateTimeFormat('pt-BR', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date(ts));
+    // 00:00 é horário não informado no cadastro, não meia-noite de verdade.
+    return t === '00:00' ? 'horário a confirmar' : t;
   }
   function badge(ev) {
     var now = Date.now(), today = dayKey(now), start = dayKey(ev.startAt);
