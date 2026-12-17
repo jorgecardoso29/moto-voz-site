@@ -36,7 +36,7 @@
         '<div class="rank-row"><span class="rank-pos">' + (medal[e.position-1] || e.position + 'º') + '</span>' + photo(e) +
         '<span class="rank-name">' + e.name.replace(/</g,'&lt;') + ' <small>(' + e.uf + ')</small></span>' +
         '<span class="rank-pts">' + fmt(e.points) + ' pts</span><span class="rank-ach">🏅 ' + e.achievements + '</span></div>').join('')
-        : '<p class="sub">O ranking está começando — aceite participar no Passaporte do app e seja o primeiro.</p>';
+        : '<p class="sub">O ranking está começando — aceite participar na entrada do app ou no Passaporte e seja o primeiro.</p>';
       const w = document.getElementById('rankWeek'); if (w && week) w.textContent = 'Semana de ' + week + ' · atualizado semanalmente';
     }
     const full = document.getElementById('rankFull');
@@ -44,7 +44,7 @@
       full.innerHTML = d.entries.length ? '<table class="rank-table"><thead><tr><th>#</th><th>Piloto</th><th>Estado</th><th>Pontuação</th><th>Conquistas</th></tr></thead><tbody>' +
         d.entries.map(e => '<tr class="' + (e.position <= 3 ? 'podio' : '') + '"><td>' + (medal[e.position-1] || e.position) + '</td><td>' +
           '<span class="rank-pilot">' + photo(e) + e.name.replace(/</g,'&lt;') + '</span></td><td>' + e.uf + '</td><td>' + fmt(e.points) + '</td><td>🏅 ' + e.achievements + '</td></tr>').join('') + '</tbody></table>'
-        : '<p class="sub">Ainda ninguém no ranking. Abra o Moto Voz, vá ao Passaporte e aceite participar — nome, estado, foto do Passaporte (ou a logo), pontuação e conquistas.</p>';
+        : '<p class="sub">Ainda ninguém no ranking. Abra o Moto Voz, aceite o Ranking na entrada ou no Passaporte, preencha o Passaporte e participe — nome, estado, foto do Passaporte (ou a logo), pontuação e conquistas.</p>';
       const w = document.getElementById('rankWeek'); if (w && week) w.textContent = 'Semana de ' + week + ' · a lista é atualizada semanalmente';
     }
   } catch (e) {
