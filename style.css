@@ -422,3 +422,29 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
  .hero-club .hero-grid{grid-template-columns:1fr;gap:18px}
  .club-art img{width:min(430px,100%)}
 }
+
+/* Km rodados no ranking: coluna própria na tabela e no top 5. */
+.rank-km{font-weight:800;color:#ffd28a;text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rank-row{grid-template-columns:56px 46px minmax(140px,1fr) minmax(0,auto) 96px 104px 72px}
+.rank-table th:nth-child(1),.rank-table td:nth-child(1){width:6%}
+.rank-table th:nth-child(2),.rank-table td:nth-child(2){width:21%}
+.rank-table th:nth-child(3),.rank-table td:nth-child(3){width:8%}
+.rank-table th:nth-child(4),.rank-table td:nth-child(4){width:28%}
+.rank-table th:nth-child(5),.rank-table td:nth-child(5){width:12%}
+.rank-table th:nth-child(6),.rank-table td:nth-child(6){width:13%}
+.rank-table th:nth-child(7),.rank-table td:nth-child(7){width:12%}
+.rank-table td:nth-child(5){font-weight:900;color:#ff8c1a}
+.rank-table td:nth-child(6){font-weight:800;color:#ffd28a;white-space:nowrap}
+@media(max-width:900px){
+ .rank-row{grid-template-columns:36px 40px minmax(0,1fr) 68px 76px 48px;grid-template-areas:"pos foto nome pts km ach" "pos foto medalhas medalhas medalhas medalhas"}
+ .rank-row .rank-km{grid-area:km;font-size:13px}
+ .rank-table th:nth-child(1),.rank-table td:nth-child(1){width:8%}
+ .rank-table th:nth-child(2),.rank-table td:nth-child(2){width:25%}
+ .rank-table th:nth-child(3),.rank-table td:nth-child(3){width:9%}
+ .rank-table th:nth-child(4),.rank-table td:nth-child(4){width:18%}
+ .rank-table th:nth-child(5),.rank-table td:nth-child(5){width:13%}
+ .rank-table th:nth-child(6),.rank-table td:nth-child(6){width:14%}
+ .rank-table th:nth-child(7),.rank-table td:nth-child(7){width:13%}
+ .rank-table th{font-size:7.5px}
+ .rank-table td:nth-child(6){font-size:12.5px}
+}

@@ -11,6 +11,12 @@
   }
   function num(v) { var n = Number(v); return isFinite(n) ? n : 0; }
   function fmt(n) { return num(n).toLocaleString('pt-BR'); }
+  // Km rodados com o aplicativo: uma casa decimal, sem ",0" desnecessário;
+  // quem ainda não enviou km mostra travessão, nunca zero inventado.
+  function km(e) {
+    if (e.km === null || e.km === undefined || !isFinite(Number(e.km))) return '—';
+    return Number(e.km).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' km';
+  }
   function photo(e) {
     var src = (typeof e.photo === 'string' &&
       /^data:image\/(jpeg|png|webp);base64,/.test(e.photo)) ? e.photo : logo;
@@ -46,6 +52,7 @@
         return '<div class="rank-row"><span class="rank-pos">' + pos(e) + '</span>' + photo(e) +
           '<span class="rank-name">' + esc(e.name) + ' <small>(' + esc(e.uf) + ')</small></span>' + medals(e) +
           '<span class="rank-pts">' + fmt(e.points) + ' pts</span>' +
+          '<span class="rank-km">' + km(e) + '</span>' +
           '<span class="rank-ach">🏅 ' + num(e.achievements) + '</span></div>';
       }).join('')
         : '<p class="sub">O ranking está começando — aceite participar na entrada do app ou no Passaporte e seja o primeiro.</p>';
@@ -53,13 +60,13 @@
     var full = document.getElementById('rankFull');
     if (full) {
       full.innerHTML = entries.length
-        ? '<table class="rank-table"><thead><tr><th>#</th><th>Piloto</th><th>Estado</th><th class="rank-medals-th">Medalhas</th><th>Pontuação</th><th>Conquistas</th></tr></thead><tbody>' +
+        ? '<table class="rank-table"><thead><tr><th>#</th><th>Piloto</th><th>Estado</th><th class="rank-medals-th">Medalhas</th><th>Pontuação</th><th>Km rodados</th><th>Conquistas</th></tr></thead><tbody>' +
           entries.map(function (e) {
             return '<tr class="' + (num(e.position) <= 3 ? 'podio' : '') + '"><td>' + pos(e) + '</td><td>' +
               '<span class="rank-pilot">' + photo(e) + esc(e.name) + '</span></td><td>' + esc(e.uf) +
-              '</td><td class="rank-medals-td">' + medals(e) + '</td><td>' + fmt(e.points) + '</td><td>🏅 ' + num(e.achievements) + '</td></tr>';
+              '</td><td class="rank-medals-td">' + medals(e) + '</td><td>' + fmt(e.points) + '</td><td class="rank-km-td">' + km(e) + '</td><td>🏅 ' + num(e.achievements) + '</td></tr>';
           }).join('') + '</tbody></table>'
-        : '<p class="sub">Ainda ninguém no ranking. Abra o Moto Voz, aceite o Ranking na entrada ou no Passaporte, preencha o Passaporte e participe — nome, estado, foto do Passaporte (ou a logo), pontuação e conquistas.</p>';
+        : '<p class="sub">Ainda ninguém no ranking. Abra o Moto Voz, aceite o Ranking na entrada ou no Passaporte, preencha o Passaporte e participe — nome, estado, foto do Passaporte (ou a logo), pontuação, km rodados e conquistas.</p>';
     }
     var w = document.getElementById('rankWeek');
     if (w && week) w.textContent = 'Semana de ' + week + ' · atualizado toda hora';
