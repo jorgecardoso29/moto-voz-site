@@ -76,6 +76,14 @@ const events = (data.places || [])
     uf: stateFromLatLng(p.lat, p.lng),
     imageUrl: p.imageUrl ? new URL(p.imageUrl, 'https://motovoz.com.br').href : null,
   }));
-const out = { updatedAt: new Date(now).toISOString(), source: SOURCE, count: events.length, events };
+const places = (data.places || []).filter(p => p.isCanonical !== false);
+const categories = {};
+for (const p of places) categories[p.category] = (categories[p.category] || 0) + 1;
+const stats = {
+  totalPlaces: places.length,
+  totalEvents: places.filter(p => p.category === 'Evento').length,
+  categories,
+};
+const out = { updatedAt: new Date(now).toISOString(), source: SOURCE, count: events.length, stats, events };
 await writeFile(new URL('../eventos.json', import.meta.url), JSON.stringify(out, null, 1) + '\n');
-console.log('eventos.json atualizado:', events.length, 'eventos');
+console.log('eventos.json atualizado:', events.length, 'eventos,', stats.totalPlaces, 'lugares');

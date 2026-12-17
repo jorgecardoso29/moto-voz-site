@@ -111,3 +111,52 @@ footer{border-top:1px solid #26221c;padding:48px 0 28px;background:#0a0a0b}
 .ev-desc{color:#bdb4a4;font-size:14px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .ev-body .btn{margin-top:auto;align-self:flex-start}
 @media(max-width:640px){.cal{padding:14px}.cal-cell{min-height:48px;border-radius:10px}.ev-grid{grid-template-columns:1fr}}
+
+/* Categorias do mapa na inicial (sem ícones) */
+.cat-list{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.cat-list li{display:flex;justify-content:space-between;align-items:center;gap:16px;background:#121110;border:1px solid #26221c;border-radius:16px;padding:16px 20px;font-weight:700;color:#cfc9bd}
+.cat-list b{color:#ffa200;font-size:22px;font-weight:900}
+/* Brasões clicáveis + ampliação */
+button.brasao{font:inherit;color:inherit;cursor:pointer;text-align:center}
+.brasao span{display:block;text-align:center;color:#a89f8f;margin-top:12px;font-weight:700;font-size:14px;line-height:1.3}
+.brasao.zoom:active{transform:scale(.97)}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center;padding:22px}
+.lightbox[hidden]{display:none}
+.lightbox figure{max-width:min(520px,100%);text-align:center}
+.lightbox img{width:min(78vw,440px);aspect-ratio:1;object-fit:contain;margin-inline:auto}
+.lightbox figcaption b{display:block;font-size:24px;margin-top:16px}
+.lightbox figcaption p{color:#cfc9bd;margin-top:8px}
+.lb-close{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:1px solid #4a4234;background:#151311;color:#fff;font-size:20px;cursor:pointer}
+/* Passaporte de exemplo (piloto genérico) */
+.pp-duo{align-items:start}
+.passport{border-radius:26px;padding:26px 22px;text-align:center;border:1px solid}
+.passport figcaption{margin-top:18px}
+.pp-gold{background:radial-gradient(420px 260px at 50% 0,rgba(245,185,33,.28),transparent 65%),linear-gradient(180deg,#171006,#090604);border-color:rgba(245,185,33,.65);color:#fff8ec}
+.pp-skull{background:radial-gradient(420px 260px at 50% 0,rgba(255,59,48,.26),transparent 65%),linear-gradient(180deg,#160507,#050505);border-color:rgba(255,59,48,.62);color:#fff5f5}
+.pp-top{display:flex;justify-content:space-between;align-items:flex-start;text-align:left;font-weight:900;letter-spacing:.08em}
+.pp-top small{letter-spacing:.3em;font-weight:700}
+.pp-gold .pp-top small{color:#f5b921}.pp-skull .pp-top small{color:#ff3b30}
+.pp-ex{font-size:11px;font-weight:900;letter-spacing:.14em;border:1px solid currentColor;border-radius:999px;padding:3px 10px;opacity:.85}
+.pp-avatar{width:104px;height:104px;border-radius:50%;margin:20px auto 12px;display:grid;place-items:center;font-size:44px;font-weight:900;background:rgba(255,255,255,.08);border:3px solid}
+.pp-gold .pp-avatar{border-color:#f5b921;color:#ffd76e}.pp-skull .pp-avatar{border-color:#ff3b30;color:#ffb3ab}
+.passport h3{font-size:30px;line-height:1.1}
+.pp-org{font-weight:800}.pp-gold .pp-org{color:#ffd76e}.pp-skull .pp-org{color:#ffb3ab}
+.pp-moto{font-weight:900;letter-spacing:.06em;margin-top:4px}
+.pp-city{opacity:.85}
+.pp-level{margin-top:16px;font-weight:900;font-size:19px}
+.pp-gold .pp-level{color:#f5b921}.pp-skull .pp-level{color:#ff6b6b}
+.pp-points b{font-size:56px;font-weight:900;line-height:1}
+.pp-gold .pp-points b{color:#f5b921}.pp-skull .pp-points b{color:#ff3b30}
+.pp-bar{height:10px;border-radius:999px;background:rgba(255,255,255,.16);overflow:hidden;margin:12px 0 6px}
+.pp-bar i{display:block;height:100%;border-radius:999px}
+.pp-gold .pp-bar i{background:linear-gradient(90deg,#f59f00,#ffd43b)}
+.pp-skull .pp-bar i{background:linear-gradient(90deg,#c92a2a,#ff6b6b)}
+.pp-next{font-size:13px;opacity:.85}
+.pp-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.pp-stats div{background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:12px 4px}
+.pp-stats b{display:block;font-size:21px}
+.pp-stats span{font-size:12px;opacity:.85}
+.pp-count{font-weight:900}
+.pp-emblems{display:flex;justify-content:center;gap:14px;margin:12px 0}
+.pp-emblems img{width:104px;height:104px;object-fit:contain}
+.pp-foot{font-weight:800;opacity:.8;font-size:13px}
