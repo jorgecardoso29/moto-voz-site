@@ -110,6 +110,10 @@ try {
       photo: (typeof e.photo === 'string' && /^data:image\/(jpeg|png|webp);base64,/.test(e.photo)) ? e.photo : null,
       points: Number(e.points) || 0,
       achievements: Number(e.achievements) || 0,
+      medals: (Array.isArray(e.medals) ? e.medals : []).slice(0, 7)
+        .filter(m => m && typeof m.img === 'string' && /^emblema-[a-z0-9-]+\.png$/.test(m.img))
+        .map(m => ({ id: String(m.id || '').slice(0, 60), name: String(m.name || '').slice(0, 80),
+          points: Number(m.points) || 0, img: m.img })),
     })),
   };
   await writeFile(new URL('../ranking.json', import.meta.url), JSON.stringify(ranking, null, 1) + '\n');

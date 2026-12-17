@@ -19,7 +19,24 @@
   }
   function pos(e) {
     var p = num(e.position);
-    return medal[p - 1] || (p ? p + 'º' : '—');
+    // Computador: só o número da colocação, premium (sem ícone de medalha).
+    // Celular: como estava (medalha do pódio). O CSS alterna pela largura.
+    return '<span class="rank-pos-num">' + (p ? p + 'º' : '—') + '</span>' +
+      '<span class="rank-pos-medal">' + (medal[p - 1] || (p ? p + 'º' : '—')) + '</span>';
+  }
+  // Medalhas conquistadas (só computador, via CSS): até 7 brasões de maior
+  // pontuação no espaço central; a contagem real total fica no final da
+  // linha (rank-ach / coluna Conquistas). Miniaturas moram no próprio site
+  // (medalhas.js, carregado só em tela larga).
+  function medals(e) {
+    var list = Array.isArray(e.medals) ? e.medals.slice(0, 7) : [];
+    var imgs = list.map(function (m) {
+      var src = window.MV_MEDALHAS && m && window.MV_MEDALHAS[m.img];
+      if (!src) return '';
+      var label = esc(m.name) + (m.points ? ' · ' + num(m.points) + ' pts' : '');
+      return '<img class="rank-medal" loading="lazy" alt="' + label + '" title="' + label + '" src="' + src + '">';
+    }).join('');
+    return '<span class="rank-medals">' + imgs + '</span>';
   }
   function render(d) {
     var entries = (d && Array.isArray(d.entries)) ? d.entries : [];
@@ -29,7 +46,7 @@
     if (top5) {
       top5.innerHTML = entries.length ? entries.slice(0, 5).map(function (e) {
         return '<div class="rank-row"><span class="rank-pos">' + pos(e) + '</span>' + photo(e) +
-          '<span class="rank-name">' + esc(e.name) + ' <small>(' + esc(e.uf) + ')</small></span>' +
+          '<span class="rank-name">' + esc(e.name) + ' <small>(' + esc(e.uf) + ')</small></span>' + medals(e) +
           '<span class="rank-pts">' + fmt(e.points) + ' pts</span>' +
           '<span class="rank-ach">🏅 ' + num(e.achievements) + '</span></div>';
       }).join('')
@@ -38,11 +55,11 @@
     var full = document.getElementById('rankFull');
     if (full) {
       full.innerHTML = entries.length
-        ? '<table class="rank-table"><thead><tr><th>#</th><th>Piloto</th><th>Estado</th><th>Pontuação</th><th>Conquistas</th></tr></thead><tbody>' +
+        ? '<table class="rank-table"><thead><tr><th>#</th><th>Piloto</th><th>Estado</th><th class="rank-medals-th">Medalhas</th><th>Pontuação</th><th>Conquistas</th></tr></thead><tbody>' +
           entries.map(function (e) {
             return '<tr class="' + (num(e.position) <= 3 ? 'podio' : '') + '"><td>' + pos(e) + '</td><td>' +
               '<span class="rank-pilot">' + photo(e) + esc(e.name) + '</span></td><td>' + esc(e.uf) +
-              '</td><td>' + fmt(e.points) + '</td><td>🏅 ' + num(e.achievements) + '</td></tr>';
+              '</td><td class="rank-medals-td">' + medals(e) + '</td><td>' + fmt(e.points) + '</td><td>🏅 ' + num(e.achievements) + '</td></tr>';
           }).join('') + '</tbody></table>'
         : '<p class="sub">Ainda ninguém no ranking. Abra o Moto Voz, aceite o Ranking na entrada ou no Passaporte, preencha o Passaporte e participe — nome, estado, foto do Passaporte (ou a logo), pontuação e conquistas.</p>';
     }
@@ -79,6 +96,15 @@
       if (tentativa < 3) setTimeout(function () { carregar(tentativa + 1); }, tentativa * 1500);
       else falhou();
     });
+  }
+  var lastData = null;
+  var renderOrig = render;
+  render = function (d) { lastData = d; renderOrig(d); };
+  if (window.matchMedia && window.matchMedia('(min-width:901px)').matches && !window.MV_MEDALHAS) {
+    var sc = document.createElement('script');
+    sc.src = 'medalhas.js?v=20261217-1';
+    sc.onload = function () { if (lastData) renderOrig(lastData); };
+    document.head.appendChild(sc);
   }
   carregar(1);
 })();
