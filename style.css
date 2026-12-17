@@ -5,15 +5,15 @@ body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-seri
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:18px;padding:10px max(20px,calc((100% - 1120px)/2));background:rgba(7,7,8,.88);backdrop-filter:blur(14px);border-bottom:1px solid #26221c}
+.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:24px;padding:10px max(20px,calc((100% - 1280px)/2));background:rgba(7,7,8,.88);backdrop-filter:blur(14px);border-bottom:1px solid #26221c}
 .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.14em;font-size:18px;white-space:nowrap}
 .brand img{width:42px;height:42px;border-radius:11px;object-fit:cover}
 .brand b{color:#ff7a00}
 .brand img.wordmark{width:auto;height:28px;border-radius:0;object-fit:contain}
 @media(max-width:640px){.brand img.wordmark{height:23px}}
-.nav{display:flex;gap:2px;margin-left:auto;flex-wrap:nowrap;justify-content:flex-end;white-space:nowrap}
-.nav a{padding:8px 8px;border-radius:999px;font-size:13.5px;font-weight:600;color:#cfc9bd;white-space:nowrap}
-@media(min-width:901px) and (max-width:1180px){.top{gap:10px}.nav a{padding:8px 5px;font-size:12.5px}.brand img{width:36px;height:36px}.brand img.wordmark{height:24px}.btn.small{padding:8px 12px;font-size:13px}}
+.nav{display:flex;gap:2px;margin-left:auto;padding-left:28px;flex-wrap:nowrap;justify-content:flex-end;white-space:nowrap}
+.nav a{padding:8px 7px;border-radius:999px;font-size:13px;font-weight:600;color:#cfc9bd;white-space:nowrap}
+@media(min-width:901px) and (max-width:1180px){.top{gap:14px}.nav{padding-left:18px}.nav a{padding:8px 3px;font-size:11.5px}.brand{gap:8px}.brand img{width:32px;height:32px}.brand img.wordmark{height:20px}.btn.small{padding:8px 10px;font-size:12px}}
 .nav a:hover{color:#fff;background:#1b1915}
 .nav a.on{color:#ffb25e;background:#2a1c0d}
 .btn{display:inline-block;background:linear-gradient(135deg,#ff6a00,#ffa200);color:#fff;font-weight:800;padding:13px 24px;border-radius:999px;box-shadow:0 10px 28px rgba(255,106,0,.35);white-space:nowrap}
