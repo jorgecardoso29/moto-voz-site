@@ -26,9 +26,13 @@ h1 em,h2 em{color:#ff7a00;font-style:italic}
 .lead{font-size:clamp(17px,2.4vw,20px);color:#cfc9bd;margin:22px 0 30px;max-width:560px}
 .actions{display:flex;gap:14px;flex-wrap:wrap}
 .hero-art img{border-radius:28px;border:1px solid #33291a;box-shadow:0 30px 80px rgba(0,0,0,.6);width:100%;aspect-ratio:4/5;object-fit:cover}
+.hero-home{padding:64px 0 48px}
+.hero-home h1{max-width:900px}
+.hero-home .lead{max-width:760px;margin-bottom:0}
+.hero-home .stats{margin:38px 0 0}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:10px 0 30px}
 .stats div{background:#121110;border:1px solid #26221c;border-radius:20px;padding:24px;text-align:center}
-.stats b{display:block;font-size:clamp(28px,4vw,42px);color:#ffa200;font-weight:900}
+.stats b{display:block;font-size:clamp(28px,4vw,42px);color:#ffa200;font-weight:900;font-variant-numeric:tabular-nums}
 .stats span{color:#a89f8f;font-size:14px}
 .sec{padding:64px 0}
 .sec h2{font-size:clamp(28px,4.5vw,44px);font-weight:900;font-style:italic;line-height:1.12;max-width:760px}
@@ -115,7 +119,7 @@ footer{border-top:1px solid #26221c;padding:48px 0 28px;background:#0a0a0b}
 /* Categorias do mapa na inicial (sem ícones) */
 .cat-list{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 .cat-list li{display:flex;justify-content:space-between;align-items:center;gap:16px;background:#121110;border:1px solid #26221c;border-radius:16px;padding:16px 20px;font-weight:700;color:#cfc9bd}
-.cat-list b{color:#ffa200;font-size:22px;font-weight:900}
+.cat-list b{color:#ffa200;font-size:22px;font-weight:900;font-variant-numeric:tabular-nums}
 /* Brasões clicáveis + ampliação */
 button.brasao{font:inherit;color:inherit;cursor:pointer;text-align:center}
 .brasao span{display:block;text-align:center;color:#a89f8f;margin-top:12px;font-weight:700;font-size:14px;line-height:1.3}
