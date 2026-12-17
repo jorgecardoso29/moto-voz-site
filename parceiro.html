@@ -61,10 +61,11 @@ form.addEventListener('submit',function(ev){
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email))return show('Informe um e-mail válido do responsável.',false);
   if(!d.accept)return show('Confirme a declaração no final do formulário.',false);
   btn.disabled=true;btn.textContent='Enviando…';
-  fetch('https://motovoz.com.br/api/parceiro-contato',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+  var enviar=function(tentativa){return fetch('https://motovoz.com.br/api/parceiro-contato',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).catch(function(e){if(tentativa<2)return new Promise(function(r){setTimeout(r,1500);}).then(function(){return enviar(tentativa+1);});throw e;});};
+  enviar(0)
     .then(function(r){return r.json().catch(function(){return{};}).then(function(j){if(!r.ok)throw new Error(j.error||'Não foi possível enviar agora. Tente de novo em instantes.');});})
     .then(function(){form.reset();show('Proposta recebida! 🤝 Obrigado pelo interesse em rodar junto — a equipe do Moto Voz entra em contato pelo telefone ou e-mail informado.',true);})
-    .catch(function(e){show(e.message,false);})
+    .catch(function(e){var m=e&&e.message&&!/failed to fetch|networkerror|load failed/i.test(e.message)?e.message:'Não conseguimos enviar agora — pode ser instabilidade da conexão. Tente de novo em instantes ou escreva para app.motovoz@gmail.com.';show(m,false);})
     .finally(function(){btn.disabled=false;btn.textContent='Enviar proposta de parceria';});
 });
 })();
