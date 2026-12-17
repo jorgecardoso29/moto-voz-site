@@ -120,7 +120,7 @@
         + '<p class="ev-when">📅 ' + fmtDate(ev.startAt) + ' · ' + fmtTime(ev.startAt)
         + (dayKey(ev.endAt) !== dayKey(ev.startAt) ? ' até ' + fmtDate(ev.endAt) : '') + '</p>'
         + (ev.description ? '<p class="ev-desc">' + esc(ev.description) + '</p>' : '')
-        + '<a class="btn small" href="https://motovoz.com.br">Abrir no aplicativo</a>'
+        + '<a class="btn small" href="https://motovoz.com.br/#rota=' + ev.lat + ',' + ev.lng + '&nome=' + encodeURIComponent(ev.name) + '">🧭 Traçar rota no aplicativo</a>'
         + '</div></article>';
     }).join('');
 
