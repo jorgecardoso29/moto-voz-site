@@ -50,6 +50,29 @@
     return days;
   }
 
+
+  // Feriados nacionais brasileiros (fixos + móveis a partir da Páscoa).
+  function easter(y){var a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,mm=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*mm+114)/31),da=((h+l-7*mm+114)%31)+1;return new Date(y,mo-1,da);}
+  function shiftKey(base,days){var t=new Date(base.getFullYear(),base.getMonth(),base.getDate()+days);return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');}
+  function holidaysOf(y){
+    var map={},e=easter(y);
+    function put(key,name,short){map[key]={name:name,short:short||name};}
+    function fixed(m,d,name,short){put(y+'-'+String(m).padStart(2,'0')+'-'+String(d).padStart(2,'0'),name,short);}
+    fixed(1,1,'Confraternização Universal','Confraternização');
+    put(shiftKey(e,-47),'Carnaval');
+    put(shiftKey(e,-2),'Sexta-feira Santa','Sexta Santa');
+    fixed(4,21,'Tiradentes');
+    fixed(5,1,'Dia do Trabalho','Trabalho');
+    put(shiftKey(e,60),'Corpus Christi');
+    fixed(9,7,'Independência do Brasil','Independência');
+    fixed(10,12,'Nossa Senhora Aparecida','Aparecida');
+    fixed(11,2,'Finados');
+    fixed(11,15,'Proclamação da República','República');
+    fixed(11,20,'Consciência Negra');
+    fixed(12,25,'Natal');
+    return map;
+  }
+
   function render() {
     var list = filtered();
     var now = Date.now();
@@ -61,6 +84,7 @@
     var first = new Date(y, m, 1), startPad = first.getDay();
     var daysInMonth = new Date(y, m + 1, 0).getDate();
     var byDay = {};
+    var holidays = holidaysOf(y);
     list.forEach(function (ev) { eventDays(ev).forEach(function (d) { (byDay[d] = byDay[d] || []).push(ev); }); });
     var monthName = new Intl.DateTimeFormat('pt-BR', { month: 'long', year: 'numeric' }).format(first);
     var cells = '';
@@ -70,9 +94,12 @@
       var evs = byDay[key] || [];
       var dots = evs.slice(0, 4).map(function (ev) {
         var bb = BRANCH[branchOf(ev)]; return '<i style="background:' + bb.color + (bb.outline ? ';box-shadow:0 0 0 1px ' + bb.outline : '') + '"></i>'; }).join('');
+      var hol = holidays[key];
       cells += '<button type="button" class="cal-cell' + (key === dayKey(now) ? ' today' : '')
-        + (key === selectedDay ? ' sel' : '') + (evs.length ? ' has' : '') + '" data-day="' + key + '">'
-        + '<b>' + d + '</b><span class="cal-dots">' + dots + '</span></button>';
+        + (key === selectedDay ? ' sel' : '') + (evs.length ? ' has' : '') + (hol ? ' holiday' : '')
+        + '" data-day="' + key + '"' + (hol ? ' title="Feriado: ' + esc(hol.name) + '" aria-label="' + d + ' — feriado de ' + esc(hol.name) + '"' : '') + '>'
+        + '<b>' + d + '</b>' + (hol ? '<span class="cal-hol">' + esc(hol.short) + '</span>' : '')
+        + '<span class="cal-dots">' + dots + '</span></button>';
     }
 
     var ufs = Array.from(new Set(events.map(function (e) { return e.uf; }).filter(Boolean))).sort();
@@ -103,7 +130,7 @@
       + '</select></div>'
       + '<div class="cal"><div class="cal-head"><button type="button" id="cal-prev" aria-label="Mês anterior">‹</button>'
       + '<b>' + monthName + '</b><button type="button" id="cal-next" aria-label="Próximo mês">›</button></div>'
-      + '<div class="cal-week"><span>D</span><span>S</span><span>T</span><span>Q</span><span>Q</span><span>S</span><span>S</span></div>'
+      + '<div class="cal-week"><span>Dom</span><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span></div>'
       + '<div class="cal-grid">' + cells + '</div>'
       + (selectedDay ? '<button type="button" class="ev-chip on" id="cal-clear">Mostrar próximos eventos ✕</button>' : '')
       + '</div>'
