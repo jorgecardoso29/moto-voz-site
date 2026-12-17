@@ -85,7 +85,7 @@
     var cards = upcoming.slice(0, 60).map(function (ev) {
       var b = BRANCH[branchOf(ev)];
       return '<article class="ev-card">'
-        + (ev.imageUrl ? '<img loading="lazy" src="' + esc(ev.imageUrl) + '" alt="">' : '')
+        + (ev.imageUrl ? '<img loading="lazy" src="' + esc(ev.imageUrl) + '" alt="Banner de ' + esc(ev.name) + '" onerror="this.remove()">' : '')
         + '<div class="ev-body"><div class="ev-meta"><span class="ev-branch">' + starHtml(b) + b.label + '</span>'
         + badge(ev) + (ev.uf ? '<span class="ev-uf">' + esc(ev.uf) + '</span>' : '') + '</div>'
         + '<h3>' + esc(ev.name) + '</h3>'

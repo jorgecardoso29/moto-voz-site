@@ -12,37 +12,5 @@
 <nav><a href="index.html" class="">Início</a><a href="aplicativo.html" class="">O Aplicativo</a><a href="eventos.html" class="">Eventos</a><a href="passaporte.html" class="">Passaporte</a><a href="conquistas.html">Conquistas</a><a href="motoclubes.html" class="">Motoclubes</a><a href="restaurantes.html" class="">Restaurantes</a><a href="ranking.html" class="on">Ranking</a><a href="faq.html" class="">FAQ</a><a href="baixar.html">Baixar / Acessar</a></nav></div>
 <div class="wrap copy">© 2026 Moto Voz · motovoz.com.br · Contato: <a href="mailto:app.motovoz@gmail.com">app.motovoz@gmail.com</a></div></footer>
 <script src="assets.js"></script><script src="app.js"></script>
-<script>
-(async () => {
-  const medal = ['🥇','🥈','🥉'];
-  const logo = (window.MV_ASSETS && window.MV_ASSETS.logo) || '';
-  const photo = e => '<img class="rank-photo" alt="" loading="lazy" src="' + ((typeof e.photo === 'string' && e.photo.startsWith('data:image/jpeg;base64,')) ? e.photo : logo) + '">';
-  try {
-    const r = await fetch('https://motovoz.com.br/api/ranking');
-    const d = await r.json();
-    const fmt = n => n.toLocaleString('pt-BR');
-    const week = d.week ? d.week.split('-').reverse().join('/') : '';
-    const top5 = document.getElementById('rankTop5');
-    if (top5) {
-      top5.innerHTML = d.entries.length ? d.entries.slice(0,5).map(e =>
-        '<div class="rank-row"><span class="rank-pos">' + (medal[e.position-1] || e.position + 'º') + '</span>' + photo(e) +
-        '<span class="rank-name">' + e.name.replace(/</g,'&lt;') + ' <small>(' + e.uf + ')</small></span>' +
-        '<span class="rank-pts">' + fmt(e.points) + ' pts</span><span class="rank-ach">🏅 ' + e.achievements + '</span></div>').join('')
-        : '<p class="sub">O ranking está começando — aceite participar na entrada do app ou no Passaporte e seja o primeiro.</p>';
-      const w = document.getElementById('rankWeek'); if (w && week) w.textContent = 'Semana de ' + week + ' · atualizado semanalmente';
-    }
-    const full = document.getElementById('rankFull');
-    if (full) {
-      full.innerHTML = d.entries.length ? '<table class="rank-table"><thead><tr><th>#</th><th>Piloto</th><th>Estado</th><th>Pontuação</th><th>Conquistas</th></tr></thead><tbody>' +
-        d.entries.map(e => '<tr class="' + (e.position <= 3 ? 'podio' : '') + '"><td>' + (medal[e.position-1] || e.position) + '</td><td>' +
-          '<span class="rank-pilot">' + photo(e) + e.name.replace(/</g,'&lt;') + '</span></td><td>' + e.uf + '</td><td>' + fmt(e.points) + '</td><td>🏅 ' + e.achievements + '</td></tr>').join('') + '</tbody></table>'
-        : '<p class="sub">Ainda ninguém no ranking. Abra o Moto Voz, aceite o Ranking na entrada ou no Passaporte, preencha o Passaporte e participe — nome, estado, foto do Passaporte (ou a logo), pontuação e conquistas.</p>';
-      const w = document.getElementById('rankWeek'); if (w && week) w.textContent = 'Semana de ' + week + ' · a lista é atualizada semanalmente';
-    }
-  } catch (e) {
-    const el = document.getElementById('rankTop5') || document.getElementById('rankFull');
-    if (el) el.innerHTML = '<p class="sub">Ranking temporariamente indisponível.</p>';
-  }
-})();
-</script>
+<script src="ranking.js"></script>
 </body></html>
