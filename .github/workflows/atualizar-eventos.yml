@@ -1,5 +1,9 @@
-name: Atualizar eventos do site
+name: Atualizar eventos e ranking do site
 
+# Mantém o calendário, os números do mapa e o ranking do site iguais aos
+# do aplicativo, sem edição manual: de hora em hora busca os dados
+# públicos do Moto Voz e, se mudou algo, commita os arquivos novos
+# (o GitHub Pages republica sozinho).
 on:
   schedule:
     - cron: '17 * * * *'
@@ -25,16 +29,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Buscar eventos públicos do Moto Voz
+      - name: Buscar eventos, números e ranking públicos do Moto Voz
         run: node scripts/atualizar-eventos.mjs
       - name: Commitar se mudou
         run: |
-          if git diff --quiet -- eventos.json; then
-            echo "Sem mudanças nos eventos."
+          if git diff --quiet -- eventos.json ranking.json; then
+            echo "Sem mudanças nos eventos e no ranking."
             exit 0
           fi
           git config user.name "Moto Voz Site"
           git config user.email "actions@github.com"
-          git add eventos.json
-          git commit -m "Eventos atualizados do aplicativo"
+          git add eventos.json ranking.json
+          git commit -m "Eventos, números e ranking atualizados do aplicativo"
           git push
