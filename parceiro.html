@@ -61,8 +61,24 @@ form.addEventListener('submit',function(ev){
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email))return show('Informe um e-mail válido do responsável.',false);
   if(!d.accept)return show('Confirme a declaração no final do formulário.',false);
   btn.disabled=true;btn.textContent='Enviando…';
-  var enviar=function(tentativa){return fetch('https://motovoz.com.br/api/parceiro-contato',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).catch(function(e){if(tentativa<2)return new Promise(function(r){setTimeout(r,1500);}).then(function(){return enviar(tentativa+1);});throw e;});};
-  enviar(0)
+  d.envioId=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():'envio-'+Date.now()+'-'+Math.random().toString(36).slice(2);
+  var enviarClassico=function(){return new Promise(function(resolve,reject){
+    var nome='mv-envio-'+Date.now();
+    var iframe=document.createElement('iframe');iframe.name=nome;iframe.hidden=true;document.body.appendChild(iframe);
+    var f=document.createElement('form');f.method='POST';f.action='https://motovoz.com.br/api/parceiro-contato';f.target=nome;f.hidden=true;
+    Object.keys(d).forEach(function(k){var i=document.createElement('input');i.type='hidden';i.name=k;i.value=d[k]===true?'true':String(d[k]==null?'':d[k]);f.appendChild(i);});
+    var r=document.createElement('input');r.type='hidden';r.name='_resposta';r.value='html';f.appendChild(r);
+    document.body.appendChild(f);
+    var fim=function(fn,v){window.removeEventListener('message',ouvir);clearTimeout(timer);setTimeout(function(){f.remove();iframe.remove();},500);fn(v);};
+    var ouvir=function(ev){if(ev.origin!=='https://motovoz.com.br'||!ev.data||ev.data.tipo!=='motovoz-formulario')return;
+      if(ev.data.ok)fim(resolve,{ok:true,json:function(){return Promise.resolve({ok:true});}});
+      else fim(reject,new Error(ev.data.mensagem||'Não foi possível enviar agora.'));};
+    var timer=setTimeout(function(){fim(reject,new Error('sem-resposta'));},25000);
+    window.addEventListener('message',ouvir);f.submit();
+  });};
+  var enviar=function(){return fetch('https://motovoz.com.br/api/parceiro-contato',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+    .catch(function(){return enviarClassico();});};
+  enviar()
     .then(function(r){return r.json().catch(function(){return{};}).then(function(j){if(!r.ok)throw new Error(j.error||'Não foi possível enviar agora. Tente de novo em instantes.');});})
     .then(function(){form.reset();show('Proposta recebida! 🤝 Obrigado pelo interesse em rodar junto — a equipe do Moto Voz entra em contato pelo telefone ou e-mail informado.',true);})
     .catch(function(e){var m=e&&e.message&&!/failed to fetch|networkerror|load failed/i.test(e.message)?e.message:'Não conseguimos enviar agora — pode ser instabilidade da conexão. Tente de novo em instantes ou escreva para app.motovoz@gmail.com.';show(m,false);})
