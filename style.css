@@ -76,3 +76,38 @@ footer{border-top:1px solid #26221c;padding:48px 0 28px;background:#0a0a0b}
  .duo{grid-template-columns:1fr 1fr;gap:14px}
  .foot nav{margin-left:0}
 }
+
+/* Calendário de eventos reais do aplicativo */
+.ev-filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.ev-chip{background:#151311;border:1px solid #2a251d;color:#cfc9bd;font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px;cursor:pointer}
+.ev-chip.on{background:linear-gradient(135deg,#ff6a00,#ffa200);color:#fff;border-color:transparent}
+.ev-filters select{background:#151311;border:1px solid #2a251d;color:#f5f2ec;font-weight:700;font-size:14px;padding:9px 14px;border-radius:999px}
+.cal{background:linear-gradient(180deg,#151311,#100f0e);border:1px solid #2a251d;border-radius:22px;padding:22px;margin-bottom:34px}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.cal-head b{font-size:20px;text-transform:capitalize}
+.cal-head button{background:#1b1915;border:1px solid #2a251d;color:#fff;width:42px;height:42px;border-radius:50%;font-size:22px;cursor:pointer}
+.cal-week,.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal-week span{text-align:center;color:#a89f8f;font-size:12px;font-weight:800;padding:4px 0}
+.cal-cell{background:#100f0e;border:1px solid #211d17;border-radius:12px;min-height:56px;padding:7px 4px;color:#cfc9bd;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;font:inherit}
+.cal-cell.empty{background:transparent;border-color:transparent;cursor:default}
+.cal-cell.today{border-color:#ff7a00;color:#fff}
+.cal-cell.sel{background:#2a1c0d;border-color:#ffa200;color:#fff}
+.cal-cell.has b{color:#fff}
+.cal-dots{display:flex;gap:3px;flex-wrap:wrap;justify-content:center}
+.cal-dots i{width:7px;height:7px;border-radius:50%;display:block}
+.cal .ev-chip{margin-top:16px}
+.ev-list-title{font-size:24px;margin-bottom:18px}
+.ev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.ev-card{background:linear-gradient(180deg,#151311,#100f0e);border:1px solid #2a251d;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.ev-card:hover{border-color:#ff7a00}
+.ev-card img{width:100%;aspect-ratio:1;object-fit:cover}
+.ev-body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.ev-meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px;font-weight:800}
+.ev-badge{background:#ff7a00;color:#fff;border-radius:999px;padding:3px 10px;font-size:11px;letter-spacing:.06em}
+.ev-badge.live{background:#d92d20}
+.ev-uf{border:1px solid #4a4234;border-radius:999px;padding:2px 9px;color:#cfc9bd}
+.ev-card h3{font-size:18px;line-height:1.3}
+.ev-when{color:#ffb25e;font-weight:700;font-size:14px}
+.ev-desc{color:#bdb4a4;font-size:14px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.ev-body .btn{margin-top:auto;align-self:flex-start}
+@media(max-width:640px){.cal{padding:14px}.cal-cell{min-height:48px;border-radius:10px}.ev-grid{grid-template-columns:1fr}}
