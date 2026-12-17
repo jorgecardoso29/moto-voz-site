@@ -109,7 +109,7 @@
     if (temMedalha && !window.MV_MEDALHAS && !medalhasPedidas) {
       medalhasPedidas = true;
       var sc = document.createElement('script');
-      sc.src = 'medalhas.js?v=20261217-1';
+      sc.src = 'medalhas.js?v=20261217-2';
       sc.onload = function () { if (lastData) renderOrig(lastData); };
       document.head.appendChild(sc);
     }
