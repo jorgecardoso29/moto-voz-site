@@ -76,7 +76,7 @@
         else if (item.el.dataset.num === 'events') valor = stats.totalEvents;
         else if (item.el.dataset.cat && stats.categories) valor = stats.categories[item.el.dataset.cat];
       }
-      item.final = typeof valor === 'number' ? valor : item.reserva;
+      item.final = typeof valor === 'number' ? Math.max(valor, item.reserva) : item.reserva;
       if (reduzido) mostrar(item, item.final);
     });
     verificarPosicoes();

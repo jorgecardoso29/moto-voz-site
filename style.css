@@ -219,3 +219,5 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
  .pp-duo{grid-template-columns:1fr}
  .passport{width:min(420px,100%);margin-inline:auto}
 }
+.map-title{font-size:clamp(26px,4.5vw,42px);font-weight:900;font-style:italic;line-height:1.12;margin-bottom:20px}
+.map-title em{color:#ff7a00}
