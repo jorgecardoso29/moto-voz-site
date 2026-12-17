@@ -59,13 +59,13 @@ figcaption{text-align:center;color:#a89f8f;margin-top:12px;font-weight:700}
 .faq details{background:#121110;border:1px solid #26221c;border-radius:18px;padding:20px 24px;margin-bottom:14px}
 .faq summary{font-weight:800;font-size:17px;cursor:pointer}
 .faq p{color:#cfc9bd;margin-top:10px}
-footer{border-top:1px solid #26221c;padding:48px 0 28px;background:#0a0a0b}
-.foot{display:flex;gap:32px;flex-wrap:wrap;align-items:flex-start}
+footer{border-top:1px solid #26221c;padding:36px 0 24px;background:#0a0a0b}
+.foot{display:flex;gap:24px 32px;flex-wrap:wrap;align-items:center}
 .foot img{width:64px;height:64px;border-radius:16px;object-fit:cover}
 .foot p{color:#a89f8f;max-width:320px}
-.foot nav{display:flex;flex-direction:column;gap:8px;margin-left:auto}
-.foot nav a{color:#cfc9bd;font-size:15px}
-.copy{color:#6f675a;font-size:13px;margin-top:32px}
+.foot nav{display:flex;flex-direction:row;flex-wrap:wrap;gap:10px 22px;margin-left:auto;max-width:640px;justify-content:flex-end;align-items:center}
+.foot nav a{color:#cfc9bd;font-size:15px;white-space:nowrap}
+.copy{color:#6f675a;font-size:13px;margin-top:22px}
 @media(max-width:900px){
  .nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#0d0c0b;padding:16px 20px 22px;border-bottom:1px solid #26221c}
  .nav.open{display:flex}
@@ -78,7 +78,7 @@ footer{border-top:1px solid #26221c;padding:48px 0 28px;background:#0a0a0b}
  .stats{grid-template-columns:1fr 1fr}
  .sec{padding:44px 0}
  .duo{grid-template-columns:1fr 1fr;gap:14px}
- .foot nav{margin-left:0}
+ .foot nav{margin-left:0;justify-content:flex-start;max-width:none}
 }
 
 /* Calendário de eventos reais do aplicativo */
