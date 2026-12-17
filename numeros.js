@@ -72,7 +72,11 @@
       if (item.final !== null) return;
       var valor = null;
       if (stats){
-        if (item.el.dataset.num === 'total') valor = stats.totalPlaces;
+        // Total soma lugares + rotas/desafios fixos (Serra, Via Urbana,
+        // Eu e Você), para bater com a soma das categorias exibidas.
+        if (item.el.dataset.num === 'total') valor = stats.totalPlaces + itens.reduce(function(soma, outro){
+          return soma + (outro.el.hasAttribute('data-count') ? outro.reserva : 0);
+        }, 0);
         else if (item.el.dataset.num === 'events') valor = stats.totalEvents;
         else if (item.el.dataset.cat && stats.categories) valor = stats.categories[item.el.dataset.cat];
       }
