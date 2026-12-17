@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T18:20:15.185Z",
+ "updatedAt": "2026-12-17T16:03:01.534Z",
  "source": "https://motovoz.com.br/api/public-places",
  "count": 354,
  "stats": {
@@ -26,7 +26,8 @@
    "lat": -22.8384835,
    "lng": -42.1031604,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/90663dc1-e23c-43a8-bca6-e080e842fc42/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/90663dc1-e23c-43a8-bca6-e080e842fc42/image?v=1797035565432",
+   "banner": "banners/90663dc1-e23c-43a8-bca6-e080e842fc42-1797035565432.jpg"
   },
   {
    "id": "bdec1557-afcc-4f16-99e3-c64aa0d35304",
@@ -38,7 +39,8 @@
    "lat": -21.7257059,
    "lng": -50.7216504,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/bdec1557-afcc-4f16-99e3-c64aa0d35304/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/bdec1557-afcc-4f16-99e3-c64aa0d35304/image?v=1797035565432",
+   "banner": "banners/bdec1557-afcc-4f16-99e3-c64aa0d35304-1797035565432.jpg"
   },
   {
    "id": "0188557a-c003-4b51-a5c0-c72f3f50f14a",
@@ -50,7 +52,8 @@
    "lat": -22.0434124,
    "lng": -45.6995247,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/0188557a-c003-4b51-a5c0-c72f3f50f14a/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/0188557a-c003-4b51-a5c0-c72f3f50f14a/image?v=1797035565432",
+   "banner": "banners/0188557a-c003-4b51-a5c0-c72f3f50f14a-1797035565432.jpg"
   },
   {
    "id": "f12c08c8-59f8-4604-95a0-a796732475e5",
@@ -62,7 +65,8 @@
    "lat": -23.6424673,
    "lng": -46.6998932,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f12c08c8-59f8-4604-95a0-a796732475e5/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/f12c08c8-59f8-4604-95a0-a796732475e5/image?v=1797035565432",
+   "banner": "banners/f12c08c8-59f8-4604-95a0-a796732475e5-1797035565432.jpg"
   },
   {
    "id": "5fb9b09f-8bf6-4590-965e-298ae2e01b81",
@@ -74,7 +78,8 @@
    "lat": -19.3921925,
    "lng": -40.0473961,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5fb9b09f-8bf6-4590-965e-298ae2e01b81/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5fb9b09f-8bf6-4590-965e-298ae2e01b81/image?v=1797035565432",
+   "banner": "banners/5fb9b09f-8bf6-4590-965e-298ae2e01b81-1797035565432.jpg"
   },
   {
    "id": "08c57a00-64c9-4de0-9469-a4644208340e",
@@ -86,7 +91,8 @@
    "lat": -8.88184,
    "lng": -36.48562,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/08c57a00-64c9-4de0-9469-a4644208340e/image?v=1797301500000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/08c57a00-64c9-4de0-9469-a4644208340e/image?v=1797301500000",
+   "banner": "banners/08c57a00-64c9-4de0-9469-a4644208340e-1797301500000.jpg"
   },
   {
    "id": "7ca6a319-43cd-4ec8-8e9a-4dd2d0cd2de7",
@@ -98,7 +104,8 @@
    "lat": -22.7491,
    "lng": -42.8751,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/7ca6a319-43cd-4ec8-8e9a-4dd2d0cd2de7/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/7ca6a319-43cd-4ec8-8e9a-4dd2d0cd2de7/image?v=1797035565432",
+   "banner": "banners/7ca6a319-43cd-4ec8-8e9a-4dd2d0cd2de7-1797035565432.jpg"
   },
   {
    "id": "5598dc5b-fcdc-47c8-9d2a-b8524347755b",
@@ -110,7 +117,8 @@
    "lat": -8.52519,
    "lng": -35.00736,
    "uf": null,
-   "imageUrl": "https://motovoz.com.br/api/public-places/5598dc5b-fcdc-47c8-9d2a-b8524347755b/image?v=1797301500000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5598dc5b-fcdc-47c8-9d2a-b8524347755b/image?v=1797301500000",
+   "banner": "banners/5598dc5b-fcdc-47c8-9d2a-b8524347755b-1797301500000.jpg"
   },
   {
    "id": "d97b0dae-5417-46f1-94f0-60c663144d0e",
@@ -122,7 +130,8 @@
    "lat": -16.8306942,
    "lng": -49.5404102,
    "uf": "GO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d97b0dae-5417-46f1-94f0-60c663144d0e/image?v=1797510701056"
+   "imageUrl": "https://motovoz.com.br/api/public-places/d97b0dae-5417-46f1-94f0-60c663144d0e/image?v=1797510701056",
+   "banner": "banners/d97b0dae-5417-46f1-94f0-60c663144d0e-1797510701056.jpg"
   },
   {
    "id": "3c857d40-0fd5-4ce5-b53f-35dc4af4d67a",
@@ -134,7 +143,8 @@
    "lat": -19.95855,
    "lng": -44.03991,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/3c857d40-0fd5-4ce5-b53f-35dc4af4d67a/image?v=1797339245351"
+   "imageUrl": "https://motovoz.com.br/api/public-places/3c857d40-0fd5-4ce5-b53f-35dc4af4d67a/image?v=1797339245351",
+   "banner": "banners/3c857d40-0fd5-4ce5-b53f-35dc4af4d67a-1797339245351.jpg"
   },
   {
    "id": "79164149-b076-4179-a9e4-1956b16a323c",
@@ -146,7 +156,8 @@
    "lat": -22.65128,
    "lng": -43.02631,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/79164149-b076-4179-a9e4-1956b16a323c/image?v=1797301500000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/79164149-b076-4179-a9e4-1956b16a323c/image?v=1797301500000",
+   "banner": "banners/79164149-b076-4179-a9e4-1956b16a323c-1797301500000.jpg"
   },
   {
    "id": "657da5d5-75f1-4ae7-b9da-77198b732abd",
@@ -158,7 +169,8 @@
    "lat": -8.732,
    "lng": -63.869,
    "uf": "RO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/657da5d5-75f1-4ae7-b9da-77198b732abd/image?v=1797510700971"
+   "imageUrl": "https://motovoz.com.br/api/public-places/657da5d5-75f1-4ae7-b9da-77198b732abd/image?v=1797510700971",
+   "banner": "banners/657da5d5-75f1-4ae7-b9da-77198b732abd-1797510700971.jpg"
   },
   {
    "id": "ce0955cc-125b-4765-9fe3-18b0d21b8f08",
@@ -170,7 +182,8 @@
    "lat": -6.37341,
    "lng": -37.82626,
    "uf": "PB",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ce0955cc-125b-4765-9fe3-18b0d21b8f08/image?v=1797488735106"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ce0955cc-125b-4765-9fe3-18b0d21b8f08/image?v=1797488735106",
+   "banner": "banners/ce0955cc-125b-4765-9fe3-18b0d21b8f08-1797488735106.jpg"
   },
   {
    "id": "e1cc2898-f171-43e9-84c9-820cbc7259fd",
@@ -182,7 +195,8 @@
    "lat": -7.902,
    "lng": -36.048,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/e1cc2898-f171-43e9-84c9-820cbc7259fd/image?v=1797510701043"
+   "imageUrl": "https://motovoz.com.br/api/public-places/e1cc2898-f171-43e9-84c9-820cbc7259fd/image?v=1797510701043",
+   "banner": "banners/e1cc2898-f171-43e9-84c9-820cbc7259fd-1797510701043.jpg"
   },
   {
    "id": "0a2ee01b-2ba0-46f3-a9a0-097d4988e56c",
@@ -194,7 +208,8 @@
    "lat": -22.9520235,
    "lng": -46.5418586,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/0a2ee01b-2ba0-46f3-a9a0-097d4988e56c/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/0a2ee01b-2ba0-46f3-a9a0-097d4988e56c/image?v=1797035565432",
+   "banner": "banners/0a2ee01b-2ba0-46f3-a9a0-097d4988e56c-1797035565432.jpg"
   },
   {
    "id": "daa240ea-e02a-49d9-8e75-ec6445886e5c",
@@ -206,7 +221,8 @@
    "lat": -16.71261,
    "lng": -39.11454,
    "uf": null,
-   "imageUrl": "https://motovoz.com.br/api/public-places/daa240ea-e02a-49d9-8e75-ec6445886e5c/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/daa240ea-e02a-49d9-8e75-ec6445886e5c/image?v=1797368400000",
+   "banner": "banners/daa240ea-e02a-49d9-8e75-ec6445886e5c-1797368400000.jpg"
   },
   {
    "id": "8a882d8f-4a4a-436f-ab7c-49b69faf01eb",
@@ -218,7 +234,8 @@
    "lat": -22.95134,
    "lng": -46.54089,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/8a882d8f-4a4a-436f-ab7c-49b69faf01eb/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/8a882d8f-4a4a-436f-ab7c-49b69faf01eb/image?v=1797373819976",
+   "banner": "banners/8a882d8f-4a4a-436f-ab7c-49b69faf01eb-1797373819976.jpg"
   },
   {
    "id": "5fed59aa-e673-4779-b906-cec12faf0a44",
@@ -230,7 +247,8 @@
    "lat": -1.5519,
    "lng": -47.1144,
    "uf": "PA",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5fed59aa-e673-4779-b906-cec12faf0a44/image?v=1797488689105"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5fed59aa-e673-4779-b906-cec12faf0a44/image?v=1797488689105",
+   "banner": "banners/5fed59aa-e673-4779-b906-cec12faf0a44-1797488689105.jpg"
   },
   {
    "id": "a54be5ad-a8ea-4083-b070-483f3d2b8234",
@@ -242,7 +260,8 @@
    "lat": -2.48858,
    "lng": -44.12743,
    "uf": "MA",
-   "imageUrl": "https://motovoz.com.br/api/public-places/a54be5ad-a8ea-4083-b070-483f3d2b8234/image?v=1797488690011"
+   "imageUrl": "https://motovoz.com.br/api/public-places/a54be5ad-a8ea-4083-b070-483f3d2b8234/image?v=1797488690011",
+   "banner": "banners/a54be5ad-a8ea-4083-b070-483f3d2b8234-1797488690011.jpg"
   },
   {
    "id": "6b54856e-5c4f-4a17-a7fc-b49377b5f85d",
@@ -254,7 +273,8 @@
    "lat": -29.07952,
    "lng": -51.55408,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/6b54856e-5c4f-4a17-a7fc-b49377b5f85d/image?v=1797488707576"
+   "imageUrl": "https://motovoz.com.br/api/public-places/6b54856e-5c4f-4a17-a7fc-b49377b5f85d/image?v=1797488707576",
+   "banner": "banners/6b54856e-5c4f-4a17-a7fc-b49377b5f85d-1797488707576.jpg"
   },
   {
    "id": "35225912-9c56-415b-a73a-4b29aebb3c95",
@@ -266,7 +286,8 @@
    "lat": -1.38254,
    "lng": -48.43843,
    "uf": "PA",
-   "imageUrl": "https://motovoz.com.br/api/public-places/35225912-9c56-415b-a73a-4b29aebb3c95/image?v=1797488756907"
+   "imageUrl": "https://motovoz.com.br/api/public-places/35225912-9c56-415b-a73a-4b29aebb3c95/image?v=1797488756907",
+   "banner": "banners/35225912-9c56-415b-a73a-4b29aebb3c95-1797488756907.jpg"
   },
   {
    "id": "70fc7620-c0f8-4102-929a-6a84c1cf4fc6",
@@ -278,7 +299,8 @@
    "lat": -27.36694,
    "lng": -52.77486,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/70fc7620-c0f8-4102-929a-6a84c1cf4fc6/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/70fc7620-c0f8-4102-929a-6a84c1cf4fc6/image?v=1797373819976",
+   "banner": "banners/70fc7620-c0f8-4102-929a-6a84c1cf4fc6-1797373819976.jpg"
   },
   {
    "id": "9acec016-51d9-463d-a27a-c9fc45659b84",
@@ -290,7 +312,8 @@
    "lat": -6.843,
    "lng": -38.315,
    "uf": "PB",
-   "imageUrl": "https://motovoz.com.br/api/public-places/9acec016-51d9-463d-a27a-c9fc45659b84/image?v=1797510701042"
+   "imageUrl": "https://motovoz.com.br/api/public-places/9acec016-51d9-463d-a27a-c9fc45659b84/image?v=1797510701042",
+   "banner": "banners/9acec016-51d9-463d-a27a-c9fc45659b84-1797510701042.jpg"
   },
   {
    "id": "3efb4346-66db-4649-b030-43ddc92a0617",
@@ -302,7 +325,8 @@
    "lat": -7.473,
    "lng": -37.274,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/3efb4346-66db-4649-b030-43ddc92a0617/image?v=1797510701038"
+   "imageUrl": "https://motovoz.com.br/api/public-places/3efb4346-66db-4649-b030-43ddc92a0617/image?v=1797510701038",
+   "banner": "banners/3efb4346-66db-4649-b030-43ddc92a0617-1797510701038.jpg"
   },
   {
    "id": "20c15df8-2f34-416a-82e8-b9269f530ec9",
@@ -314,7 +338,8 @@
    "lat": -16.44337,
    "lng": -39.0745,
    "uf": "BA",
-   "imageUrl": "https://motovoz.com.br/api/public-places/20c15df8-2f34-416a-82e8-b9269f530ec9/image?v=1797488738912"
+   "imageUrl": "https://motovoz.com.br/api/public-places/20c15df8-2f34-416a-82e8-b9269f530ec9/image?v=1797488738912",
+   "banner": "banners/20c15df8-2f34-416a-82e8-b9269f530ec9-1797488738912.jpg"
   },
   {
    "id": "6ca8447e-6d07-4f43-ae6d-e017e54f73d7",
@@ -326,7 +351,8 @@
    "lat": -7.213,
    "lng": -39.315,
    "uf": "CE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/6ca8447e-6d07-4f43-ae6d-e017e54f73d7/image?v=1797510701045"
+   "imageUrl": "https://motovoz.com.br/api/public-places/6ca8447e-6d07-4f43-ae6d-e017e54f73d7/image?v=1797510701045",
+   "banner": "banners/6ca8447e-6d07-4f43-ae6d-e017e54f73d7-1797510701045.jpg"
   },
   {
    "id": "4f3148f2-dab5-4f19-bfe9-565d34276a2a",
@@ -338,7 +364,8 @@
    "lat": -29.965216,
    "lng": -50.120627,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/4f3148f2-dab5-4f19-bfe9-565d34276a2a/image?v=1797501600000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/4f3148f2-dab5-4f19-bfe9-565d34276a2a/image?v=1797501600000",
+   "banner": "banners/4f3148f2-dab5-4f19-bfe9-565d34276a2a-1797501600000.jpg"
   },
   {
    "id": "05e157da-6e3a-4782-aa49-361c33f3f8ac",
@@ -350,7 +377,8 @@
    "lat": -16.67931,
    "lng": -49.25645,
    "uf": "GO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/05e157da-6e3a-4782-aa49-361c33f3f8ac/image?v=1797488694170"
+   "imageUrl": "https://motovoz.com.br/api/public-places/05e157da-6e3a-4782-aa49-361c33f3f8ac/image?v=1797488694170",
+   "banner": "banners/05e157da-6e3a-4782-aa49-361c33f3f8ac-1797488694170.jpg"
   },
   {
    "id": "5dc4377b-79fe-4f4a-ae0d-3a41a89cbd1c",
@@ -362,7 +390,8 @@
    "lat": -1.20392,
    "lng": -46.02195,
    "uf": "MA",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5dc4377b-79fe-4f4a-ae0d-3a41a89cbd1c/image?v=1797488739548"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5dc4377b-79fe-4f4a-ae0d-3a41a89cbd1c/image?v=1797488739548",
+   "banner": "banners/5dc4377b-79fe-4f4a-ae0d-3a41a89cbd1c-1797488739548.jpg"
   },
   {
    "id": "9331922c-622e-4fc4-9412-8a1df86b1eca",
@@ -374,7 +403,8 @@
    "lat": -6.60206,
    "lng": -35.62649,
    "uf": "PB",
-   "imageUrl": "https://motovoz.com.br/api/public-places/9331922c-622e-4fc4-9412-8a1df86b1eca/image?v=1797488741404"
+   "imageUrl": "https://motovoz.com.br/api/public-places/9331922c-622e-4fc4-9412-8a1df86b1eca/image?v=1797488741404",
+   "banner": "banners/9331922c-622e-4fc4-9412-8a1df86b1eca-1797488741404.jpg"
   },
   {
    "id": "da4b0292-1f0f-4793-ab87-25ab39910758",
@@ -386,7 +416,8 @@
    "lat": -1.417,
    "lng": -48.461,
    "uf": "PA",
-   "imageUrl": "https://motovoz.com.br/api/public-places/da4b0292-1f0f-4793-ab87-25ab39910758/image?v=1797510700964"
+   "imageUrl": "https://motovoz.com.br/api/public-places/da4b0292-1f0f-4793-ab87-25ab39910758/image?v=1797510700964",
+   "banner": "banners/da4b0292-1f0f-4793-ab87-25ab39910758-1797510700964.jpg"
   },
   {
    "id": "6abdc090-f4dc-4a25-9419-c46254cfdc73",
@@ -398,7 +429,8 @@
    "lat": -26.747746,
    "lng": -49.1779698,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/6abdc090-f4dc-4a25-9419-c46254cfdc73/image?v=1797368020530"
+   "imageUrl": "https://motovoz.com.br/api/public-places/6abdc090-f4dc-4a25-9419-c46254cfdc73/image?v=1797368020530",
+   "banner": "banners/6abdc090-f4dc-4a25-9419-c46254cfdc73-1797368020530.jpg"
   },
   {
    "id": "e7d333bf-6c2f-4220-bd54-433e08240642",
@@ -410,7 +442,8 @@
    "lat": -32.55987,
    "lng": -53.38141,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/e7d333bf-6c2f-4220-bd54-433e08240642/image?v=1797339245351"
+   "imageUrl": "https://motovoz.com.br/api/public-places/e7d333bf-6c2f-4220-bd54-433e08240642/image?v=1797339245351",
+   "banner": "banners/e7d333bf-6c2f-4220-bd54-433e08240642-1797339245351.jpg"
   },
   {
    "id": "7e061c59-f58b-4f6e-9998-7b32f60de6f5",
@@ -422,7 +455,8 @@
    "lat": -7.94035,
    "lng": -34.87912,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/7e061c59-f58b-4f6e-9998-7b32f60de6f5/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/7e061c59-f58b-4f6e-9998-7b32f60de6f5/image?v=1797373819976",
+   "banner": "banners/7e061c59-f58b-4f6e-9998-7b32f60de6f5-1797373819976.jpg"
   },
   {
    "id": "194f77ab-06ab-4af0-b6f4-11528a84adee",
@@ -434,7 +468,8 @@
    "lat": -23.1922878,
    "lng": -46.8981059,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/194f77ab-06ab-4af0-b6f4-11528a84adee/image?v=1797366900000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/194f77ab-06ab-4af0-b6f4-11528a84adee/image?v=1797366900000",
+   "banner": "banners/194f77ab-06ab-4af0-b6f4-11528a84adee-1797366900000.jpg"
   },
   {
    "id": "f8843e41-44a9-45f0-81c6-5ef98b1f966a",
@@ -446,7 +481,8 @@
    "lat": -21.6762861,
    "lng": -45.9211696,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f8843e41-44a9-45f0-81c6-5ef98b1f966a/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/f8843e41-44a9-45f0-81c6-5ef98b1f966a/image?v=1797035565432",
+   "banner": "banners/f8843e41-44a9-45f0-81c6-5ef98b1f966a-1797035565432.jpg"
   },
   {
    "id": "f3c58c83-cec8-4581-b7fb-014a547dadb1",
@@ -458,7 +494,8 @@
    "lat": -20.37134,
    "lng": -40.68479,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f3c58c83-cec8-4581-b7fb-014a547dadb1/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/f3c58c83-cec8-4581-b7fb-014a547dadb1/image?v=1797035565432",
+   "banner": "banners/f3c58c83-cec8-4581-b7fb-014a547dadb1-1797035565432.jpg"
   },
   {
    "id": "09a2106a-6534-459c-9761-ad72efa46e6a",
@@ -470,7 +507,8 @@
    "lat": -20.6935669,
    "lng": -40.691327,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/09a2106a-6534-459c-9761-ad72efa46e6a/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/09a2106a-6534-459c-9761-ad72efa46e6a/image?v=1797035565432",
+   "banner": "banners/09a2106a-6534-459c-9761-ad72efa46e6a-1797035565432.jpg"
   },
   {
    "id": "f15a4b73-2710-4660-a554-629e27f83516",
@@ -482,7 +520,8 @@
    "lat": -22.87418,
    "lng": -43.42832,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f15a4b73-2710-4660-a554-629e27f83516/image?v=1797488699723"
+   "imageUrl": "https://motovoz.com.br/api/public-places/f15a4b73-2710-4660-a554-629e27f83516/image?v=1797488699723",
+   "banner": "banners/f15a4b73-2710-4660-a554-629e27f83516-1797488699723.jpg"
   },
   {
    "id": "dee63a3e-37a5-498d-90e2-481f687aa7b5",
@@ -494,7 +533,8 @@
    "lat": -7.74375,
    "lng": -35.60236,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/dee63a3e-37a5-498d-90e2-481f687aa7b5/image?v=1797488762285"
+   "imageUrl": "https://motovoz.com.br/api/public-places/dee63a3e-37a5-498d-90e2-481f687aa7b5/image?v=1797488762285",
+   "banner": "banners/dee63a3e-37a5-498d-90e2-481f687aa7b5-1797488762285.jpg"
   },
   {
    "id": "1674afe2-5939-4d77-a0e5-2baeb1b63c8f",
@@ -506,7 +546,8 @@
    "lat": -27.9453057,
    "lng": -50.5077419,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/1674afe2-5939-4d77-a0e5-2baeb1b63c8f/image?v=1797368006763"
+   "imageUrl": "https://motovoz.com.br/api/public-places/1674afe2-5939-4d77-a0e5-2baeb1b63c8f/image?v=1797368006763",
+   "banner": "banners/1674afe2-5939-4d77-a0e5-2baeb1b63c8f-1797368006763.jpg"
   },
   {
    "id": "253e9d21-ffdf-488d-bdd6-929510a73dde",
@@ -518,7 +559,8 @@
    "lat": -22.9102,
    "lng": -43.23237,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/253e9d21-ffdf-488d-bdd6-929510a73dde/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/253e9d21-ffdf-488d-bdd6-929510a73dde/image?v=1797373819976",
+   "banner": "banners/253e9d21-ffdf-488d-bdd6-929510a73dde-1797373819976.jpg"
   },
   {
    "id": "22860098-0834-41c4-afd6-bfb8e1327026",
@@ -530,7 +572,8 @@
    "lat": -21.215816,
    "lng": -41.879813,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/22860098-0834-41c4-afd6-bfb8e1327026/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/22860098-0834-41c4-afd6-bfb8e1327026/image?v=1797035565432",
+   "banner": "banners/22860098-0834-41c4-afd6-bfb8e1327026-1797035565432.jpg"
   },
   {
    "id": "f5dc380b-7d5c-4203-a141-4bc02b482542",
@@ -542,7 +585,8 @@
    "lat": -20.8383793,
    "lng": -40.7610895,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f5dc380b-7d5c-4203-a141-4bc02b482542/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/f5dc380b-7d5c-4203-a141-4bc02b482542/image?v=1797035565432",
+   "banner": "banners/f5dc380b-7d5c-4203-a141-4bc02b482542-1797035565432.jpg"
   },
   {
    "id": "ec27ea76-7a9a-4e8e-b45d-42ca2afa9490",
@@ -554,7 +598,8 @@
    "lat": -19.93159,
    "lng": -43.95059,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ec27ea76-7a9a-4e8e-b45d-42ca2afa9490/image?v=1797488700817"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ec27ea76-7a9a-4e8e-b45d-42ca2afa9490/image?v=1797488700817",
+   "banner": "banners/ec27ea76-7a9a-4e8e-b45d-42ca2afa9490-1797488700817.jpg"
   },
   {
    "id": "f099bc05-c305-4a76-849f-af72addded3b",
@@ -566,7 +611,8 @@
    "lat": -3.90069,
    "lng": -38.35143,
    "uf": "CE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f099bc05-c305-4a76-849f-af72addded3b/image?v=1797488716681"
+   "imageUrl": "https://motovoz.com.br/api/public-places/f099bc05-c305-4a76-849f-af72addded3b/image?v=1797488716681",
+   "banner": "banners/f099bc05-c305-4a76-849f-af72addded3b-1797488716681.jpg"
   },
   {
    "id": "11c58845-a9a5-4a49-aea1-bfc5626a1151",
@@ -578,7 +624,8 @@
    "lat": -26.72944,
    "lng": -52.71713,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/11c58845-a9a5-4a49-aea1-bfc5626a1151/image?v=1797488772999"
+   "imageUrl": "https://motovoz.com.br/api/public-places/11c58845-a9a5-4a49-aea1-bfc5626a1151/image?v=1797488772999",
+   "banner": "banners/11c58845-a9a5-4a49-aea1-bfc5626a1151-1797488772999.jpg"
   },
   {
    "id": "c5b480ac-c151-4e11-8a2d-14b135cbed63",
@@ -590,7 +637,8 @@
    "lat": -22.9306,
    "lng": -46.2764,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/c5b480ac-c151-4e11-8a2d-14b135cbed63/image?v=1797510700854"
+   "imageUrl": "https://motovoz.com.br/api/public-places/c5b480ac-c151-4e11-8a2d-14b135cbed63/image?v=1797510700854",
+   "banner": "banners/c5b480ac-c151-4e11-8a2d-14b135cbed63-1797510700854.jpg"
   },
   {
    "id": "96704696-e26a-4276-a777-9f286e7067f7",
@@ -602,7 +650,8 @@
    "lat": -23.0139,
    "lng": -47.5306,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/96704696-e26a-4276-a777-9f286e7067f7/image?v=1797510700856"
+   "imageUrl": "https://motovoz.com.br/api/public-places/96704696-e26a-4276-a777-9f286e7067f7/image?v=1797510700856",
+   "banner": "banners/96704696-e26a-4276-a777-9f286e7067f7-1797510700856.jpg"
   },
   {
    "id": "b9468501-019c-4a71-b298-35475dc0ea46",
@@ -614,7 +663,8 @@
    "lat": -27.48611,
    "lng": -48.40387,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/b9468501-019c-4a71-b298-35475dc0ea46/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/b9468501-019c-4a71-b298-35475dc0ea46/image?v=1797368400000",
+   "banner": "banners/b9468501-019c-4a71-b298-35475dc0ea46-1797368400000.jpg"
   },
   {
    "id": "e24a3250-35d9-47cc-a58f-50e9e3fa3cf8",
@@ -626,7 +676,8 @@
    "lat": -22.92964,
    "lng": -46.27515,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/e24a3250-35d9-47cc-a58f-50e9e3fa3cf8/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/e24a3250-35d9-47cc-a58f-50e9e3fa3cf8/image?v=1797373819976",
+   "banner": "banners/e24a3250-35d9-47cc-a58f-50e9e3fa3cf8-1797373819976.jpg"
   },
   {
    "id": "2714ade7-6226-4f48-9b9a-e58369a955fb",
@@ -638,7 +689,8 @@
    "lat": -26.26844,
    "lng": -52.70548,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/2714ade7-6226-4f48-9b9a-e58369a955fb/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/2714ade7-6226-4f48-9b9a-e58369a955fb/image?v=1797373819976",
+   "banner": "banners/2714ade7-6226-4f48-9b9a-e58369a955fb-1797373819976.jpg"
   },
   {
    "id": "a05c0cf0-f651-4cc0-b715-9c9e7da5ba7d",
@@ -650,7 +702,8 @@
    "lat": -25.4320193,
    "lng": -49.3566376,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/a05c0cf0-f651-4cc0-b715-9c9e7da5ba7d/image?v=1797346800000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/a05c0cf0-f651-4cc0-b715-9c9e7da5ba7d/image?v=1797346800000",
+   "banner": "banners/a05c0cf0-f651-4cc0-b715-9c9e7da5ba7d-1797346800000.jpg"
   },
   {
    "id": "ecd9aee0-9071-4167-8ebb-53e9651d284a",
@@ -662,7 +715,8 @@
    "lat": -16.6659862,
    "lng": -49.3085093,
    "uf": "GO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ecd9aee0-9071-4167-8ebb-53e9651d284a/image?v=1797510701052"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ecd9aee0-9071-4167-8ebb-53e9651d284a/image?v=1797510701052",
+   "banner": "banners/ecd9aee0-9071-4167-8ebb-53e9651d284a-1797510701052.jpg"
   },
   {
    "id": "433fdbd4-5337-4300-8017-8bdbdb3a8ffa",
@@ -674,7 +728,8 @@
    "lat": -8.116,
    "lng": -34.914,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/433fdbd4-5337-4300-8017-8bdbdb3a8ffa/image?v=1797510701034"
+   "imageUrl": "https://motovoz.com.br/api/public-places/433fdbd4-5337-4300-8017-8bdbdb3a8ffa/image?v=1797510701034",
+   "banner": "banners/433fdbd4-5337-4300-8017-8bdbdb3a8ffa-1797510701034.jpg"
   },
   {
    "id": "fa48ea79-a7ce-42aa-bbfe-f0b675b24286",
@@ -686,7 +741,8 @@
    "lat": -18.086406,
    "lng": -39.551408,
    "uf": "BA",
-   "imageUrl": "https://motovoz.com.br/api/public-places/fa48ea79-a7ce-42aa-bbfe-f0b675b24286/image?v=1797368006763"
+   "imageUrl": "https://motovoz.com.br/api/public-places/fa48ea79-a7ce-42aa-bbfe-f0b675b24286/image?v=1797368006763",
+   "banner": "banners/fa48ea79-a7ce-42aa-bbfe-f0b675b24286-1797368006763.jpg"
   },
   {
    "id": "633cfcf1-28ed-4650-875a-e2e7d930e458",
@@ -698,7 +754,8 @@
    "lat": -23.49847,
    "lng": -46.45065,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/633cfcf1-28ed-4650-875a-e2e7d930e458/image?v=1797301500000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/633cfcf1-28ed-4650-875a-e2e7d930e458/image?v=1797301500000",
+   "banner": "banners/633cfcf1-28ed-4650-875a-e2e7d930e458-1797301500000.jpg"
   },
   {
    "id": "c5b1758e-14b7-4235-9c6d-4252b6e92af0",
@@ -710,7 +767,8 @@
    "lat": -29.4561902,
    "lng": -51.9525403,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/c5b1758e-14b7-4235-9c6d-4252b6e92af0/image?v=1797368006763"
+   "imageUrl": "https://motovoz.com.br/api/public-places/c5b1758e-14b7-4235-9c6d-4252b6e92af0/image?v=1797368006763",
+   "banner": "banners/c5b1758e-14b7-4235-9c6d-4252b6e92af0-1797368006763.jpg"
   },
   {
    "id": "23743846-4d69-4479-8e98-b65899bc63d9",
@@ -722,7 +780,8 @@
    "lat": -23.7231528,
    "lng": -46.5430806,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/23743846-4d69-4479-8e98-b65899bc63d9/image?v=1797346800000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/23743846-4d69-4479-8e98-b65899bc63d9/image?v=1797346800000",
+   "banner": "banners/23743846-4d69-4479-8e98-b65899bc63d9-1797346800000.jpg"
   },
   {
    "id": "13a4a7ef-d13d-48b7-935e-01f0ca608849",
@@ -734,7 +793,8 @@
    "lat": -29.36868,
    "lng": -50.87842,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/13a4a7ef-d13d-48b7-935e-01f0ca608849/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/13a4a7ef-d13d-48b7-935e-01f0ca608849/image?v=1797373819976",
+   "banner": "banners/13a4a7ef-d13d-48b7-935e-01f0ca608849-1797373819976.jpg"
   },
   {
    "id": "17c50f7e-58a6-4c07-92e3-220a7c4f635a",
@@ -746,7 +806,8 @@
    "lat": -28.64461,
    "lng": -53.60645,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/17c50f7e-58a6-4c07-92e3-220a7c4f635a/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/17c50f7e-58a6-4c07-92e3-220a7c4f635a/image?v=1797373819976",
+   "banner": "banners/17c50f7e-58a6-4c07-92e3-220a7c4f635a-1797373819976.jpg"
   },
   {
    "id": "92828c92-9471-4dfc-bcc0-28a243f5fdcc",
@@ -758,7 +819,8 @@
    "lat": -28.64143,
    "lng": -53.60303,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/92828c92-9471-4dfc-bcc0-28a243f5fdcc/image?v=1797301500000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/92828c92-9471-4dfc-bcc0-28a243f5fdcc/image?v=1797301500000",
+   "banner": "banners/92828c92-9471-4dfc-bcc0-28a243f5fdcc-1797301500000.jpg"
   },
   {
    "id": "7f377c1a-c420-4edd-838d-74c49bcee818",
@@ -770,7 +832,8 @@
    "lat": -19.8638036,
    "lng": -43.9749287,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/7f377c1a-c420-4edd-838d-74c49bcee818/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/7f377c1a-c420-4edd-838d-74c49bcee818/image?v=1797035565432",
+   "banner": "banners/7f377c1a-c420-4edd-838d-74c49bcee818-1797035565432.jpg"
   },
   {
    "id": "ab4ebf3d-2177-4dba-ac90-9ae7129299c8",
@@ -782,7 +845,8 @@
    "lat": -23.2838893,
    "lng": -47.6738231,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ab4ebf3d-2177-4dba-ac90-9ae7129299c8/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ab4ebf3d-2177-4dba-ac90-9ae7129299c8/image?v=1797035565432",
+   "banner": "banners/ab4ebf3d-2177-4dba-ac90-9ae7129299c8-1797035565432.jpg"
   },
   {
    "id": "413f63e0-f20a-46de-b388-b2116ab95e6b",
@@ -794,7 +858,8 @@
    "lat": -21.46824,
    "lng": -46.7493221,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/413f63e0-f20a-46de-b388-b2116ab95e6b/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/413f63e0-f20a-46de-b388-b2116ab95e6b/image?v=1797035565432",
+   "banner": "banners/413f63e0-f20a-46de-b388-b2116ab95e6b-1797035565432.jpg"
   },
   {
    "id": "5adccec5-7bc5-495b-92ea-fff197c8aeb1",
@@ -806,7 +871,8 @@
    "lat": -27.0013,
    "lng": -48.63793,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5adccec5-7bc5-495b-92ea-fff197c8aeb1/image?v=1797488708385"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5adccec5-7bc5-495b-92ea-fff197c8aeb1/image?v=1797488708385",
+   "banner": "banners/5adccec5-7bc5-495b-92ea-fff197c8aeb1-1797488708385.jpg"
   },
   {
    "id": "870996d6-da4c-4a3a-9fc2-10c46be5de25",
@@ -818,7 +884,8 @@
    "lat": -5.82912,
    "lng": -35.20234,
    "uf": "RN",
-   "imageUrl": "https://motovoz.com.br/api/public-places/870996d6-da4c-4a3a-9fc2-10c46be5de25/image?v=1797488765467"
+   "imageUrl": "https://motovoz.com.br/api/public-places/870996d6-da4c-4a3a-9fc2-10c46be5de25/image?v=1797488765467",
+   "banner": "banners/870996d6-da4c-4a3a-9fc2-10c46be5de25-1797488765467.jpg"
   },
   {
    "id": "d4cab61e-5627-4846-8033-ac67580ad089",
@@ -830,7 +897,8 @@
    "lat": -23.59765,
    "lng": -46.6531,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d4cab61e-5627-4846-8033-ac67580ad089/image?v=1797488702318"
+   "imageUrl": "https://motovoz.com.br/api/public-places/d4cab61e-5627-4846-8033-ac67580ad089/image?v=1797488702318",
+   "banner": "banners/d4cab61e-5627-4846-8033-ac67580ad089-1797488702318.jpg"
   },
   {
    "id": "88c7ab30-fca9-490f-a11b-6d727f600ec5",
@@ -842,7 +910,8 @@
    "lat": -29.78072,
    "lng": -50.02686,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/88c7ab30-fca9-490f-a11b-6d727f600ec5/image?v=1797488709795"
+   "imageUrl": "https://motovoz.com.br/api/public-places/88c7ab30-fca9-490f-a11b-6d727f600ec5/image?v=1797488709795",
+   "banner": "banners/88c7ab30-fca9-490f-a11b-6d727f600ec5-1797488709795.jpg"
   },
   {
    "id": "749e810a-fd89-4221-845d-dbf784c2771c",
@@ -854,7 +923,8 @@
    "lat": -8.7288018,
    "lng": -35.0942471,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/749e810a-fd89-4221-845d-dbf784c2771c/image?v=1797488717511"
+   "imageUrl": "https://motovoz.com.br/api/public-places/749e810a-fd89-4221-845d-dbf784c2771c/image?v=1797488717511",
+   "banner": "banners/749e810a-fd89-4221-845d-dbf784c2771c-1797488717511.jpg"
   },
   {
    "id": "8048c309-8030-48a6-bfaf-d6b8fc0e4509",
@@ -866,7 +936,8 @@
    "lat": -25.89902,
    "lng": -48.56665,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/8048c309-8030-48a6-bfaf-d6b8fc0e4509/image?v=1797488731941"
+   "imageUrl": "https://motovoz.com.br/api/public-places/8048c309-8030-48a6-bfaf-d6b8fc0e4509/image?v=1797488731941",
+   "banner": "banners/8048c309-8030-48a6-bfaf-d6b8fc0e4509-1797488731941.jpg"
   },
   {
    "id": "ce54a963-69e2-4ef0-9e73-61c0314c08e0",
@@ -878,7 +949,8 @@
    "lat": -19.3306,
    "lng": -45.2239,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ce54a963-69e2-4ef0-9e73-61c0314c08e0/image?v=1797510700858"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ce54a963-69e2-4ef0-9e73-61c0314c08e0/image?v=1797510700858",
+   "banner": "banners/ce54a963-69e2-4ef0-9e73-61c0314c08e0-1797510700858.jpg"
   },
   {
    "id": "acba6efd-a63b-4906-892b-2ca0709998fd",
@@ -890,7 +962,8 @@
    "lat": -29.8244862,
    "lng": -51.3225603,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/acba6efd-a63b-4906-892b-2ca0709998fd/image?v=1797346800000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/acba6efd-a63b-4906-892b-2ca0709998fd/image?v=1797346800000",
+   "banner": "banners/acba6efd-a63b-4906-892b-2ca0709998fd-1797346800000.jpg"
   },
   {
    "id": "c1f3eb0d-eea0-4ca9-9324-395b560880e1",
@@ -902,7 +975,8 @@
    "lat": -29.82381,
    "lng": -51.32087,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/c1f3eb0d-eea0-4ca9-9324-395b560880e1/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/c1f3eb0d-eea0-4ca9-9324-395b560880e1/image?v=1797373819976",
+   "banner": "banners/c1f3eb0d-eea0-4ca9-9324-395b560880e1-1797373819976.jpg"
   },
   {
    "id": "a55f9bda-cd9a-41ea-a88f-c7faa327f283",
@@ -914,7 +988,8 @@
    "lat": -23.5709078,
    "lng": -46.6002905,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/a55f9bda-cd9a-41ea-a88f-c7faa327f283/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/a55f9bda-cd9a-41ea-a88f-c7faa327f283/image?v=1797368400000",
+   "banner": "banners/a55f9bda-cd9a-41ea-a88f-c7faa327f283-1797368400000.jpg"
   },
   {
    "id": "2444f4d8-64dc-4751-8fb8-37c8833e6417",
@@ -926,7 +1001,8 @@
    "lat": -19.9203097,
    "lng": -43.9339961,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/2444f4d8-64dc-4751-8fb8-37c8833e6417/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/2444f4d8-64dc-4751-8fb8-37c8833e6417/image?v=1797368400000",
+   "banner": "banners/2444f4d8-64dc-4751-8fb8-37c8833e6417-1797368400000.jpg"
   },
   {
    "id": "4089ca56-78d0-4c39-a58f-985df15d1eb9",
@@ -938,7 +1014,8 @@
    "lat": -14.5290579,
    "lng": -40.3664724,
    "uf": "BA",
-   "imageUrl": "https://motovoz.com.br/api/public-places/4089ca56-78d0-4c39-a58f-985df15d1eb9/image?v=1797346800000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/4089ca56-78d0-4c39-a58f-985df15d1eb9/image?v=1797346800000",
+   "banner": "banners/4089ca56-78d0-4c39-a58f-985df15d1eb9-1797346800000.jpg"
   },
   {
    "id": "70d60384-2933-412d-9dae-16b024b38a45",
@@ -950,7 +1027,8 @@
    "lat": -12.934,
    "lng": -38.386,
    "uf": "BA",
-   "imageUrl": "https://motovoz.com.br/api/public-places/70d60384-2933-412d-9dae-16b024b38a45/image?v=1797510701035"
+   "imageUrl": "https://motovoz.com.br/api/public-places/70d60384-2933-412d-9dae-16b024b38a45/image?v=1797510701035",
+   "banner": "banners/70d60384-2933-412d-9dae-16b024b38a45-1797510701035.jpg"
   },
   {
    "id": "d34d066e-757d-4244-8fdf-28c5d14faf65",
@@ -962,7 +1040,8 @@
    "lat": -29.17382,
    "lng": -51.34614,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d34d066e-757d-4244-8fdf-28c5d14faf65/image?v=1797488787923"
+   "imageUrl": "https://motovoz.com.br/api/public-places/d34d066e-757d-4244-8fdf-28c5d14faf65/image?v=1797488787923",
+   "banner": "banners/d34d066e-757d-4244-8fdf-28c5d14faf65-1797488787923.jpg"
   },
   {
    "id": "62c6c90d-f51e-4256-90ca-c73e66df9aa2",
@@ -974,7 +1053,8 @@
    "lat": -5.089,
    "lng": -42.802,
    "uf": "PI",
-   "imageUrl": "https://motovoz.com.br/api/public-places/62c6c90d-f51e-4256-90ca-c73e66df9aa2/image?v=1797510701032"
+   "imageUrl": "https://motovoz.com.br/api/public-places/62c6c90d-f51e-4256-90ca-c73e66df9aa2/image?v=1797510701032",
+   "banner": "banners/62c6c90d-f51e-4256-90ca-c73e66df9aa2-1797510701032.jpg"
   },
   {
    "id": "69dcb0bf-295c-44bf-a29e-f0a87bd6f352",
@@ -986,7 +1066,8 @@
    "lat": -5.09067,
    "lng": -42.81164,
    "uf": "PI",
-   "imageUrl": "https://motovoz.com.br/api/public-places/69dcb0bf-295c-44bf-a29e-f0a87bd6f352/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/69dcb0bf-295c-44bf-a29e-f0a87bd6f352/image?v=1797373819976",
+   "banner": "banners/69dcb0bf-295c-44bf-a29e-f0a87bd6f352-1797373819976.jpg"
   },
   {
    "id": "fe32805b-4f97-4714-9d16-e6bebeb848fe",
@@ -998,7 +1079,8 @@
    "lat": -3.083,
    "lng": -60.028,
    "uf": "AM",
-   "imageUrl": "https://motovoz.com.br/api/public-places/fe32805b-4f97-4714-9d16-e6bebeb848fe/image?v=1797510700970"
+   "imageUrl": "https://motovoz.com.br/api/public-places/fe32805b-4f97-4714-9d16-e6bebeb848fe/image?v=1797510700970",
+   "banner": "banners/fe32805b-4f97-4714-9d16-e6bebeb848fe-1797510700970.jpg"
   },
   {
    "id": "102d2ca2-446c-41aa-9183-97b90aca128b",
@@ -1010,7 +1092,8 @@
    "lat": -3.09,
    "lng": -60.015,
    "uf": "AM",
-   "imageUrl": "https://motovoz.com.br/api/public-places/102d2ca2-446c-41aa-9183-97b90aca128b/image?v=1797510700968"
+   "imageUrl": "https://motovoz.com.br/api/public-places/102d2ca2-446c-41aa-9183-97b90aca128b/image?v=1797510700968",
+   "banner": "banners/102d2ca2-446c-41aa-9183-97b90aca128b-1797510700968.jpg"
   },
   {
    "id": "cc2a1e6e-4336-41d4-8126-6f78ae9f4528",
@@ -1022,7 +1105,8 @@
    "lat": -17.73577,
    "lng": -39.19051,
    "uf": null,
-   "imageUrl": "https://motovoz.com.br/api/public-places/cc2a1e6e-4336-41d4-8126-6f78ae9f4528/image?v=1797488691847"
+   "imageUrl": "https://motovoz.com.br/api/public-places/cc2a1e6e-4336-41d4-8126-6f78ae9f4528/image?v=1797488691847",
+   "banner": "banners/cc2a1e6e-4336-41d4-8126-6f78ae9f4528-1797488691847.jpg"
   },
   {
    "id": "cf47a916-c369-45fc-a65b-232ca531fdc3",
@@ -1034,7 +1118,8 @@
    "lat": -29.7711259,
    "lng": -50.0386878,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/cf47a916-c369-45fc-a65b-232ca531fdc3/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/cf47a916-c369-45fc-a65b-232ca531fdc3/image?v=1797367200000",
+   "banner": "banners/cf47a916-c369-45fc-a65b-232ca531fdc3-1797367200000.jpg"
   },
   {
    "id": "a687923d-f11c-418b-b1ff-548062dfa03e",
@@ -1046,7 +1131,8 @@
    "lat": -11.662,
    "lng": -39.008,
    "uf": "BA",
-   "imageUrl": "https://motovoz.com.br/api/public-places/a687923d-f11c-418b-b1ff-548062dfa03e/image?v=1797510701033"
+   "imageUrl": "https://motovoz.com.br/api/public-places/a687923d-f11c-418b-b1ff-548062dfa03e/image?v=1797510701033",
+   "banner": "banners/a687923d-f11c-418b-b1ff-548062dfa03e-1797510701033.jpg"
   },
   {
    "id": "56fb3829-f572-421d-894e-ee255139af7a",
@@ -1058,7 +1144,8 @@
    "lat": -27.95827,
    "lng": -49.58583,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/56fb3829-f572-421d-894e-ee255139af7a/image?v=1797301500000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/56fb3829-f572-421d-894e-ee255139af7a/image?v=1797301500000",
+   "banner": "banners/56fb3829-f572-421d-894e-ee255139af7a-1797301500000.jpg"
   },
   {
    "id": "09532950-dead-4dca-b4d6-766b90b1ca1c",
@@ -1070,7 +1157,8 @@
    "lat": -27.95827,
    "lng": -49.58583,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/09532950-dead-4dca-b4d6-766b90b1ca1c/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/09532950-dead-4dca-b4d6-766b90b1ca1c/image?v=1797373819976",
+   "banner": "banners/09532950-dead-4dca-b4d6-766b90b1ca1c-1797373819976.jpg"
   },
   {
    "id": "e7d3724f-2547-4940-870c-87d47e8c79d2",
@@ -1082,7 +1170,8 @@
    "lat": -23.5709078,
    "lng": -46.6002905,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/e7d3724f-2547-4940-870c-87d47e8c79d2/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/e7d3724f-2547-4940-870c-87d47e8c79d2/image?v=1797367200000",
+   "banner": "banners/e7d3724f-2547-4940-870c-87d47e8c79d2-1797367200000.jpg"
   },
   {
    "id": "af844341-4f70-4668-b3e5-258abd9ad662",
@@ -1094,7 +1183,8 @@
    "lat": -20.3714223,
    "lng": -41.1462081,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/af844341-4f70-4668-b3e5-258abd9ad662/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/af844341-4f70-4668-b3e5-258abd9ad662/image?v=1797035565432",
+   "banner": "banners/af844341-4f70-4668-b3e5-258abd9ad662-1797035565432.jpg"
   },
   {
    "id": "04518204-94fa-479b-8932-531380403316",
@@ -1106,7 +1196,8 @@
    "lat": -20.0844117,
    "lng": -40.7709691,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/04518204-94fa-479b-8932-531380403316/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/04518204-94fa-479b-8932-531380403316/image?v=1797035565432",
+   "banner": "banners/04518204-94fa-479b-8932-531380403316-1797035565432.jpg"
   },
   {
    "id": "3f44fe89-95be-4190-b3d1-755eb056066e",
@@ -1118,7 +1209,8 @@
    "lat": -3.1248243,
    "lng": -59.9831365,
    "uf": "AM",
-   "imageUrl": "https://motovoz.com.br/api/public-places/3f44fe89-95be-4190-b3d1-755eb056066e/image?v=1797488715466"
+   "imageUrl": "https://motovoz.com.br/api/public-places/3f44fe89-95be-4190-b3d1-755eb056066e/image?v=1797488715466",
+   "banner": "banners/3f44fe89-95be-4190-b3d1-755eb056066e-1797488715466.jpg"
   },
   {
    "id": "91e195bd-4e31-4cd5-9ea1-d656e46c196f",
@@ -1130,7 +1222,8 @@
    "lat": -8.739,
    "lng": -63.838,
    "uf": "RO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/91e195bd-4e31-4cd5-9ea1-d656e46c196f/image?v=1797510700974"
+   "imageUrl": "https://motovoz.com.br/api/public-places/91e195bd-4e31-4cd5-9ea1-d656e46c196f/image?v=1797510700974",
+   "banner": "banners/91e195bd-4e31-4cd5-9ea1-d656e46c196f-1797510700974.jpg"
   },
   {
    "id": "1e1d2775-6f6b-4acc-8730-bde6579e73c7",
@@ -1142,7 +1235,8 @@
    "lat": -24.97653,
    "lng": -53.38283,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/1e1d2775-6f6b-4acc-8730-bde6579e73c7/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/1e1d2775-6f6b-4acc-8730-bde6579e73c7/image?v=1797373819976",
+   "banner": "banners/1e1d2775-6f6b-4acc-8730-bde6579e73c7-1797373819976.jpg"
   },
   {
    "id": "7e96ce06-3ace-4c29-a49d-4aebc4b2d53e",
@@ -1154,7 +1248,8 @@
    "lat": -25.4281006,
    "lng": -49.2701125,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/7e96ce06-3ace-4c29-a49d-4aebc4b2d53e/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/7e96ce06-3ace-4c29-a49d-4aebc4b2d53e/image?v=1797367200000",
+   "banner": "banners/7e96ce06-3ace-4c29-a49d-4aebc4b2d53e-1797367200000.jpg"
   },
   {
    "id": "faa290ba-0f75-4188-a8ac-f26e521e0172",
@@ -1166,7 +1261,8 @@
    "lat": -25.42805,
    "lng": -49.27004,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/faa290ba-0f75-4188-a8ac-f26e521e0172/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/faa290ba-0f75-4188-a8ac-f26e521e0172/image?v=1797373819976",
+   "banner": "banners/faa290ba-0f75-4188-a8ac-f26e521e0172-1797373819976.jpg"
   },
   {
    "id": "92919354-7dbe-4783-b6f8-c21cbd0b0a37",
@@ -1178,7 +1274,8 @@
    "lat": -26.84621,
    "lng": -52.98791,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/92919354-7dbe-4783-b6f8-c21cbd0b0a37/image?v=1797301500000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/92919354-7dbe-4783-b6f8-c21cbd0b0a37/image?v=1797301500000",
+   "banner": "banners/92919354-7dbe-4783-b6f8-c21cbd0b0a37-1797301500000.jpg"
   },
   {
    "id": "a59cd0e0-247b-4c34-9e13-216a2344ab21",
@@ -1190,7 +1287,8 @@
    "lat": -26.84621,
    "lng": -52.98791,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/a59cd0e0-247b-4c34-9e13-216a2344ab21/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/a59cd0e0-247b-4c34-9e13-216a2344ab21/image?v=1797373819976",
+   "banner": "banners/a59cd0e0-247b-4c34-9e13-216a2344ab21-1797373819976.jpg"
   },
   {
    "id": "fd15abef-c2b1-48d4-8893-b9885bd107b0",
@@ -1202,7 +1300,8 @@
    "lat": -20.75065,
    "lng": -42.88173,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/fd15abef-c2b1-48d4-8893-b9885bd107b0/image?v=1797488743214"
+   "imageUrl": "https://motovoz.com.br/api/public-places/fd15abef-c2b1-48d4-8893-b9885bd107b0/image?v=1797488743214",
+   "banner": "banners/fd15abef-c2b1-48d4-8893-b9885bd107b0-1797488743214.jpg"
   },
   {
    "id": "f7adb885-ba27-4259-b09a-e3ba56466403",
@@ -1214,7 +1313,8 @@
    "lat": -15.79711,
    "lng": -47.90992,
    "uf": "DF",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f7adb885-ba27-4259-b09a-e3ba56466403/image?v=1797488744630"
+   "imageUrl": "https://motovoz.com.br/api/public-places/f7adb885-ba27-4259-b09a-e3ba56466403/image?v=1797488744630",
+   "banner": "banners/f7adb885-ba27-4259-b09a-e3ba56466403-1797488744630.jpg"
   },
   {
    "id": "340cd501-6ddb-4002-919b-e16e980480b6",
@@ -1226,7 +1326,8 @@
    "lat": -27.42242,
    "lng": -49.60138,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/340cd501-6ddb-4002-919b-e16e980480b6/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/340cd501-6ddb-4002-919b-e16e980480b6/image?v=1797373819976",
+   "banner": "banners/340cd501-6ddb-4002-919b-e16e980480b6-1797373819976.jpg"
   },
   {
    "id": "ad0efc21-e1d0-45e2-9c32-f5f0c204727c",
@@ -1238,7 +1339,8 @@
    "lat": -29.1624,
    "lng": -51.17809,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ad0efc21-e1d0-45e2-9c32-f5f0c204727c/image?v=1797301500000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ad0efc21-e1d0-45e2-9c32-f5f0c204727c/image?v=1797301500000",
+   "banner": "banners/ad0efc21-e1d0-45e2-9c32-f5f0c204727c-1797301500000.jpg"
   },
   {
    "id": "154a88aa-4d14-40ad-b0ee-24bc69a14ca2",
@@ -1250,7 +1352,8 @@
    "lat": -8.036,
    "lng": -34.869,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/154a88aa-4d14-40ad-b0ee-24bc69a14ca2/image?v=1797510701037"
+   "imageUrl": "https://motovoz.com.br/api/public-places/154a88aa-4d14-40ad-b0ee-24bc69a14ca2/image?v=1797510701037",
+   "banner": "banners/154a88aa-4d14-40ad-b0ee-24bc69a14ca2-1797510701037.jpg"
   },
   {
    "id": "31e638d0-ec70-45ba-a5e9-bb8e524e973e",
@@ -1262,7 +1365,8 @@
    "lat": -29.48984,
    "lng": -50.10129,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/31e638d0-ec70-45ba-a5e9-bb8e524e973e/image?v=1797488745906"
+   "imageUrl": "https://motovoz.com.br/api/public-places/31e638d0-ec70-45ba-a5e9-bb8e524e973e/image?v=1797488745906",
+   "banner": "banners/31e638d0-ec70-45ba-a5e9-bb8e524e973e-1797488745906.jpg"
   },
   {
    "id": "21de39ff-0df1-42f1-8449-5a9c76dd5a4a",
@@ -1274,7 +1378,8 @@
    "lat": -29.29536,
    "lng": -51.4988,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/21de39ff-0df1-42f1-8449-5a9c76dd5a4a/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/21de39ff-0df1-42f1-8449-5a9c76dd5a4a/image?v=1797373819976",
+   "banner": "banners/21de39ff-0df1-42f1-8449-5a9c76dd5a4a-1797373819976.jpg"
   },
   {
    "id": "22f85cbf-688a-4fd2-a02e-dc1ec4cd9d14",
@@ -1286,7 +1391,8 @@
    "lat": -29.29536,
    "lng": -51.4988,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/22f85cbf-688a-4fd2-a02e-dc1ec4cd9d14/image?v=1797301500000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/22f85cbf-688a-4fd2-a02e-dc1ec4cd9d14/image?v=1797301500000",
+   "banner": "banners/22f85cbf-688a-4fd2-a02e-dc1ec4cd9d14-1797301500000.jpg"
   },
   {
    "id": "1f22f3ad-0dec-44cc-9e66-6eabf07157d5",
@@ -1298,7 +1404,8 @@
    "lat": -22.9777918,
    "lng": -49.868204,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/1f22f3ad-0dec-44cc-9e66-6eabf07157d5/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/1f22f3ad-0dec-44cc-9e66-6eabf07157d5/image?v=1797035565432",
+   "banner": "banners/1f22f3ad-0dec-44cc-9e66-6eabf07157d5-1797035565432.jpg"
   },
   {
    "id": "b7ddc3a8-5e79-4f09-b268-9aa464c9b758",
@@ -1310,7 +1417,8 @@
    "lat": -26.96115,
    "lng": -52.53289,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/b7ddc3a8-5e79-4f09-b268-9aa464c9b758/image?v=1797301500000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/b7ddc3a8-5e79-4f09-b268-9aa464c9b758/image?v=1797301500000",
+   "banner": "banners/b7ddc3a8-5e79-4f09-b268-9aa464c9b758-1797301500000.jpg"
   },
   {
    "id": "9ffe6dcf-01ad-49c3-a5fc-49373ee7aba6",
@@ -1322,7 +1430,8 @@
    "lat": -23.17434,
    "lng": -50.644646,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/9ffe6dcf-01ad-49c3-a5fc-49373ee7aba6/image?v=1797368006763"
+   "imageUrl": "https://motovoz.com.br/api/public-places/9ffe6dcf-01ad-49c3-a5fc-49373ee7aba6/image?v=1797368006763",
+   "banner": "banners/9ffe6dcf-01ad-49c3-a5fc-49373ee7aba6-1797368006763.jpg"
   },
   {
    "id": "2b4082f2-f0df-4668-8b99-8315af3de775",
@@ -1334,7 +1443,8 @@
    "lat": -19.91797,
    "lng": -43.95021,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/2b4082f2-f0df-4668-8b99-8315af3de775/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/2b4082f2-f0df-4668-8b99-8315af3de775/image?v=1797373819976",
+   "banner": "banners/2b4082f2-f0df-4668-8b99-8315af3de775-1797373819976.jpg"
   },
   {
    "id": "6ad78938-4f24-40c8-bce9-a14d62a8a633",
@@ -1346,7 +1456,8 @@
    "lat": -20.1072454,
    "lng": -41.2941996,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/6ad78938-4f24-40c8-bce9-a14d62a8a633/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/6ad78938-4f24-40c8-bce9-a14d62a8a633/image?v=1797035565432",
+   "banner": "banners/6ad78938-4f24-40c8-bce9-a14d62a8a633-1797035565432.jpg"
   },
   {
    "id": "7686bf00-3f29-4325-bfd5-c62a92b9e707",
@@ -1358,7 +1469,8 @@
    "lat": -22.85591,
    "lng": -45.2332,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/7686bf00-3f29-4325-bfd5-c62a92b9e707/image?v=1797488746724"
+   "imageUrl": "https://motovoz.com.br/api/public-places/7686bf00-3f29-4325-bfd5-c62a92b9e707/image?v=1797488746724",
+   "banner": "banners/7686bf00-3f29-4325-bfd5-c62a92b9e707-1797488746724.jpg"
   },
   {
    "id": "34655482-0fce-47d0-ab45-f9bc0b8a8b87",
@@ -1370,7 +1482,8 @@
    "lat": -22.82393,
    "lng": -42.09408,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/34655482-0fce-47d0-ab45-f9bc0b8a8b87/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/34655482-0fce-47d0-ab45-f9bc0b8a8b87/image?v=1797035565432",
+   "banner": "banners/34655482-0fce-47d0-ab45-f9bc0b8a8b87-1797035565432.jpg"
   },
   {
    "id": "45f6d58a-1da4-4781-959b-1364283531d5",
@@ -1382,7 +1495,8 @@
    "lat": -7.24,
    "lng": -39.28,
    "uf": "CE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/45f6d58a-1da4-4781-959b-1364283531d5/image?v=1797510701048"
+   "imageUrl": "https://motovoz.com.br/api/public-places/45f6d58a-1da4-4781-959b-1364283531d5/image?v=1797510701048",
+   "banner": "banners/45f6d58a-1da4-4781-959b-1364283531d5-1797510701048.jpg"
   },
   {
    "id": "9a905245-4be7-4dd1-9c4d-cf0ebb64d24b",
@@ -1394,7 +1508,8 @@
    "lat": -22.9454037,
    "lng": -43.180818,
    "uf": null,
-   "imageUrl": "https://motovoz.com.br/api/public-places/9a905245-4be7-4dd1-9c4d-cf0ebb64d24b/image?v=1797035565432"
+   "imageUrl": "https://motovoz.com.br/api/public-places/9a905245-4be7-4dd1-9c4d-cf0ebb64d24b/image?v=1797035565432",
+   "banner": "banners/9a905245-4be7-4dd1-9c4d-cf0ebb64d24b-1797035565432.jpg"
   },
   {
    "id": "47534596-c631-4397-aa9e-07f26349a4e8",
@@ -1406,7 +1521,8 @@
    "lat": -16.628444,
    "lng": -49.2580797,
    "uf": "GO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/47534596-c631-4397-aa9e-07f26349a4e8/image?v=1797488725871"
+   "imageUrl": "https://motovoz.com.br/api/public-places/47534596-c631-4397-aa9e-07f26349a4e8/image?v=1797488725871",
+   "banner": "banners/47534596-c631-4397-aa9e-07f26349a4e8-1797488725871.jpg"
   },
   {
    "id": "254fe057-f5d0-4108-88fe-b359e26b9a11",
@@ -1418,7 +1534,8 @@
    "lat": -19.9264,
    "lng": -44.09213,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/254fe057-f5d0-4108-88fe-b359e26b9a11/image?v=1797488730129"
+   "imageUrl": "https://motovoz.com.br/api/public-places/254fe057-f5d0-4108-88fe-b359e26b9a11/image?v=1797488730129",
+   "banner": "banners/254fe057-f5d0-4108-88fe-b359e26b9a11-1797488730129.jpg"
   },
   {
    "id": "59ff7af0-2ebc-456f-a6d3-3333cf523554",
@@ -1430,7 +1547,8 @@
    "lat": -7.9065,
    "lng": -36.04067,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/59ff7af0-2ebc-456f-a6d3-3333cf523554/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/59ff7af0-2ebc-456f-a6d3-3333cf523554/image?v=1797373819976",
+   "banner": "banners/59ff7af0-2ebc-456f-a6d3-3333cf523554-1797373819976.jpg"
   },
   {
    "id": "92256bdb-690b-43ca-938c-b740ed5e01f6",
@@ -1442,7 +1560,8 @@
    "lat": -21.31322,
    "lng": -46.73126,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/92256bdb-690b-43ca-938c-b740ed5e01f6/image?v=1797488703874"
+   "imageUrl": "https://motovoz.com.br/api/public-places/92256bdb-690b-43ca-938c-b740ed5e01f6/image?v=1797488703874",
+   "banner": "banners/92256bdb-690b-43ca-938c-b740ed5e01f6-1797488703874.jpg"
   },
   {
    "id": "920129e3-22a1-44c9-af25-0956537212dd",
@@ -1454,7 +1573,8 @@
    "lat": -29.08932,
    "lng": -51.19018,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/920129e3-22a1-44c9-af25-0956537212dd/image?v=1797339245351"
+   "imageUrl": "https://motovoz.com.br/api/public-places/920129e3-22a1-44c9-af25-0956537212dd/image?v=1797339245351",
+   "banner": "banners/920129e3-22a1-44c9-af25-0956537212dd-1797339245351.jpg"
   },
   {
    "id": "00fef71e-d830-4c25-a694-da3af82a95b3",
@@ -1466,7 +1586,8 @@
    "lat": -20.06021,
    "lng": -43.9835,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/00fef71e-d830-4c25-a694-da3af82a95b3/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/00fef71e-d830-4c25-a694-da3af82a95b3/image?v=1797368400000",
+   "banner": "banners/00fef71e-d830-4c25-a694-da3af82a95b3-1797368400000.jpg"
   },
   {
    "id": "38c83b2c-fd71-4d1b-b614-a9cc031474dc",
@@ -1478,7 +1599,8 @@
    "lat": -7.1311849,
    "lng": -34.8724106,
    "uf": "PB",
-   "imageUrl": "https://motovoz.com.br/api/public-places/38c83b2c-fd71-4d1b-b614-a9cc031474dc/image?v=1797488718613"
+   "imageUrl": "https://motovoz.com.br/api/public-places/38c83b2c-fd71-4d1b-b614-a9cc031474dc/image?v=1797488718613",
+   "banner": "banners/38c83b2c-fd71-4d1b-b614-a9cc031474dc-1797488718613.jpg"
   },
   {
    "id": "aa3d8801-c98f-45fc-a2ec-92949bf318d0",
@@ -1490,7 +1612,8 @@
    "lat": -21.20272,
    "lng": -43.75741,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/aa3d8801-c98f-45fc-a2ec-92949bf318d0/image?v=1797301500000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/aa3d8801-c98f-45fc-a2ec-92949bf318d0/image?v=1797301500000",
+   "banner": "banners/aa3d8801-c98f-45fc-a2ec-92949bf318d0-1797301500000.jpg"
   },
   {
    "id": "30a844b2-c128-494a-ac88-7dddf28c7ea7",
@@ -1502,7 +1625,8 @@
    "lat": -21.20272,
    "lng": -43.75741,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/30a844b2-c128-494a-ac88-7dddf28c7ea7/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/30a844b2-c128-494a-ac88-7dddf28c7ea7/image?v=1797373819976",
+   "banner": "banners/30a844b2-c128-494a-ac88-7dddf28c7ea7-1797373819976.jpg"
   },
   {
    "id": "cda3b3db-3fd8-4714-b496-bc0ce895bfe7",
@@ -1514,7 +1638,8 @@
    "lat": -29.1437,
    "lng": -51.19801,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/cda3b3db-3fd8-4714-b496-bc0ce895bfe7/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/cda3b3db-3fd8-4714-b496-bc0ce895bfe7/image?v=1797373819976",
+   "banner": "banners/cda3b3db-3fd8-4714-b496-bc0ce895bfe7-1797373819976.jpg"
   },
   {
    "id": "e4394b4c-d9d4-4e73-9287-423144d20876",
@@ -1526,7 +1651,8 @@
    "lat": -19.7167,
    "lng": -44.8167,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/e4394b4c-d9d4-4e73-9287-423144d20876/image?v=1797510700860"
+   "imageUrl": "https://motovoz.com.br/api/public-places/e4394b4c-d9d4-4e73-9287-423144d20876/image?v=1797510700860",
+   "banner": "banners/e4394b4c-d9d4-4e73-9287-423144d20876-1797510700860.jpg"
   },
   {
    "id": "f86b3a54-98d3-4c5e-b6d0-2bd1924a94af",
@@ -1538,7 +1664,8 @@
    "lat": -20.2578,
    "lng": -42.0311,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f86b3a54-98d3-4c5e-b6d0-2bd1924a94af/image?v=1797510700861"
+   "imageUrl": "https://motovoz.com.br/api/public-places/f86b3a54-98d3-4c5e-b6d0-2bd1924a94af/image?v=1797510700861",
+   "banner": "banners/f86b3a54-98d3-4c5e-b6d0-2bd1924a94af-1797510700861.jpg"
   },
   {
    "id": "4bdd3d03-3594-4bef-8c26-5bd7549b2a85",
@@ -1550,7 +1677,8 @@
    "lat": -21.63179,
    "lng": -48.3364,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/4bdd3d03-3594-4bef-8c26-5bd7549b2a85/image?v=1797301500000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/4bdd3d03-3594-4bef-8c26-5bd7549b2a85/image?v=1797301500000",
+   "banner": "banners/4bdd3d03-3594-4bef-8c26-5bd7549b2a85-1797301500000.jpg"
   },
   {
    "id": "d56bbc8a-271e-4b50-9e28-8424d4d91832",
@@ -1562,7 +1690,8 @@
    "lat": -20.83074,
    "lng": -40.69357,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d56bbc8a-271e-4b50-9e28-8424d4d91832/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/d56bbc8a-271e-4b50-9e28-8424d4d91832/image?v=1797373819976",
+   "banner": "banners/d56bbc8a-271e-4b50-9e28-8424d4d91832-1797373819976.jpg"
   },
   {
    "id": "1cb3365d-0158-4fd2-a19c-115b6b2f1480",
@@ -1574,7 +1703,8 @@
    "lat": -26.77963,
    "lng": -51.05358,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/1cb3365d-0158-4fd2-a19c-115b6b2f1480/image?v=1797301500000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/1cb3365d-0158-4fd2-a19c-115b6b2f1480/image?v=1797301500000",
+   "banner": "banners/1cb3365d-0158-4fd2-a19c-115b6b2f1480-1797301500000.jpg"
   },
   {
    "id": "48771ce4-166d-4401-b473-abb8e8c07185",
@@ -1586,7 +1716,8 @@
    "lat": -29.61502,
    "lng": -51.31393,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/48771ce4-166d-4401-b473-abb8e8c07185/image?v=1797488775433"
+   "imageUrl": "https://motovoz.com.br/api/public-places/48771ce4-166d-4401-b473-abb8e8c07185/image?v=1797488775433",
+   "banner": "banners/48771ce4-166d-4401-b473-abb8e8c07185-1797488775433.jpg"
   },
   {
    "id": "7155ca87-8abe-4a06-9b96-9018396f5908",
@@ -1598,7 +1729,8 @@
    "lat": -23.5693436,
    "lng": -46.6947698,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/7155ca87-8abe-4a06-9b96-9018396f5908/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/7155ca87-8abe-4a06-9b96-9018396f5908/image?v=1797368400000",
+   "banner": "banners/7155ca87-8abe-4a06-9b96-9018396f5908-1797368400000.jpg"
   },
   {
    "id": "1e64ff8f-3e5c-4ef5-8a80-3534ac951301",
@@ -1610,7 +1742,8 @@
    "lat": -3.108011,
    "lng": -60.007869,
    "uf": "AM",
-   "imageUrl": "https://motovoz.com.br/api/public-places/1e64ff8f-3e5c-4ef5-8a80-3534ac951301/image?v=1797488714386"
+   "imageUrl": "https://motovoz.com.br/api/public-places/1e64ff8f-3e5c-4ef5-8a80-3534ac951301/image?v=1797488714386",
+   "banner": "banners/1e64ff8f-3e5c-4ef5-8a80-3534ac951301-1797488714386.jpg"
   },
   {
    "id": "699aa22e-765e-41f4-a1b1-b4fc29d59547",
@@ -1622,7 +1755,8 @@
    "lat": -23.7163535,
    "lng": -46.578277,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/699aa22e-765e-41f4-a1b1-b4fc29d59547/image?v=1797488731091"
+   "imageUrl": "https://motovoz.com.br/api/public-places/699aa22e-765e-41f4-a1b1-b4fc29d59547/image?v=1797488731091",
+   "banner": "banners/699aa22e-765e-41f4-a1b1-b4fc29d59547-1797488731091.jpg"
   },
   {
    "id": "5069f6bc-d538-4e69-b0b0-aecb382130b4",
@@ -1634,7 +1768,8 @@
    "lat": -29.5051108,
    "lng": -51.9688586,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5069f6bc-d538-4e69-b0b0-aecb382130b4/image?v=1797488734053"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5069f6bc-d538-4e69-b0b0-aecb382130b4/image?v=1797488734053",
+   "banner": "banners/5069f6bc-d538-4e69-b0b0-aecb382130b4-1797488734053.jpg"
   },
   {
    "id": "593666c9-b960-4e25-883b-e38cbad5a2ce",
@@ -1646,7 +1781,8 @@
    "lat": -28.46661,
    "lng": -52.81673,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/593666c9-b960-4e25-883b-e38cbad5a2ce/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/593666c9-b960-4e25-883b-e38cbad5a2ce/image?v=1797373819976",
+   "banner": "banners/593666c9-b960-4e25-883b-e38cbad5a2ce-1797373819976.jpg"
   },
   {
    "id": "fdebdea5-f91a-444c-b88b-1ccffd9cbeb0",
@@ -1658,7 +1794,8 @@
    "lat": -3.083,
    "lng": -60.029,
    "uf": "AM",
-   "imageUrl": "https://motovoz.com.br/api/public-places/fdebdea5-f91a-444c-b88b-1ccffd9cbeb0/image?v=1797510700967"
+   "imageUrl": "https://motovoz.com.br/api/public-places/fdebdea5-f91a-444c-b88b-1ccffd9cbeb0/image?v=1797510700967",
+   "banner": "banners/fdebdea5-f91a-444c-b88b-1ccffd9cbeb0-1797510700967.jpg"
   },
   {
    "id": "e5766fc8-89b0-4c3a-890c-0b53e2f46a2f",
@@ -1670,7 +1807,8 @@
    "lat": -18.9730681,
    "lng": -48.2864945,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/e5766fc8-89b0-4c3a-890c-0b53e2f46a2f/image?v=1797488727546"
+   "imageUrl": "https://motovoz.com.br/api/public-places/e5766fc8-89b0-4c3a-890c-0b53e2f46a2f/image?v=1797488727546",
+   "banner": "banners/e5766fc8-89b0-4c3a-890c-0b53e2f46a2f-1797488727546.jpg"
   },
   {
    "id": "3388ec4d-533d-4db0-82aa-7144531da839",
@@ -1682,7 +1820,8 @@
    "lat": -5.78733,
    "lng": -37.55908,
    "uf": "RN",
-   "imageUrl": "https://motovoz.com.br/api/public-places/3388ec4d-533d-4db0-82aa-7144531da839/image?v=1797488762879"
+   "imageUrl": "https://motovoz.com.br/api/public-places/3388ec4d-533d-4db0-82aa-7144531da839/image?v=1797488762879",
+   "banner": "banners/3388ec4d-533d-4db0-82aa-7144531da839-1797488762879.jpg"
   },
   {
    "id": "596821ba-0a8b-4f0a-a052-2ff168c5ef23",
@@ -1694,7 +1833,8 @@
    "lat": -22.9661,
    "lng": -42.0278,
    "uf": null,
-   "imageUrl": "https://motovoz.com.br/api/public-places/596821ba-0a8b-4f0a-a052-2ff168c5ef23/image?v=1797510700863"
+   "imageUrl": "https://motovoz.com.br/api/public-places/596821ba-0a8b-4f0a-a052-2ff168c5ef23/image?v=1797510700863",
+   "banner": "banners/596821ba-0a8b-4f0a-a052-2ff168c5ef23-1797510700863.jpg"
   },
   {
    "id": "67304715-2986-492d-9bc8-943ed04a2844",
@@ -1706,7 +1846,8 @@
    "lat": -31.34265,
    "lng": -51.99793,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/67304715-2986-492d-9bc8-943ed04a2844/image?v=1797301500000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/67304715-2986-492d-9bc8-943ed04a2844/image?v=1797301500000",
+   "banner": "banners/67304715-2986-492d-9bc8-943ed04a2844-1797301500000.jpg"
   },
   {
    "id": "8f4f2807-2881-4668-8e7f-adea6468c2a9",
@@ -1718,7 +1859,8 @@
    "lat": -26.7262946,
    "lng": -53.5172747,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/8f4f2807-2881-4668-8e7f-adea6468c2a9/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/8f4f2807-2881-4668-8e7f-adea6468c2a9/image?v=1797367200000",
+   "banner": "banners/8f4f2807-2881-4668-8e7f-adea6468c2a9-1797367200000.jpg"
   },
   {
    "id": "6dd83ca1-96bd-4be6-999a-1d0b5e80371c",
@@ -1730,7 +1872,8 @@
    "lat": -31.34265,
    "lng": -51.99793,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/6dd83ca1-96bd-4be6-999a-1d0b5e80371c/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/6dd83ca1-96bd-4be6-999a-1d0b5e80371c/image?v=1797373819976",
+   "banner": "banners/6dd83ca1-96bd-4be6-999a-1d0b5e80371c-1797373819976.jpg"
   },
   {
    "id": "c0888d39-d7ce-49ec-9684-bfaa95a5b25e",
@@ -1742,7 +1885,8 @@
    "lat": -22.97466,
    "lng": -42.031,
    "uf": null,
-   "imageUrl": "https://motovoz.com.br/api/public-places/c0888d39-d7ce-49ec-9684-bfaa95a5b25e/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/c0888d39-d7ce-49ec-9684-bfaa95a5b25e/image?v=1797373819976",
+   "banner": "banners/c0888d39-d7ce-49ec-9684-bfaa95a5b25e-1797373819976.jpg"
   },
   {
    "id": "d29e6820-02a4-4a1c-a347-2d81a460c07b",
@@ -1754,7 +1898,8 @@
    "lat": -22.35642,
    "lng": -49.09549,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d29e6820-02a4-4a1c-a347-2d81a460c07b/image?v=1797488705033"
+   "imageUrl": "https://motovoz.com.br/api/public-places/d29e6820-02a4-4a1c-a347-2d81a460c07b/image?v=1797488705033",
+   "banner": "banners/d29e6820-02a4-4a1c-a347-2d81a460c07b-1797488705033.jpg"
   },
   {
    "id": "e7d9665d-8921-495f-b069-387f55a935ad",
@@ -1766,7 +1911,8 @@
    "lat": -27.48856,
    "lng": -50.11825,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/e7d9665d-8921-495f-b069-387f55a935ad/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/e7d9665d-8921-495f-b069-387f55a935ad/image?v=1797373819976",
+   "banner": "banners/e7d9665d-8921-495f-b069-387f55a935ad-1797373819976.jpg"
   },
   {
    "id": "30728a09-984f-4180-a942-01e16eaa4ce2",
@@ -1778,7 +1924,8 @@
    "lat": -15.7855811,
    "lng": -47.90847,
    "uf": "DF",
-   "imageUrl": "https://motovoz.com.br/api/public-places/30728a09-984f-4180-a942-01e16eaa4ce2/image?v=1797488726777"
+   "imageUrl": "https://motovoz.com.br/api/public-places/30728a09-984f-4180-a942-01e16eaa4ce2/image?v=1797488726777",
+   "banner": "banners/30728a09-984f-4180-a942-01e16eaa4ce2-1797488726777.jpg"
   },
   {
    "id": "b423f0ab-4c4c-4280-9124-67e264fcb4b5",
@@ -1790,7 +1937,8 @@
    "lat": -20.9006,
    "lng": -49.2697,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/b423f0ab-4c4c-4280-9124-67e264fcb4b5/image?v=1797510700926"
+   "imageUrl": "https://motovoz.com.br/api/public-places/b423f0ab-4c4c-4280-9124-67e264fcb4b5/image?v=1797510700926",
+   "banner": "banners/b423f0ab-4c4c-4280-9124-67e264fcb4b5-1797510700926.jpg"
   },
   {
    "id": "71526c03-75fe-4f5f-8dab-11bfc937b94d",
@@ -1802,7 +1950,8 @@
    "lat": -18.90022,
    "lng": -52.71684,
    "uf": "MS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/71526c03-75fe-4f5f-8dab-11bfc937b94d/image?v=1797488768340"
+   "imageUrl": "https://motovoz.com.br/api/public-places/71526c03-75fe-4f5f-8dab-11bfc937b94d/image?v=1797488768340",
+   "banner": "banners/71526c03-75fe-4f5f-8dab-11bfc937b94d-1797488768340.jpg"
   },
   {
    "id": "63d7836a-b898-42e8-936f-093a8e1af638",
@@ -1814,7 +1963,8 @@
    "lat": -28.8207208,
    "lng": -52.4830723,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/63d7836a-b898-42e8-936f-093a8e1af638/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/63d7836a-b898-42e8-936f-093a8e1af638/image?v=1797367200000",
+   "banner": "banners/63d7836a-b898-42e8-936f-093a8e1af638-1797367200000.jpg"
   },
   {
    "id": "63549b66-3814-47e7-81e2-c7acbe854f15",
@@ -1826,7 +1976,8 @@
    "lat": -28.81822,
    "lng": -52.51052,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/63549b66-3814-47e7-81e2-c7acbe854f15/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/63549b66-3814-47e7-81e2-c7acbe854f15/image?v=1797373819976",
+   "banner": "banners/63549b66-3814-47e7-81e2-c7acbe854f15-1797373819976.jpg"
   },
   {
    "id": "5d940d60-525c-4880-8d22-ba89c4eeee69",
@@ -1838,7 +1989,8 @@
    "lat": -20.44666,
    "lng": -44.77199,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5d940d60-525c-4880-8d22-ba89c4eeee69/image?v=1797339245351"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5d940d60-525c-4880-8d22-ba89c4eeee69/image?v=1797339245351",
+   "banner": "banners/5d940d60-525c-4880-8d22-ba89c4eeee69-1797339245351.jpg"
   },
   {
    "id": "96d0e89e-492c-42ac-a36a-2a678bfb660b",
@@ -1850,7 +2002,8 @@
    "lat": -23.7018189,
    "lng": -46.696924,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/96d0e89e-492c-42ac-a36a-2a678bfb660b/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/96d0e89e-492c-42ac-a36a-2a678bfb660b/image?v=1797367200000",
+   "banner": "banners/96d0e89e-492c-42ac-a36a-2a678bfb660b-1797367200000.jpg"
   },
   {
    "id": "a9d226b5-4dad-44b9-9d7d-3443eca3ae4e",
@@ -1862,7 +2015,8 @@
    "lat": -13.0320631,
    "lng": -39.6001171,
    "uf": "BA",
-   "imageUrl": "https://motovoz.com.br/api/public-places/a9d226b5-4dad-44b9-9d7d-3443eca3ae4e/image?v=1797368006763"
+   "imageUrl": "https://motovoz.com.br/api/public-places/a9d226b5-4dad-44b9-9d7d-3443eca3ae4e/image?v=1797368006763",
+   "banner": "banners/a9d226b5-4dad-44b9-9d7d-3443eca3ae4e-1797368006763.jpg"
   },
   {
    "id": "986f6a07-2027-410d-b135-cc9495c78c23",
@@ -1874,7 +2028,8 @@
    "lat": -23.70133,
    "lng": -46.69759,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/986f6a07-2027-410d-b135-cc9495c78c23/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/986f6a07-2027-410d-b135-cc9495c78c23/image?v=1797373819976",
+   "banner": "banners/986f6a07-2027-410d-b135-cc9495c78c23-1797373819976.jpg"
   },
   {
    "id": "aa56df83-5181-4a9b-b590-d78f6ad0256e",
@@ -1886,7 +2041,8 @@
    "lat": -27.01094,
    "lng": -48.62719,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/aa56df83-5181-4a9b-b590-d78f6ad0256e/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/aa56df83-5181-4a9b-b590-d78f6ad0256e/image?v=1797373819976",
+   "banner": "banners/aa56df83-5181-4a9b-b590-d78f6ad0256e-1797373819976.jpg"
   },
   {
    "id": "46fab303-d36c-4425-9cfe-4d644e4f3ddc",
@@ -1898,7 +2054,8 @@
    "lat": -9.974,
    "lng": -67.824,
    "uf": "AC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/46fab303-d36c-4425-9cfe-4d644e4f3ddc/image?v=1797510701026"
+   "imageUrl": "https://motovoz.com.br/api/public-places/46fab303-d36c-4425-9cfe-4d644e4f3ddc/image?v=1797510701026",
+   "banner": "banners/46fab303-d36c-4425-9cfe-4d644e4f3ddc-1797510701026.jpg"
   },
   {
    "id": "3cbe56eb-053c-40f1-b32d-4520cef15ffe",
@@ -1910,7 +2067,8 @@
    "lat": -27.4009591,
    "lng": -51.2258383,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/3cbe56eb-053c-40f1-b32d-4520cef15ffe/image?v=1797368006763"
+   "imageUrl": "https://motovoz.com.br/api/public-places/3cbe56eb-053c-40f1-b32d-4520cef15ffe/image?v=1797368006763",
+   "banner": "banners/3cbe56eb-053c-40f1-b32d-4520cef15ffe-1797368006763.jpg"
   },
   {
    "id": "edd2c846-609d-43ed-a113-e922669ce4af",
@@ -1922,7 +2080,8 @@
    "lat": -12.99693,
    "lng": -55.96333,
    "uf": "MT",
-   "imageUrl": "https://motovoz.com.br/api/public-places/edd2c846-609d-43ed-a113-e922669ce4af/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/edd2c846-609d-43ed-a113-e922669ce4af/image?v=1797373819976",
+   "banner": "banners/edd2c846-609d-43ed-a113-e922669ce4af-1797373819976.jpg"
   },
   {
    "id": "dad232df-ba9a-4b76-af71-909bbb0171f0",
@@ -1934,7 +2093,8 @@
    "lat": -17.7321,
    "lng": -49.11119,
    "uf": "GO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/dad232df-ba9a-4b76-af71-909bbb0171f0/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/dad232df-ba9a-4b76-af71-909bbb0171f0/image?v=1797373819976",
+   "banner": "banners/dad232df-ba9a-4b76-af71-909bbb0171f0-1797373819976.jpg"
   },
   {
    "id": "08d8cd74-ab8a-4c9e-a9a8-d95b0acaa4b2",
@@ -1946,7 +2106,8 @@
    "lat": -17.87009,
    "lng": -44.17262,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/08d8cd74-ab8a-4c9e-a9a8-d95b0acaa4b2/image?v=1797339245351"
+   "imageUrl": "https://motovoz.com.br/api/public-places/08d8cd74-ab8a-4c9e-a9a8-d95b0acaa4b2/image?v=1797339245351",
+   "banner": "banners/08d8cd74-ab8a-4c9e-a9a8-d95b0acaa4b2-1797339245351.jpg"
   },
   {
    "id": "21b787a2-ddbb-4219-8964-2eb5e761872c",
@@ -1958,7 +2119,8 @@
    "lat": -17.8736,
    "lng": -44.1772,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/21b787a2-ddbb-4219-8964-2eb5e761872c/image?v=1797510700928"
+   "imageUrl": "https://motovoz.com.br/api/public-places/21b787a2-ddbb-4219-8964-2eb5e761872c/image?v=1797510700928",
+   "banner": "banners/21b787a2-ddbb-4219-8964-2eb5e761872c-1797510700928.jpg"
   },
   {
    "id": "98c08610-6465-4258-bd70-10001bc72397",
@@ -1970,7 +2132,8 @@
    "lat": -21.0119,
    "lng": -40.8339,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/98c08610-6465-4258-bd70-10001bc72397/image?v=1797510700931"
+   "imageUrl": "https://motovoz.com.br/api/public-places/98c08610-6465-4258-bd70-10001bc72397/image?v=1797510700931",
+   "banner": "banners/98c08610-6465-4258-bd70-10001bc72397-1797510700931.jpg"
   },
   {
    "id": "a8372cae-e5b4-4715-ba6e-487ffc70f9cf",
@@ -1982,7 +2145,8 @@
    "lat": -20.9011,
    "lng": -40.77843,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/a8372cae-e5b4-4715-ba6e-487ffc70f9cf/image?v=1797339245351"
+   "imageUrl": "https://motovoz.com.br/api/public-places/a8372cae-e5b4-4715-ba6e-487ffc70f9cf/image?v=1797339245351",
+   "banner": "banners/a8372cae-e5b4-4715-ba6e-487ffc70f9cf-1797339245351.jpg"
   },
   {
    "id": "ae90f9a9-eafc-4397-b398-3dee7e9408d5",
@@ -1994,7 +2158,8 @@
    "lat": -19.2873439,
    "lng": -43.9559501,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ae90f9a9-eafc-4397-b398-3dee7e9408d5/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ae90f9a9-eafc-4397-b398-3dee7e9408d5/image?v=1797367200000",
+   "banner": "banners/ae90f9a9-eafc-4397-b398-3dee7e9408d5-1797367200000.jpg"
   },
   {
    "id": "d85455d3-6f7b-484a-a246-c390faa666c0",
@@ -2006,7 +2171,8 @@
    "lat": -20.4864176,
    "lng": -54.6202971,
    "uf": "MS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d85455d3-6f7b-484a-a246-c390faa666c0/image?v=1797368020530"
+   "imageUrl": "https://motovoz.com.br/api/public-places/d85455d3-6f7b-484a-a246-c390faa666c0/image?v=1797368020530",
+   "banner": "banners/d85455d3-6f7b-484a-a246-c390faa666c0-1797368020530.jpg"
   },
   {
    "id": "75746c4f-675d-4516-85c5-71dc72f46c97",
@@ -2018,7 +2184,8 @@
    "lat": -20.53996,
    "lng": -44.63913,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/75746c4f-675d-4516-85c5-71dc72f46c97/image?v=1797339245351"
+   "imageUrl": "https://motovoz.com.br/api/public-places/75746c4f-675d-4516-85c5-71dc72f46c97/image?v=1797339245351",
+   "banner": "banners/75746c4f-675d-4516-85c5-71dc72f46c97-1797339245351.jpg"
   },
   {
    "id": "f801c45b-2260-4541-a602-f902b41b43f1",
@@ -2030,7 +2197,8 @@
    "lat": -20.5339,
    "lng": -44.6328,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f801c45b-2260-4541-a602-f902b41b43f1/image?v=1797510700932"
+   "imageUrl": "https://motovoz.com.br/api/public-places/f801c45b-2260-4541-a602-f902b41b43f1/image?v=1797510700932",
+   "banner": "banners/f801c45b-2260-4541-a602-f902b41b43f1-1797510700932.jpg"
   },
   {
    "id": "aadec88f-5dc9-4e8c-a61c-272831518851",
@@ -2042,7 +2210,8 @@
    "lat": -16.7178,
    "lng": -49.1925,
    "uf": "GO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/aadec88f-5dc9-4e8c-a61c-272831518851/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/aadec88f-5dc9-4e8c-a61c-272831518851/image?v=1797373819976",
+   "banner": "banners/aadec88f-5dc9-4e8c-a61c-272831518851-1797373819976.jpg"
   },
   {
    "id": "6ce43e1c-7279-4551-a926-331ee8a606eb",
@@ -2054,7 +2223,8 @@
    "lat": -26.74738,
    "lng": -53.51555,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/6ce43e1c-7279-4551-a926-331ee8a606eb/image?v=1797488733134"
+   "imageUrl": "https://motovoz.com.br/api/public-places/6ce43e1c-7279-4551-a926-331ee8a606eb/image?v=1797488733134",
+   "banner": "banners/6ce43e1c-7279-4551-a926-331ee8a606eb-1797488733134.jpg"
   },
   {
    "id": "47685dff-a990-4211-ad48-e44cc3bae7df",
@@ -2066,7 +2236,8 @@
    "lat": -22.8728,
    "lng": -42.3436,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/47685dff-a990-4211-ad48-e44cc3bae7df/image?v=1797510700934"
+   "imageUrl": "https://motovoz.com.br/api/public-places/47685dff-a990-4211-ad48-e44cc3bae7df/image?v=1797510700934",
+   "banner": "banners/47685dff-a990-4211-ad48-e44cc3bae7df-1797510700934.jpg"
   },
   {
    "id": "5f2cb344-961d-42fe-ac57-f80d3711ff16",
@@ -2078,7 +2249,8 @@
    "lat": -17.7795,
    "lng": -50.93936,
    "uf": "GO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5f2cb344-961d-42fe-ac57-f80d3711ff16/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5f2cb344-961d-42fe-ac57-f80d3711ff16/image?v=1797373819976",
+   "banner": "banners/5f2cb344-961d-42fe-ac57-f80d3711ff16-1797373819976.jpg"
   },
   {
    "id": "37103f8c-b0e4-407c-a623-9cb790634650",
@@ -2090,7 +2262,8 @@
    "lat": -30.00722,
    "lng": -51.13072,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/37103f8c-b0e4-407c-a623-9cb790634650/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/37103f8c-b0e4-407c-a623-9cb790634650/image?v=1797373819976",
+   "banner": "banners/37103f8c-b0e4-407c-a623-9cb790634650-1797373819976.jpg"
   },
   {
    "id": "ba7d4a8f-a918-484c-b2b0-aff5f08ce160",
@@ -2102,7 +2275,8 @@
    "lat": -27.6082,
    "lng": -48.4541,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ba7d4a8f-a918-484c-b2b0-aff5f08ce160/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ba7d4a8f-a918-484c-b2b0-aff5f08ce160/image?v=1797373819976",
+   "banner": "banners/ba7d4a8f-a918-484c-b2b0-aff5f08ce160-1797373819976.jpg"
   },
   {
    "id": "3f8533cc-c439-41b1-b0c0-fb568d5c60d0",
@@ -2114,7 +2288,8 @@
    "lat": -21.6458,
    "lng": -41.7469,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/3f8533cc-c439-41b1-b0c0-fb568d5c60d0/image?v=1797510700937"
+   "imageUrl": "https://motovoz.com.br/api/public-places/3f8533cc-c439-41b1-b0c0-fb568d5c60d0/image?v=1797510700937",
+   "banner": "banners/3f8533cc-c439-41b1-b0c0-fb568d5c60d0-1797510700937.jpg"
   },
   {
    "id": "a5ae0b64-0cc9-40b5-909c-1b05d7389435",
@@ -2126,7 +2301,8 @@
    "lat": -29.400264,
    "lng": -50.910607,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/a5ae0b64-0cc9-40b5-909c-1b05d7389435/image?v=1797346800000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/a5ae0b64-0cc9-40b5-909c-1b05d7389435/image?v=1797346800000",
+   "banner": "banners/a5ae0b64-0cc9-40b5-909c-1b05d7389435-1797346800000.jpg"
   },
   {
    "id": "8fc92ba6-5377-4c66-9ff7-970533aeba67",
@@ -2138,7 +2314,8 @@
    "lat": -23.2913589,
    "lng": -51.2264203,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/8fc92ba6-5377-4c66-9ff7-970533aeba67/image?v=1797366900000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/8fc92ba6-5377-4c66-9ff7-970533aeba67/image?v=1797366900000",
+   "banner": "banners/8fc92ba6-5377-4c66-9ff7-970533aeba67-1797366900000.jpg"
   },
   {
    "id": "1b902ce1-6f9c-4824-b5e0-438c44bfe8ca",
@@ -2150,7 +2327,8 @@
    "lat": -23.28821,
    "lng": -51.22571,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/1b902ce1-6f9c-4824-b5e0-438c44bfe8ca/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/1b902ce1-6f9c-4824-b5e0-438c44bfe8ca/image?v=1797373819976",
+   "banner": "banners/1b902ce1-6f9c-4824-b5e0-438c44bfe8ca-1797373819976.jpg"
   },
   {
    "id": "66c4dc77-a443-46e9-8707-43c8b2a73552",
@@ -2162,7 +2340,8 @@
    "lat": -29.38103,
    "lng": -50.87562,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/66c4dc77-a443-46e9-8707-43c8b2a73552/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/66c4dc77-a443-46e9-8707-43c8b2a73552/image?v=1797373819976",
+   "banner": "banners/66c4dc77-a443-46e9-8707-43c8b2a73552-1797373819976.jpg"
   },
   {
    "id": "50753f4d-3e9c-4548-a570-761546497810",
@@ -2174,7 +2353,8 @@
    "lat": -23.58324,
    "lng": -46.69929,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/50753f4d-3e9c-4548-a570-761546497810/image?v=1797488706361"
+   "imageUrl": "https://motovoz.com.br/api/public-places/50753f4d-3e9c-4548-a570-761546497810/image?v=1797488706361",
+   "banner": "banners/50753f4d-3e9c-4548-a570-761546497810-1797488706361.jpg"
   },
   {
    "id": "0747baa2-2e0e-4f5d-ba2c-aab0447d3f9f",
@@ -2186,7 +2366,8 @@
    "lat": -3.08358,
    "lng": -59.99712,
    "uf": "AM",
-   "imageUrl": "https://motovoz.com.br/api/public-places/0747baa2-2e0e-4f5d-ba2c-aab0447d3f9f/image?v=1797488758842"
+   "imageUrl": "https://motovoz.com.br/api/public-places/0747baa2-2e0e-4f5d-ba2c-aab0447d3f9f/image?v=1797488758842",
+   "banner": "banners/0747baa2-2e0e-4f5d-ba2c-aab0447d3f9f-1797488758842.jpg"
   },
   {
    "id": "7f2cc8e2-24b8-4afa-9d1c-ceb8c652f1ab",
@@ -2198,7 +2379,8 @@
    "lat": -27.5909761,
    "lng": -48.5716349,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/7f2cc8e2-24b8-4afa-9d1c-ceb8c652f1ab/image?v=1797346800000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/7f2cc8e2-24b8-4afa-9d1c-ceb8c652f1ab/image?v=1797346800000",
+   "banner": "banners/7f2cc8e2-24b8-4afa-9d1c-ceb8c652f1ab-1797346800000.jpg"
   },
   {
    "id": "9235693c-11c5-49bc-87d7-2b8405aed489",
@@ -2210,7 +2392,8 @@
    "lat": -10.192,
    "lng": -48.332,
    "uf": "TO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/9235693c-11c5-49bc-87d7-2b8405aed489/image?v=1797510701029"
+   "imageUrl": "https://motovoz.com.br/api/public-places/9235693c-11c5-49bc-87d7-2b8405aed489/image?v=1797510701029",
+   "banner": "banners/9235693c-11c5-49bc-87d7-2b8405aed489-1797510701029.jpg"
   },
   {
    "id": "a989d9fd-fba0-46e5-b507-065dea24d0e6",
@@ -2222,7 +2405,8 @@
    "lat": -27.6283238,
    "lng": -48.6815692,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/a989d9fd-fba0-46e5-b507-065dea24d0e6/image?v=1797368006763"
+   "imageUrl": "https://motovoz.com.br/api/public-places/a989d9fd-fba0-46e5-b507-065dea24d0e6/image?v=1797368006763",
+   "banner": "banners/a989d9fd-fba0-46e5-b507-065dea24d0e6-1797368006763.jpg"
   },
   {
    "id": "386f882e-692d-443c-8d95-c32a82c00869",
@@ -2234,7 +2418,8 @@
    "lat": -8.06813,
    "lng": -34.87633,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/386f882e-692d-443c-8d95-c32a82c00869/image?v=1797488763876"
+   "imageUrl": "https://motovoz.com.br/api/public-places/386f882e-692d-443c-8d95-c32a82c00869/image?v=1797488763876",
+   "banner": "banners/386f882e-692d-443c-8d95-c32a82c00869-1797488763876.jpg"
   },
   {
    "id": "db80075c-804a-42a5-8d4f-7c28ddbe5a60",
@@ -2246,7 +2431,8 @@
    "lat": -20.4642,
    "lng": -45.4264,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/db80075c-804a-42a5-8d4f-7c28ddbe5a60/image?v=1797510700939"
+   "imageUrl": "https://motovoz.com.br/api/public-places/db80075c-804a-42a5-8d4f-7c28ddbe5a60/image?v=1797510700939",
+   "banner": "banners/db80075c-804a-42a5-8d4f-7c28ddbe5a60-1797510700939.jpg"
   },
   {
    "id": "ccf3bab9-18fe-481b-a4ef-e5b67c0b5e01",
@@ -2258,7 +2444,8 @@
    "lat": -19.3289865,
    "lng": -46.0626028,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ccf3bab9-18fe-481b-a4ef-e5b67c0b5e01/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ccf3bab9-18fe-481b-a4ef-e5b67c0b5e01/image?v=1797367200000",
+   "banner": "banners/ccf3bab9-18fe-481b-a4ef-e5b67c0b5e01-1797367200000.jpg"
   },
   {
    "id": "543d1faf-12a9-431d-bb78-4f3d9e9fa346",
@@ -2270,7 +2457,8 @@
    "lat": -26.747746,
    "lng": -49.1779698,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/543d1faf-12a9-431d-bb78-4f3d9e9fa346/image?v=1797346800000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/543d1faf-12a9-431d-bb78-4f3d9e9fa346/image?v=1797346800000",
+   "banner": "banners/543d1faf-12a9-431d-bb78-4f3d9e9fa346-1797346800000.jpg"
   },
   {
    "id": "db950ec9-66ee-44f2-be91-e9d0496e8dd1",
@@ -2282,7 +2470,8 @@
    "lat": -20.3900406,
    "lng": -43.5066702,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/db950ec9-66ee-44f2-be91-e9d0496e8dd1/image?v=1797346800000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/db950ec9-66ee-44f2-be91-e9d0496e8dd1/image?v=1797346800000",
+   "banner": "banners/db950ec9-66ee-44f2-be91-e9d0496e8dd1-1797346800000.jpg"
   },
   {
    "id": "279b1f0e-359d-40bc-8164-3552803337ee",
@@ -2294,7 +2483,8 @@
    "lat": -20.39935,
    "lng": -43.50495,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/279b1f0e-359d-40bc-8164-3552803337ee/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/279b1f0e-359d-40bc-8164-3552803337ee/image?v=1797373819976",
+   "banner": "banners/279b1f0e-359d-40bc-8164-3552803337ee-1797373819976.jpg"
   },
   {
    "id": "5f93039d-6dec-42f2-80d7-bf51b529737b",
@@ -2306,7 +2496,8 @@
    "lat": -25.42707,
    "lng": -49.30791,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5f93039d-6dec-42f2-80d7-bf51b529737b/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5f93039d-6dec-42f2-80d7-bf51b529737b/image?v=1797373819976",
+   "banner": "banners/5f93039d-6dec-42f2-80d7-bf51b529737b-1797373819976.jpg"
   },
   {
    "id": "1585e321-27af-4eaa-99d2-563fe68c8dca",
@@ -2318,7 +2509,8 @@
    "lat": -9.537,
    "lng": -37.295,
    "uf": "AL",
-   "imageUrl": "https://motovoz.com.br/api/public-places/1585e321-27af-4eaa-99d2-563fe68c8dca/image?v=1797510701040"
+   "imageUrl": "https://motovoz.com.br/api/public-places/1585e321-27af-4eaa-99d2-563fe68c8dca/image?v=1797510701040",
+   "banner": "banners/1585e321-27af-4eaa-99d2-563fe68c8dca-1797510701040.jpg"
   },
   {
    "id": "a6dce9d7-33ef-4069-ae16-f85b61015dde",
@@ -2330,7 +2522,8 @@
    "lat": -20.46169,
    "lng": -45.43306,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/a6dce9d7-33ef-4069-ae16-f85b61015dde/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/a6dce9d7-33ef-4069-ae16-f85b61015dde/image?v=1797373819976",
+   "banner": "banners/a6dce9d7-33ef-4069-ae16-f85b61015dde-1797373819976.jpg"
   },
   {
    "id": "5a02c391-1e51-48ba-90a1-e1a45ed5b656",
@@ -2342,7 +2535,8 @@
    "lat": -22.2964,
    "lng": -48.5578,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5a02c391-1e51-48ba-90a1-e1a45ed5b656/image?v=1797510700941"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5a02c391-1e51-48ba-90a1-e1a45ed5b656/image?v=1797510700941",
+   "banner": "banners/5a02c391-1e51-48ba-90a1-e1a45ed5b656-1797510700941.jpg"
   },
   {
    "id": "0c4fb2e3-2843-438c-b90e-328aafc08bcc",
@@ -2354,7 +2548,8 @@
    "lat": -22.8749581,
    "lng": -46.9699197,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/0c4fb2e3-2843-438c-b90e-328aafc08bcc/image?v=1797488729049"
+   "imageUrl": "https://motovoz.com.br/api/public-places/0c4fb2e3-2843-438c-b90e-328aafc08bcc/image?v=1797488729049",
+   "banner": "banners/0c4fb2e3-2843-438c-b90e-328aafc08bcc-1797488729049.jpg"
   },
   {
    "id": "9085d311-e000-4988-94ae-8f0f977655d8",
@@ -2366,7 +2561,8 @@
    "lat": -23.65007,
    "lng": -46.63134,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/9085d311-e000-4988-94ae-8f0f977655d8/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/9085d311-e000-4988-94ae-8f0f977655d8/image?v=1797373819976",
+   "banner": "banners/9085d311-e000-4988-94ae-8f0f977655d8-1797373819976.jpg"
   },
   {
    "id": "ff3dcfdc-f9c4-457c-839a-ff44394234fe",
@@ -2378,7 +2574,8 @@
    "lat": -17.3493765,
    "lng": -44.9507904,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ff3dcfdc-f9c4-457c-839a-ff44394234fe/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ff3dcfdc-f9c4-457c-839a-ff44394234fe/image?v=1797367200000",
+   "banner": "banners/ff3dcfdc-f9c4-457c-839a-ff44394234fe-1797367200000.jpg"
   },
   {
    "id": "dac8c28c-9837-4748-8c21-8d6d3074b3f7",
@@ -2390,7 +2587,8 @@
    "lat": -17.33078,
    "lng": -44.89743,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/dac8c28c-9837-4748-8c21-8d6d3074b3f7/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/dac8c28c-9837-4748-8c21-8d6d3074b3f7/image?v=1797373819976",
+   "banner": "banners/dac8c28c-9837-4748-8c21-8d6d3074b3f7-1797373819976.jpg"
   },
   {
    "id": "45f79d8b-e553-4aa1-b101-5561f9d0d0e5",
@@ -2402,7 +2600,8 @@
    "lat": -18.45478,
    "lng": -43.74148,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/45f79d8b-e553-4aa1-b101-5561f9d0d0e5/image?v=1797339245351"
+   "imageUrl": "https://motovoz.com.br/api/public-places/45f79d8b-e553-4aa1-b101-5561f9d0d0e5/image?v=1797339245351",
+   "banner": "banners/45f79d8b-e553-4aa1-b101-5561f9d0d0e5-1797339245351.jpg"
   },
   {
    "id": "029eb694-f47d-468f-8f7f-2add31bc13a2",
@@ -2414,7 +2613,8 @@
    "lat": -19.86603,
    "lng": -43.9711,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/029eb694-f47d-468f-8f7f-2add31bc13a2/image?v=1797488770911"
+   "imageUrl": "https://motovoz.com.br/api/public-places/029eb694-f47d-468f-8f7f-2add31bc13a2/image?v=1797488770911",
+   "banner": "banners/029eb694-f47d-468f-8f7f-2add31bc13a2-1797488770911.jpg"
   },
   {
    "id": "2fefaeff-0d75-4174-a2af-7a2da0dc2f0f",
@@ -2426,7 +2626,8 @@
    "lat": -19.7680667,
    "lng": -47.9474264,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/2fefaeff-0d75-4174-a2af-7a2da0dc2f0f/image?v=1797368020530"
+   "imageUrl": "https://motovoz.com.br/api/public-places/2fefaeff-0d75-4174-a2af-7a2da0dc2f0f/image?v=1797368020530",
+   "banner": "banners/2fefaeff-0d75-4174-a2af-7a2da0dc2f0f-1797368020530.jpg"
   },
   {
    "id": "30cc1ba9-aa0b-4bc3-80ce-79d17e2878a8",
@@ -2438,7 +2639,8 @@
    "lat": -23.22738,
    "lng": -45.88431,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/30cc1ba9-aa0b-4bc3-80ce-79d17e2878a8/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/30cc1ba9-aa0b-4bc3-80ce-79d17e2878a8/image?v=1797373819976",
+   "banner": "banners/30cc1ba9-aa0b-4bc3-80ce-79d17e2878a8-1797373819976.jpg"
   },
   {
    "id": "3f69c3be-82c1-4046-83f3-89be8b5ebcca",
@@ -2450,7 +2652,8 @@
    "lat": -23.5275414,
    "lng": -46.6654403,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/3f69c3be-82c1-4046-83f3-89be8b5ebcca/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/3f69c3be-82c1-4046-83f3-89be8b5ebcca/image?v=1797367200000",
+   "banner": "banners/3f69c3be-82c1-4046-83f3-89be8b5ebcca-1797367200000.jpg"
   },
   {
    "id": "1feaa657-6a49-4b1a-bb1b-f6750b06ea17",
@@ -2462,7 +2665,8 @@
    "lat": -23.52795,
    "lng": -46.664,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/1feaa657-6a49-4b1a-bb1b-f6750b06ea17/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/1feaa657-6a49-4b1a-bb1b-f6750b06ea17/image?v=1797373819976",
+   "banner": "banners/1feaa657-6a49-4b1a-bb1b-f6750b06ea17-1797373819976.jpg"
   },
   {
    "id": "0a0c298e-4a16-4277-a95c-ed4387b5c4ba",
@@ -2474,7 +2678,8 @@
    "lat": -21.2188892,
    "lng": -47.8763885,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/0a0c298e-4a16-4277-a95c-ed4387b5c4ba/image?v=1797366900000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/0a0c298e-4a16-4277-a95c-ed4387b5c4ba/image?v=1797366900000",
+   "banner": "banners/0a0c298e-4a16-4277-a95c-ed4387b5c4ba-1797366900000.jpg"
   },
   {
    "id": "cd279eb0-2e85-458a-8def-e31d36246373",
@@ -2486,7 +2691,8 @@
    "lat": -21.22141,
    "lng": -47.78413,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/cd279eb0-2e85-458a-8def-e31d36246373/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/cd279eb0-2e85-458a-8def-e31d36246373/image?v=1797373819976",
+   "banner": "banners/cd279eb0-2e85-458a-8def-e31d36246373-1797373819976.jpg"
   },
   {
    "id": "d23e1062-b05d-45f6-81b2-27cbd8ee9a6b",
@@ -2498,7 +2704,8 @@
    "lat": -20.92182,
    "lng": -46.98337,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d23e1062-b05d-45f6-81b2-27cbd8ee9a6b/image?v=1797339245351"
+   "imageUrl": "https://motovoz.com.br/api/public-places/d23e1062-b05d-45f6-81b2-27cbd8ee9a6b/image?v=1797339245351",
+   "banner": "banners/d23e1062-b05d-45f6-81b2-27cbd8ee9a6b-1797339245351.jpg"
   },
   {
    "id": "ed839412-91f0-4802-bbe3-daa657bac800",
@@ -2510,7 +2717,8 @@
    "lat": -22.16415,
    "lng": -43.29125,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ed839412-91f0-4802-bbe3-daa657bac800/image?v=1797488772051"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ed839412-91f0-4802-bbe3-daa657bac800/image?v=1797488772051",
+   "banner": "banners/ed839412-91f0-4802-bbe3-daa657bac800-1797488772051.jpg"
   },
   {
    "id": "9f1bbf8f-9f46-4421-9ae5-6cd205dd3010",
@@ -2522,7 +2730,8 @@
    "lat": -21.5112256,
    "lng": -44.903813,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/9f1bbf8f-9f46-4421-9ae5-6cd205dd3010/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/9f1bbf8f-9f46-4421-9ae5-6cd205dd3010/image?v=1797367200000",
+   "banner": "banners/9f1bbf8f-9f46-4421-9ae5-6cd205dd3010-1797367200000.jpg"
   },
   {
    "id": "c286e459-1876-4ae6-9040-dc3b2a84eef4",
@@ -2534,7 +2743,8 @@
    "lat": -28.30437,
    "lng": -54.28274,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/c286e459-1876-4ae6-9040-dc3b2a84eef4/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/c286e459-1876-4ae6-9040-dc3b2a84eef4/image?v=1797373819976",
+   "banner": "banners/c286e459-1876-4ae6-9040-dc3b2a84eef4-1797373819976.jpg"
   },
   {
    "id": "8bfb047c-3bdd-4c14-8886-68806026168c",
@@ -2546,7 +2756,8 @@
    "lat": -20.51523,
    "lng": -48.59983,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/8bfb047c-3bdd-4c14-8886-68806026168c/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/8bfb047c-3bdd-4c14-8886-68806026168c/image?v=1797373819976",
+   "banner": "banners/8bfb047c-3bdd-4c14-8886-68806026168c-1797373819976.jpg"
   },
   {
    "id": "67f33203-d362-43b5-b938-80cdc367d07d",
@@ -2558,7 +2769,8 @@
    "lat": -27.01094,
    "lng": -48.62719,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/67f33203-d362-43b5-b938-80cdc367d07d/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/67f33203-d362-43b5-b938-80cdc367d07d/image?v=1797373819976",
+   "banner": "banners/67f33203-d362-43b5-b938-80cdc367d07d-1797373819976.jpg"
   },
   {
    "id": "92da3bc3-c771-46d3-bea6-202429a39d37",
@@ -2570,7 +2782,8 @@
    "lat": -27.3603059,
    "lng": -53.4076752,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/92da3bc3-c771-46d3-bea6-202429a39d37/image?v=1797346800000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/92da3bc3-c771-46d3-bea6-202429a39d37/image?v=1797346800000",
+   "banner": "banners/92da3bc3-c771-46d3-bea6-202429a39d37-1797346800000.jpg"
   },
   {
    "id": "446989ed-f575-47f7-a4e9-05c9ff424cb5",
@@ -2582,7 +2795,8 @@
    "lat": -16.5319748,
    "lng": -50.3686012,
    "uf": "GO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/446989ed-f575-47f7-a4e9-05c9ff424cb5/image?v=1797510701054"
+   "imageUrl": "https://motovoz.com.br/api/public-places/446989ed-f575-47f7-a4e9-05c9ff424cb5/image?v=1797510701054",
+   "banner": "banners/446989ed-f575-47f7-a4e9-05c9ff424cb5-1797510701054.jpg"
   },
   {
    "id": "dae818f4-2428-4be2-b011-1bac625a9e9d",
@@ -2594,7 +2808,8 @@
    "lat": -20.3171564,
    "lng": -40.2949468,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/dae818f4-2428-4be2-b011-1bac625a9e9d/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/dae818f4-2428-4be2-b011-1bac625a9e9d/image?v=1797367200000",
+   "banner": "banners/dae818f4-2428-4be2-b011-1bac625a9e9d-1797367200000.jpg"
   },
   {
    "id": "8acbb3f0-089b-4c60-9d49-1e0286fd46dd",
@@ -2606,7 +2821,8 @@
    "lat": -20.31597,
    "lng": -40.29459,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/8acbb3f0-089b-4c60-9d49-1e0286fd46dd/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/8acbb3f0-089b-4c60-9d49-1e0286fd46dd/image?v=1797373819976",
+   "banner": "banners/8acbb3f0-089b-4c60-9d49-1e0286fd46dd-1797373819976.jpg"
   },
   {
    "id": "445d9477-d13b-4bd7-9cf7-e3a570d25964",
@@ -2618,7 +2834,8 @@
    "lat": -23.5877126,
    "lng": -46.6585214,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/445d9477-d13b-4bd7-9cf7-e3a570d25964/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/445d9477-d13b-4bd7-9cf7-e3a570d25964/image?v=1797367200000",
+   "banner": "banners/445d9477-d13b-4bd7-9cf7-e3a570d25964-1797367200000.jpg"
   },
   {
    "id": "5ebfc9e2-f61c-4de4-afeb-7e95668f994b",
@@ -2630,7 +2847,8 @@
    "lat": -23.58857,
    "lng": -46.65563,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5ebfc9e2-f61c-4de4-afeb-7e95668f994b/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5ebfc9e2-f61c-4de4-afeb-7e95668f994b/image?v=1797373819976",
+   "banner": "banners/5ebfc9e2-f61c-4de4-afeb-7e95668f994b-1797373819976.jpg"
   },
   {
    "id": "426fa6c6-49b4-4fd4-aedd-bbdc7f9d802e",
@@ -2642,7 +2860,8 @@
    "lat": -7.0217432,
    "lng": -37.2784368,
    "uf": "PB",
-   "imageUrl": "https://motovoz.com.br/api/public-places/426fa6c6-49b4-4fd4-aedd-bbdc7f9d802e/image?v=1797368006763"
+   "imageUrl": "https://motovoz.com.br/api/public-places/426fa6c6-49b4-4fd4-aedd-bbdc7f9d802e/image?v=1797368006763",
+   "banner": "banners/426fa6c6-49b4-4fd4-aedd-bbdc7f9d802e-1797368006763.jpg"
   },
   {
    "id": "8c6935a7-4aad-43d9-989a-3de4c1531424",
@@ -2654,7 +2873,8 @@
    "lat": -23.52848,
    "lng": -46.66961,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/8c6935a7-4aad-43d9-989a-3de4c1531424/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/8c6935a7-4aad-43d9-989a-3de4c1531424/image?v=1797373819976",
+   "banner": "banners/8c6935a7-4aad-43d9-989a-3de4c1531424-1797373819976.jpg"
   },
   {
    "id": "08564334-7ace-4ee8-a1b7-f22d39348d92",
@@ -2666,7 +2886,8 @@
    "lat": -15.81913,
    "lng": -47.95723,
    "uf": "DF",
-   "imageUrl": "https://motovoz.com.br/api/public-places/08564334-7ace-4ee8-a1b7-f22d39348d92/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/08564334-7ace-4ee8-a1b7-f22d39348d92/image?v=1797368400000",
+   "banner": "banners/08564334-7ace-4ee8-a1b7-f22d39348d92-1797368400000.jpg"
   },
   {
    "id": "eb958981-bf94-485d-811b-395ce2e0c794",
@@ -2678,7 +2899,8 @@
    "lat": -22.9830481,
    "lng": -43.3622371,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/eb958981-bf94-485d-811b-395ce2e0c794/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/eb958981-bf94-485d-811b-395ce2e0c794/image?v=1797367200000",
+   "banner": "banners/eb958981-bf94-485d-811b-395ce2e0c794-1797367200000.jpg"
   },
   {
    "id": "b5f4bed3-a41d-4a58-811e-6556ea7fafa0",
@@ -2690,7 +2912,8 @@
    "lat": -11.85436,
    "lng": -55.50994,
    "uf": "MT",
-   "imageUrl": "https://motovoz.com.br/api/public-places/b5f4bed3-a41d-4a58-811e-6556ea7fafa0/image?v=1797488697295"
+   "imageUrl": "https://motovoz.com.br/api/public-places/b5f4bed3-a41d-4a58-811e-6556ea7fafa0/image?v=1797488697295",
+   "banner": "banners/b5f4bed3-a41d-4a58-811e-6556ea7fafa0-1797488697295.jpg"
   },
   {
    "id": "dc9a85f5-d1dd-4a3d-ac3b-f8cee379314d",
@@ -2702,7 +2925,8 @@
    "lat": -23.4210652,
    "lng": -51.9028951,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/dc9a85f5-d1dd-4a3d-ac3b-f8cee379314d/image?v=1797366900000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/dc9a85f5-d1dd-4a3d-ac3b-f8cee379314d/image?v=1797366900000",
+   "banner": "banners/dc9a85f5-d1dd-4a3d-ac3b-f8cee379314d-1797366900000.jpg"
   },
   {
    "id": "80867b5b-b175-49cd-b434-df5e69dd0c78",
@@ -2714,7 +2938,8 @@
    "lat": -23.51525,
    "lng": -46.18637,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/80867b5b-b175-49cd-b434-df5e69dd0c78/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/80867b5b-b175-49cd-b434-df5e69dd0c78/image?v=1797373819976",
+   "banner": "banners/80867b5b-b175-49cd-b434-df5e69dd0c78-1797373819976.jpg"
   },
   {
    "id": "e39d01a6-d2a1-428b-bbab-735278ae9a6b",
@@ -2726,7 +2951,8 @@
    "lat": -23.41916,
    "lng": -51.91273,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/e39d01a6-d2a1-428b-bbab-735278ae9a6b/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/e39d01a6-d2a1-428b-bbab-735278ae9a6b/image?v=1797373819976",
+   "banner": "banners/e39d01a6-d2a1-428b-bbab-735278ae9a6b-1797373819976.jpg"
   },
   {
    "id": "2e42ee8d-bece-41c4-8e91-fe9f0abbb109",
@@ -2738,7 +2964,8 @@
    "lat": -15.59888,
    "lng": -56.09462,
    "uf": "MT",
-   "imageUrl": "https://motovoz.com.br/api/public-places/2e42ee8d-bece-41c4-8e91-fe9f0abbb109/image?v=1797488698427"
+   "imageUrl": "https://motovoz.com.br/api/public-places/2e42ee8d-bece-41c4-8e91-fe9f0abbb109/image?v=1797488698427",
+   "banner": "banners/2e42ee8d-bece-41c4-8e91-fe9f0abbb109-1797488698427.jpg"
   },
   {
    "id": "4869b218-14c1-4f46-a625-28c0609c42d6",
@@ -2750,7 +2977,8 @@
    "lat": -25.48127,
    "lng": -49.29649,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/4869b218-14c1-4f46-a625-28c0609c42d6/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/4869b218-14c1-4f46-a625-28c0609c42d6/image?v=1797368400000",
+   "banner": "banners/4869b218-14c1-4f46-a625-28c0609c42d6-1797368400000.jpg"
   },
   {
    "id": "b1ddd84f-5f80-4b9e-8322-416eed7d6e2d",
@@ -2762,7 +2990,8 @@
    "lat": -23.64828,
    "lng": -46.71591,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/b1ddd84f-5f80-4b9e-8322-416eed7d6e2d/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/b1ddd84f-5f80-4b9e-8322-416eed7d6e2d/image?v=1797373819976",
+   "banner": "banners/b1ddd84f-5f80-4b9e-8322-416eed7d6e2d-1797373819976.jpg"
   },
   {
    "id": "06f1cd02-2450-4f84-b868-47c43e43bc70",
@@ -2774,7 +3003,8 @@
    "lat": -20.8202799,
    "lng": -49.4220971,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/06f1cd02-2450-4f84-b868-47c43e43bc70/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/06f1cd02-2450-4f84-b868-47c43e43bc70/image?v=1797368400000",
+   "banner": "banners/06f1cd02-2450-4f84-b868-47c43e43bc70-1797368400000.jpg"
   },
   {
    "id": "814dc5d0-9a20-45f3-b228-828f5f71a76f",
@@ -2786,7 +3016,8 @@
    "lat": -15.7966108,
    "lng": -47.8706186,
    "uf": "DF",
-   "imageUrl": "https://motovoz.com.br/api/public-places/814dc5d0-9a20-45f3-b228-828f5f71a76f/image?v=1797510701056"
+   "imageUrl": "https://motovoz.com.br/api/public-places/814dc5d0-9a20-45f3-b228-828f5f71a76f/image?v=1797510701056",
+   "banner": "banners/814dc5d0-9a20-45f3-b228-828f5f71a76f-1797510701056.jpg"
   },
   {
    "id": "b9cdbebc-da06-4e9e-9aaf-30d1c62ee2f8",
@@ -2798,7 +3029,8 @@
    "lat": -10.33854,
    "lng": -48.31059,
    "uf": "TO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/b9cdbebc-da06-4e9e-9aaf-30d1c62ee2f8/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/b9cdbebc-da06-4e9e-9aaf-30d1c62ee2f8/image?v=1797373819976",
+   "banner": "banners/b9cdbebc-da06-4e9e-9aaf-30d1c62ee2f8-1797373819976.jpg"
   },
   {
    "id": "d8e14129-1da7-4e3a-9314-64f76381ce6b",
@@ -2810,7 +3042,8 @@
    "lat": -18.7384943,
    "lng": -39.750913,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d8e14129-1da7-4e3a-9314-64f76381ce6b/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/d8e14129-1da7-4e3a-9314-64f76381ce6b/image?v=1797367200000",
+   "banner": "banners/d8e14129-1da7-4e3a-9314-64f76381ce6b-1797367200000.jpg"
   },
   {
    "id": "309d9462-d61f-459e-8cbc-179cd26009ef",
@@ -2822,7 +3055,8 @@
    "lat": -18.5458,
    "lng": -42.5606,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/309d9462-d61f-459e-8cbc-179cd26009ef/image?v=1797510700942"
+   "imageUrl": "https://motovoz.com.br/api/public-places/309d9462-d61f-459e-8cbc-179cd26009ef/image?v=1797510700942",
+   "banner": "banners/309d9462-d61f-459e-8cbc-179cd26009ef-1797510700942.jpg"
   },
   {
    "id": "40ebd4f2-d795-469c-aff3-c5017efa55ef",
@@ -2834,7 +3068,8 @@
    "lat": -21.3578,
    "lng": -45.9389,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/40ebd4f2-d795-469c-aff3-c5017efa55ef/image?v=1797510700945"
+   "imageUrl": "https://motovoz.com.br/api/public-places/40ebd4f2-d795-469c-aff3-c5017efa55ef/image?v=1797510700945",
+   "banner": "banners/40ebd4f2-d795-469c-aff3-c5017efa55ef-1797510700945.jpg"
   },
   {
    "id": "939237e7-71ee-44e9-82f8-af1bcecb1a99",
@@ -2846,7 +3081,8 @@
    "lat": -29.4550195,
    "lng": -51.9544082,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/939237e7-71ee-44e9-82f8-af1bcecb1a99/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/939237e7-71ee-44e9-82f8-af1bcecb1a99/image?v=1797367200000",
+   "banner": "banners/939237e7-71ee-44e9-82f8-af1bcecb1a99-1797367200000.jpg"
   },
   {
    "id": "107f5fc3-71fa-4331-9cbf-ad0d9fc70513",
@@ -2858,7 +3094,8 @@
    "lat": -21.4735859,
    "lng": -41.1163668,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/107f5fc3-71fa-4331-9cbf-ad0d9fc70513/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/107f5fc3-71fa-4331-9cbf-ad0d9fc70513/image?v=1797367200000",
+   "banner": "banners/107f5fc3-71fa-4331-9cbf-ad0d9fc70513-1797367200000.jpg"
   },
   {
    "id": "5909af8a-b8c3-419e-8782-1ebc48978da3",
@@ -2870,7 +3107,8 @@
    "lat": -17.8834846,
    "lng": -51.704694,
    "uf": "GO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5909af8a-b8c3-419e-8782-1ebc48978da3/image?v=1797346800000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5909af8a-b8c3-419e-8782-1ebc48978da3/image?v=1797346800000",
+   "banner": "banners/5909af8a-b8c3-419e-8782-1ebc48978da3-1797346800000.jpg"
   },
   {
    "id": "02393a31-2f45-4dfd-b197-af90506e6a57",
@@ -2882,7 +3120,8 @@
    "lat": -27.7886015,
    "lng": -50.3061535,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/02393a31-2f45-4dfd-b197-af90506e6a57/image?v=1797368020530"
+   "imageUrl": "https://motovoz.com.br/api/public-places/02393a31-2f45-4dfd-b197-af90506e6a57/image?v=1797368020530",
+   "banner": "banners/02393a31-2f45-4dfd-b197-af90506e6a57-1797368020530.jpg"
   },
   {
    "id": "52f1be03-ab9c-48b7-9a2c-0ee032617d7f",
@@ -2894,7 +3133,8 @@
    "lat": -29.45433,
    "lng": -51.9554,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/52f1be03-ab9c-48b7-9a2c-0ee032617d7f/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/52f1be03-ab9c-48b7-9a2c-0ee032617d7f/image?v=1797373819976",
+   "banner": "banners/52f1be03-ab9c-48b7-9a2c-0ee032617d7f-1797373819976.jpg"
   },
   {
    "id": "4b62aa29-34f0-4517-afac-0997ebeaa682",
@@ -2906,7 +3146,8 @@
    "lat": -17.88323,
    "lng": -51.70412,
    "uf": "GO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/4b62aa29-34f0-4517-afac-0997ebeaa682/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/4b62aa29-34f0-4517-afac-0997ebeaa682/image?v=1797373819976",
+   "banner": "banners/4b62aa29-34f0-4517-afac-0997ebeaa682-1797373819976.jpg"
   },
   {
    "id": "9e9a4caa-b163-436e-86a6-42effaebfe12",
@@ -2918,7 +3159,8 @@
    "lat": -11.4099131,
    "lng": -39.4634432,
    "uf": "BA",
-   "imageUrl": "https://motovoz.com.br/api/public-places/9e9a4caa-b163-436e-86a6-42effaebfe12/image?v=1797368006763"
+   "imageUrl": "https://motovoz.com.br/api/public-places/9e9a4caa-b163-436e-86a6-42effaebfe12/image?v=1797368006763",
+   "banner": "banners/9e9a4caa-b163-436e-86a6-42effaebfe12-1797368006763.jpg"
   },
   {
    "id": "706e1657-c431-45df-ab87-2fa6f28a2a0f",
@@ -2930,7 +3172,8 @@
    "lat": -23.5275414,
    "lng": -46.6654403,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/706e1657-c431-45df-ab87-2fa6f28a2a0f/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/706e1657-c431-45df-ab87-2fa6f28a2a0f/image?v=1797367200000",
+   "banner": "banners/706e1657-c431-45df-ab87-2fa6f28a2a0f-1797367200000.jpg"
   },
   {
    "id": "0b9b5927-edb4-42ec-bc21-2945e1a33b73",
@@ -2942,7 +3185,8 @@
    "lat": -23.52795,
    "lng": -46.664,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/0b9b5927-edb4-42ec-bc21-2945e1a33b73/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/0b9b5927-edb4-42ec-bc21-2945e1a33b73/image?v=1797373819976",
+   "banner": "banners/0b9b5927-edb4-42ec-bc21-2945e1a33b73-1797373819976.jpg"
   },
   {
    "id": "e71bb9b1-fa76-4b10-afdc-b43baa8f036f",
@@ -2954,7 +3198,8 @@
    "lat": -25.44812,
    "lng": -49.27688,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/e71bb9b1-fa76-4b10-afdc-b43baa8f036f/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/e71bb9b1-fa76-4b10-afdc-b43baa8f036f/image?v=1797373819976",
+   "banner": "banners/e71bb9b1-fa76-4b10-afdc-b43baa8f036f-1797373819976.jpg"
   },
   {
    "id": "8792489f-b8a6-4e3c-8df4-d84008160d4e",
@@ -2966,7 +3211,8 @@
    "lat": -27.4306658,
    "lng": -48.4405416,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/8792489f-b8a6-4e3c-8df4-d84008160d4e/image?v=1797510701050"
+   "imageUrl": "https://motovoz.com.br/api/public-places/8792489f-b8a6-4e3c-8df4-d84008160d4e/image?v=1797510701050",
+   "banner": "banners/8792489f-b8a6-4e3c-8df4-d84008160d4e-1797510701050.jpg"
   },
   {
    "id": "2023b44a-5763-491f-b3d8-486f9e0f09ca",
@@ -2978,7 +3224,8 @@
    "lat": -16.011999,
    "lng": -47.5522531,
    "uf": "DF",
-   "imageUrl": "https://motovoz.com.br/api/public-places/2023b44a-5763-491f-b3d8-486f9e0f09ca/image?v=1797366900000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/2023b44a-5763-491f-b3d8-486f9e0f09ca/image?v=1797366900000",
+   "banner": "banners/2023b44a-5763-491f-b3d8-486f9e0f09ca-1797366900000.jpg"
   },
   {
    "id": "b4908441-8557-4129-bc5c-288fb3815321",
@@ -2990,7 +3237,8 @@
    "lat": -15.79121,
    "lng": -47.89306,
    "uf": "DF",
-   "imageUrl": "https://motovoz.com.br/api/public-places/b4908441-8557-4129-bc5c-288fb3815321/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/b4908441-8557-4129-bc5c-288fb3815321/image?v=1797373819976",
+   "banner": "banners/b4908441-8557-4129-bc5c-288fb3815321-1797373819976.jpg"
   },
   {
    "id": "c7d777cf-8540-4b43-9952-c988f5870fbf",
@@ -3002,7 +3250,8 @@
    "lat": -21.37021,
    "lng": -45.51267,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/c7d777cf-8540-4b43-9952-c988f5870fbf/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/c7d777cf-8540-4b43-9952-c988f5870fbf/image?v=1797373819976",
+   "banner": "banners/c7d777cf-8540-4b43-9952-c988f5870fbf-1797373819976.jpg"
   },
   {
    "id": "afb7fda1-b597-44bb-aad6-2e42a606a1b2",
@@ -3014,7 +3263,8 @@
    "lat": -8.4192,
    "lng": -37.05857,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/afb7fda1-b597-44bb-aad6-2e42a606a1b2/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/afb7fda1-b597-44bb-aad6-2e42a606a1b2/image?v=1797373819976",
+   "banner": "banners/afb7fda1-b597-44bb-aad6-2e42a606a1b2-1797373819976.jpg"
   },
   {
    "id": "8a6ad9a0-b113-4e1c-839e-edf530bcb057",
@@ -3026,7 +3276,8 @@
    "lat": -15.78361,
    "lng": -47.89917,
    "uf": "DF",
-   "imageUrl": "https://motovoz.com.br/api/public-places/8a6ad9a0-b113-4e1c-839e-edf530bcb057/image?v=1797488767020"
+   "imageUrl": "https://motovoz.com.br/api/public-places/8a6ad9a0-b113-4e1c-839e-edf530bcb057/image?v=1797488767020",
+   "banner": "banners/8a6ad9a0-b113-4e1c-839e-edf530bcb057-1797488767020.jpg"
   },
   {
    "id": "2f48b331-64ad-44b1-9a9b-75e606cef7e8",
@@ -3038,7 +3289,8 @@
    "lat": -20.9178,
    "lng": -43.0964,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/2f48b331-64ad-44b1-9a9b-75e606cef7e8/image?v=1797510700947"
+   "imageUrl": "https://motovoz.com.br/api/public-places/2f48b331-64ad-44b1-9a9b-75e606cef7e8/image?v=1797510700947",
+   "banner": "banners/2f48b331-64ad-44b1-9a9b-75e606cef7e8-1797510700947.jpg"
   },
   {
    "id": "78096973-a1a1-4b68-b7f2-063592b3a90c",
@@ -3050,7 +3302,8 @@
    "lat": -22.91373,
    "lng": -43.19621,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/78096973-a1a1-4b68-b7f2-063592b3a90c/image?v=1797488749123"
+   "imageUrl": "https://motovoz.com.br/api/public-places/78096973-a1a1-4b68-b7f2-063592b3a90c/image?v=1797488749123",
+   "banner": "banners/78096973-a1a1-4b68-b7f2-063592b3a90c-1797488749123.jpg"
   },
   {
    "id": "d12dbfbe-2a79-4ea0-a5d7-51dfb646bb4f",
@@ -3062,7 +3315,8 @@
    "lat": -25.3839428,
    "lng": -49.2769926,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d12dbfbe-2a79-4ea0-a5d7-51dfb646bb4f/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/d12dbfbe-2a79-4ea0-a5d7-51dfb646bb4f/image?v=1797367200000",
+   "banner": "banners/d12dbfbe-2a79-4ea0-a5d7-51dfb646bb4f-1797367200000.jpg"
   },
   {
    "id": "c4ae293c-3de4-4ff3-a007-9338ab786144",
@@ -3074,7 +3328,8 @@
    "lat": -25.38452,
    "lng": -49.27765,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/c4ae293c-3de4-4ff3-a007-9338ab786144/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/c4ae293c-3de4-4ff3-a007-9338ab786144/image?v=1797373819976",
+   "banner": "banners/c4ae293c-3de4-4ff3-a007-9338ab786144-1797373819976.jpg"
   },
   {
    "id": "978887bc-87eb-4b76-beb9-2a7c98caf77c",
@@ -3086,7 +3341,8 @@
    "lat": -11.72813,
    "lng": -49.0663,
    "uf": "TO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/978887bc-87eb-4b76-beb9-2a7c98caf77c/image?v=1797488759746"
+   "imageUrl": "https://motovoz.com.br/api/public-places/978887bc-87eb-4b76-beb9-2a7c98caf77c/image?v=1797488759746",
+   "banner": "banners/978887bc-87eb-4b76-beb9-2a7c98caf77c-1797488759746.jpg"
   },
   {
    "id": "ee427648-dbac-44ac-9689-68ece5c35b80",
@@ -3098,7 +3354,8 @@
    "lat": -23.50547,
    "lng": -46.62764,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ee427648-dbac-44ac-9689-68ece5c35b80/image?v=1797488750217"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ee427648-dbac-44ac-9689-68ece5c35b80/image?v=1797488750217",
+   "banner": "banners/ee427648-dbac-44ac-9689-68ece5c35b80-1797488750217.jpg"
   },
   {
    "id": "720b8ba6-b395-46c2-938f-345b03670e55",
@@ -3110,7 +3367,8 @@
    "lat": -22.470416,
    "lng": -46.6288207,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/720b8ba6-b395-46c2-938f-345b03670e55/image?v=1797346800000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/720b8ba6-b395-46c2-938f-345b03670e55/image?v=1797346800000",
+   "banner": "banners/720b8ba6-b395-46c2-938f-345b03670e55-1797346800000.jpg"
   },
   {
    "id": "4c845b23-3317-40a0-962c-7c43ccb7309b",
@@ -3122,7 +3380,8 @@
    "lat": -22.47182,
    "lng": -46.62926,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/4c845b23-3317-40a0-962c-7c43ccb7309b/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/4c845b23-3317-40a0-962c-7c43ccb7309b/image?v=1797373819976",
+   "banner": "banners/4c845b23-3317-40a0-962c-7c43ccb7309b-1797373819976.jpg"
   },
   {
    "id": "d15b1b7f-970e-4802-bb1c-1b5785f0db24",
@@ -3134,7 +3393,8 @@
    "lat": -15.56689,
    "lng": -56.10587,
    "uf": "MT",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d15b1b7f-970e-4802-bb1c-1b5785f0db24/image?v=1797488766521"
+   "imageUrl": "https://motovoz.com.br/api/public-places/d15b1b7f-970e-4802-bb1c-1b5785f0db24/image?v=1797488766521",
+   "banner": "banners/d15b1b7f-970e-4802-bb1c-1b5785f0db24-1797488766521.jpg"
   },
   {
    "id": "1568d583-68c0-4511-8cbc-19fc615f8602",
@@ -3146,7 +3406,8 @@
    "lat": -16.46565,
    "lng": -54.62255,
    "uf": "MT",
-   "imageUrl": "https://motovoz.com.br/api/public-places/1568d583-68c0-4511-8cbc-19fc615f8602/image?v=1797488695222"
+   "imageUrl": "https://motovoz.com.br/api/public-places/1568d583-68c0-4511-8cbc-19fc615f8602/image?v=1797488695222",
+   "banner": "banners/1568d583-68c0-4511-8cbc-19fc615f8602-1797488695222.jpg"
   },
   {
    "id": "9a614ac7-f19e-4256-8635-25936f9361d6",
@@ -3158,7 +3419,8 @@
    "lat": -6.5280197,
    "lng": -35.7409091,
    "uf": "PB",
-   "imageUrl": "https://motovoz.com.br/api/public-places/9a614ac7-f19e-4256-8635-25936f9361d6/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/9a614ac7-f19e-4256-8635-25936f9361d6/image?v=1797367200000",
+   "banner": "banners/9a614ac7-f19e-4256-8635-25936f9361d6-1797367200000.jpg"
   },
   {
    "id": "0a57d7d6-dd9f-4650-9791-9d748a1bff84",
@@ -3170,7 +3432,8 @@
    "lat": -6.53303,
    "lng": -35.74152,
    "uf": "PB",
-   "imageUrl": "https://motovoz.com.br/api/public-places/0a57d7d6-dd9f-4650-9791-9d748a1bff84/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/0a57d7d6-dd9f-4650-9791-9d748a1bff84/image?v=1797373819976",
+   "banner": "banners/0a57d7d6-dd9f-4650-9791-9d748a1bff84-1797373819976.jpg"
   },
   {
    "id": "d6f5bb35-a03e-468c-b58e-98335091d444",
@@ -3182,7 +3445,8 @@
    "lat": -19.75563,
    "lng": -43.02672,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d6f5bb35-a03e-468c-b58e-98335091d444/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/d6f5bb35-a03e-468c-b58e-98335091d444/image?v=1797373819976",
+   "banner": "banners/d6f5bb35-a03e-468c-b58e-98335091d444-1797373819976.jpg"
   },
   {
    "id": "cf32a0df-d8f2-4e2b-bad4-7685d5db7099",
@@ -3194,7 +3458,8 @@
    "lat": -21.23589,
    "lng": -43.77602,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/cf32a0df-d8f2-4e2b-bad4-7685d5db7099/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/cf32a0df-d8f2-4e2b-bad4-7685d5db7099/image?v=1797373819976",
+   "banner": "banners/cf32a0df-d8f2-4e2b-bad4-7685d5db7099-1797373819976.jpg"
   },
   {
    "id": "4075032c-1e69-406b-a7c8-cc591748d6a1",
@@ -3206,7 +3471,8 @@
    "lat": -23.3283239,
    "lng": -51.1657589,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/4075032c-1e69-406b-a7c8-cc591748d6a1/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/4075032c-1e69-406b-a7c8-cc591748d6a1/image?v=1797368400000",
+   "banner": "banners/4075032c-1e69-406b-a7c8-cc591748d6a1-1797368400000.jpg"
   },
   {
    "id": "37817ab5-0a58-49cc-ba2c-143393cecf46",
@@ -3218,7 +3484,8 @@
    "lat": -12.08239,
    "lng": -45.71271,
    "uf": "BA",
-   "imageUrl": "https://motovoz.com.br/api/public-places/37817ab5-0a58-49cc-ba2c-143393cecf46/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/37817ab5-0a58-49cc-ba2c-143393cecf46/image?v=1797373819976",
+   "banner": "banners/37817ab5-0a58-49cc-ba2c-143393cecf46-1797373819976.jpg"
   },
   {
    "id": "8a82d42b-a5d5-4c8c-98b9-3351749d8fda",
@@ -3230,7 +3497,8 @@
    "lat": -7.115,
    "lng": -34.824,
    "uf": null,
-   "imageUrl": "https://motovoz.com.br/api/public-places/8a82d42b-a5d5-4c8c-98b9-3351749d8fda/image?v=1797510701048"
+   "imageUrl": "https://motovoz.com.br/api/public-places/8a82d42b-a5d5-4c8c-98b9-3351749d8fda/image?v=1797510701048",
+   "banner": "banners/8a82d42b-a5d5-4c8c-98b9-3351749d8fda-1797510701048.jpg"
   },
   {
    "id": "1343ef98-f4da-480b-8830-5ad33edd1f06",
@@ -3242,7 +3510,8 @@
    "lat": -21.10196,
    "lng": -42.12138,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/1343ef98-f4da-480b-8830-5ad33edd1f06/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/1343ef98-f4da-480b-8830-5ad33edd1f06/image?v=1797373819976",
+   "banner": "banners/1343ef98-f4da-480b-8830-5ad33edd1f06-1797373819976.jpg"
   },
   {
    "id": "34fb46cf-5b1e-4ef9-9276-e46d85e943f7",
@@ -3254,7 +3523,8 @@
    "lat": -21.1094534,
    "lng": -44.1741484,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/34fb46cf-5b1e-4ef9-9276-e46d85e943f7/image?v=1797415200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/34fb46cf-5b1e-4ef9-9276-e46d85e943f7/image?v=1797415200000",
+   "banner": "banners/34fb46cf-5b1e-4ef9-9276-e46d85e943f7-1797415200000.jpg"
   },
   {
    "id": "ccfcca71-e8a7-4738-a7a0-0b81b80397f5",
@@ -3266,7 +3536,8 @@
    "lat": -29.29737,
    "lng": -51.50207,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ccfcca71-e8a7-4738-a7a0-0b81b80397f5/image?v=1797488711008"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ccfcca71-e8a7-4738-a7a0-0b81b80397f5/image?v=1797488711008",
+   "banner": "banners/ccfcca71-e8a7-4738-a7a0-0b81b80397f5-1797488711008.jpg"
   },
   {
    "id": "77d53a7b-1ff2-4f26-9a09-ad537969ebda",
@@ -3278,7 +3549,8 @@
    "lat": -16.66076,
    "lng": -49.48529,
    "uf": "GO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/77d53a7b-1ff2-4f26-9a09-ad537969ebda/image?v=1797488751651"
+   "imageUrl": "https://motovoz.com.br/api/public-places/77d53a7b-1ff2-4f26-9a09-ad537969ebda/image?v=1797488751651",
+   "banner": "banners/77d53a7b-1ff2-4f26-9a09-ad537969ebda-1797488751651.jpg"
   },
   {
    "id": "d4f735e1-421d-4eb6-8d29-182acb3a2cba",
@@ -3290,7 +3562,8 @@
    "lat": -28.6925249,
    "lng": -49.3871293,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d4f735e1-421d-4eb6-8d29-182acb3a2cba/image?v=1797368006763"
+   "imageUrl": "https://motovoz.com.br/api/public-places/d4f735e1-421d-4eb6-8d29-182acb3a2cba/image?v=1797368006763",
+   "banner": "banners/d4f735e1-421d-4eb6-8d29-182acb3a2cba-1797368006763.jpg"
   },
   {
    "id": "fecb2684-d0ff-4bcb-86e7-b3e1c9d02094",
@@ -3302,7 +3575,8 @@
    "lat": -2.6335251,
    "lng": -56.7373633,
    "uf": "AM",
-   "imageUrl": "https://motovoz.com.br/api/public-places/fecb2684-d0ff-4bcb-86e7-b3e1c9d02094/image?v=1797366900000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/fecb2684-d0ff-4bcb-86e7-b3e1c9d02094/image?v=1797366900000",
+   "banner": "banners/fecb2684-d0ff-4bcb-86e7-b3e1c9d02094-1797366900000.jpg"
   },
   {
    "id": "1b963a53-bdbe-4858-8028-c655ecf0bde2",
@@ -3314,7 +3588,8 @@
    "lat": -2.62688,
    "lng": -56.72843,
    "uf": "AM",
-   "imageUrl": "https://motovoz.com.br/api/public-places/1b963a53-bdbe-4858-8028-c655ecf0bde2/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/1b963a53-bdbe-4858-8028-c655ecf0bde2/image?v=1797373819976",
+   "banner": "banners/1b963a53-bdbe-4858-8028-c655ecf0bde2-1797373819976.jpg"
   },
   {
    "id": "ef7b15b0-743b-4d34-ad1b-99fd69253dcd",
@@ -3326,7 +3601,8 @@
    "lat": -28.23633,
    "lng": -52.46731,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ef7b15b0-743b-4d34-ad1b-99fd69253dcd/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ef7b15b0-743b-4d34-ad1b-99fd69253dcd/image?v=1797368400000",
+   "banner": "banners/ef7b15b0-743b-4d34-ad1b-99fd69253dcd-1797368400000.jpg"
   },
   {
    "id": "3d7757c7-a1f9-48e1-86bd-802ace33f1cf",
@@ -3338,7 +3614,8 @@
    "lat": -17.2174708,
    "lng": -42.5948332,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/3d7757c7-a1f9-48e1-86bd-802ace33f1cf/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/3d7757c7-a1f9-48e1-86bd-802ace33f1cf/image?v=1797368400000",
+   "banner": "banners/3d7757c7-a1f9-48e1-86bd-802ace33f1cf-1797368400000.jpg"
   },
   {
    "id": "d7e4d59f-2ab0-4a80-ae5e-819f36ce6f40",
@@ -3350,7 +3627,8 @@
    "lat": -8.00549,
    "lng": -34.85913,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d7e4d59f-2ab0-4a80-ae5e-819f36ce6f40/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/d7e4d59f-2ab0-4a80-ae5e-819f36ce6f40/image?v=1797373819976",
+   "banner": "banners/d7e4d59f-2ab0-4a80-ae5e-819f36ce6f40-1797373819976.jpg"
   },
   {
    "id": "eb4f7c7d-8042-4be9-b589-2550f07289dd",
@@ -3362,7 +3640,8 @@
    "lat": -22.9998542,
    "lng": -47.5025583,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/eb4f7c7d-8042-4be9-b589-2550f07289dd/image?v=1797346800000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/eb4f7c7d-8042-4be9-b589-2550f07289dd/image?v=1797346800000",
+   "banner": "banners/eb4f7c7d-8042-4be9-b589-2550f07289dd-1797346800000.jpg"
   },
   {
    "id": "f126d38a-2112-4115-a3dc-1190815a0f35",
@@ -3374,7 +3653,8 @@
    "lat": -8.8871777,
    "lng": -36.4907312,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f126d38a-2112-4115-a3dc-1190815a0f35/image?v=1797368020530"
+   "imageUrl": "https://motovoz.com.br/api/public-places/f126d38a-2112-4115-a3dc-1190815a0f35/image?v=1797368020530",
+   "banner": "banners/f126d38a-2112-4115-a3dc-1190815a0f35-1797368020530.jpg"
   },
   {
    "id": "2956e8dd-b8d6-4f74-8e0a-92e3fbb40a54",
@@ -3386,7 +3666,8 @@
    "lat": -22.89009,
    "lng": -42.02476,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/2956e8dd-b8d6-4f74-8e0a-92e3fbb40a54/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/2956e8dd-b8d6-4f74-8e0a-92e3fbb40a54/image?v=1797373819976",
+   "banner": "banners/2956e8dd-b8d6-4f74-8e0a-92e3fbb40a54-1797373819976.jpg"
   },
   {
    "id": "872bd5dc-3331-41b1-9498-3518f46801f5",
@@ -3398,7 +3679,8 @@
    "lat": -19.4658,
    "lng": -44.2467,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/872bd5dc-3331-41b1-9498-3518f46801f5/image?v=1797510700949"
+   "imageUrl": "https://motovoz.com.br/api/public-places/872bd5dc-3331-41b1-9498-3518f46801f5/image?v=1797510700949",
+   "banner": "banners/872bd5dc-3331-41b1-9498-3518f46801f5-1797510700949.jpg"
   },
   {
    "id": "2b9be382-ac8a-4015-bba2-53ae9deafa51",
@@ -3410,7 +3692,8 @@
    "lat": -23.648184,
    "lng": -46.7161095,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/2b9be382-ac8a-4015-bba2-53ae9deafa51/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/2b9be382-ac8a-4015-bba2-53ae9deafa51/image?v=1797368400000",
+   "banner": "banners/2b9be382-ac8a-4015-bba2-53ae9deafa51-1797368400000.jpg"
   },
   {
    "id": "0ab27633-109d-4c70-9c7b-0318a8a8b49b",
@@ -3422,7 +3705,8 @@
    "lat": -24.1869,
    "lng": -46.7889,
    "uf": null,
-   "imageUrl": "https://motovoz.com.br/api/public-places/0ab27633-109d-4c70-9c7b-0318a8a8b49b/image?v=1797510700951"
+   "imageUrl": "https://motovoz.com.br/api/public-places/0ab27633-109d-4c70-9c7b-0318a8a8b49b/image?v=1797510700951",
+   "banner": "banners/0ab27633-109d-4c70-9c7b-0318a8a8b49b-1797510700951.jpg"
   },
   {
    "id": "73027a20-ae4b-4ac7-a1b9-ca99f8fefd54",
@@ -3434,7 +3718,8 @@
    "lat": -20.4994,
    "lng": -43.8581,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/73027a20-ae4b-4ac7-a1b9-ca99f8fefd54/image?v=1797510700953"
+   "imageUrl": "https://motovoz.com.br/api/public-places/73027a20-ae4b-4ac7-a1b9-ca99f8fefd54/image?v=1797510700953",
+   "banner": "banners/73027a20-ae4b-4ac7-a1b9-ca99f8fefd54-1797510700953.jpg"
   },
   {
    "id": "6bd50d98-a213-4293-898f-9be39e487274",
@@ -3446,7 +3731,8 @@
    "lat": -26.2925467,
    "lng": -48.843963,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/6bd50d98-a213-4293-898f-9be39e487274/image?v=1797366900000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/6bd50d98-a213-4293-898f-9be39e487274/image?v=1797366900000",
+   "banner": "banners/6bd50d98-a213-4293-898f-9be39e487274-1797366900000.jpg"
   },
   {
    "id": "2e465e05-60ad-4fb3-a8b3-7e8ecf2b67ff",
@@ -3458,7 +3744,8 @@
    "lat": -20.8499,
    "lng": -41.11288,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/2e465e05-60ad-4fb3-a8b3-7e8ecf2b67ff/image?v=1797488753348"
+   "imageUrl": "https://motovoz.com.br/api/public-places/2e465e05-60ad-4fb3-a8b3-7e8ecf2b67ff/image?v=1797488753348",
+   "banner": "banners/2e465e05-60ad-4fb3-a8b3-7e8ecf2b67ff-1797488753348.jpg"
   },
   {
    "id": "3ec2b49c-a6bc-48f7-a848-ea7d1f796426",
@@ -3470,7 +3757,8 @@
    "lat": -15.7047,
    "lng": -47.91237,
    "uf": "DF",
-   "imageUrl": "https://motovoz.com.br/api/public-places/3ec2b49c-a6bc-48f7-a848-ea7d1f796426/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/3ec2b49c-a6bc-48f7-a848-ea7d1f796426/image?v=1797373819976",
+   "banner": "banners/3ec2b49c-a6bc-48f7-a848-ea7d1f796426-1797373819976.jpg"
   },
   {
    "id": "4a49a035-5002-4d2e-8dcf-96430882edb7",
@@ -3482,7 +3770,8 @@
    "lat": -20.1682683,
    "lng": -44.9091344,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/4a49a035-5002-4d2e-8dcf-96430882edb7/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/4a49a035-5002-4d2e-8dcf-96430882edb7/image?v=1797367200000",
+   "banner": "banners/4a49a035-5002-4d2e-8dcf-96430882edb7-1797367200000.jpg"
   },
   {
    "id": "7521090a-51a4-41f6-b49e-2456820ea2b9",
@@ -3494,7 +3783,8 @@
    "lat": -20.4000266,
    "lng": -43.5059818,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/7521090a-51a4-41f6-b49e-2456820ea2b9/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/7521090a-51a4-41f6-b49e-2456820ea2b9/image?v=1797368400000",
+   "banner": "banners/7521090a-51a4-41f6-b49e-2456820ea2b9-1797368400000.jpg"
   },
   {
    "id": "45e2147c-a377-47c2-bc3d-0e212947376e",
@@ -3506,7 +3796,8 @@
    "lat": -19.86603,
    "lng": -43.9711,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/45e2147c-a377-47c2-bc3d-0e212947376e/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/45e2147c-a377-47c2-bc3d-0e212947376e/image?v=1797373819976",
+   "banner": "banners/45e2147c-a377-47c2-bc3d-0e212947376e-1797373819976.jpg"
   },
   {
    "id": "ddd3c4e6-c730-4fe7-8780-de148b00c3c5",
@@ -3518,7 +3809,8 @@
    "lat": -20.3653,
    "lng": -41.9558,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ddd3c4e6-c730-4fe7-8780-de148b00c3c5/image?v=1797510700955"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ddd3c4e6-c730-4fe7-8780-de148b00c3c5/image?v=1797510700955",
+   "banner": "banners/ddd3c4e6-c730-4fe7-8780-de148b00c3c5-1797510700955.jpg"
   },
   {
    "id": "ab7acab1-572b-45e0-814b-7fcce032a633",
@@ -3530,7 +3822,8 @@
    "lat": -20.35745,
    "lng": -41.95496,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ab7acab1-572b-45e0-814b-7fcce032a633/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ab7acab1-572b-45e0-814b-7fcce032a633/image?v=1797373819976",
+   "banner": "banners/ab7acab1-572b-45e0-814b-7fcce032a633-1797373819976.jpg"
   },
   {
    "id": "485aa0a8-bd70-4c17-85a7-61eaaafe7f61",
@@ -3542,7 +3835,8 @@
    "lat": -21.1511835,
    "lng": -47.7646126,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/485aa0a8-bd70-4c17-85a7-61eaaafe7f61/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/485aa0a8-bd70-4c17-85a7-61eaaafe7f61/image?v=1797367200000",
+   "banner": "banners/485aa0a8-bd70-4c17-85a7-61eaaafe7f61-1797367200000.jpg"
   },
   {
    "id": "f7d2298f-e056-4dfd-b95f-a0c122c6cdcd",
@@ -3554,7 +3848,8 @@
    "lat": -19.8527629,
    "lng": -43.9957129,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f7d2298f-e056-4dfd-b95f-a0c122c6cdcd/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/f7d2298f-e056-4dfd-b95f-a0c122c6cdcd/image?v=1797367200000",
+   "banner": "banners/f7d2298f-e056-4dfd-b95f-a0c122c6cdcd-1797367200000.jpg"
   },
   {
    "id": "171137c0-2190-4b53-ac06-e0993d5fb831",
@@ -3566,7 +3861,8 @@
    "lat": -21.14958,
    "lng": -47.77107,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/171137c0-2190-4b53-ac06-e0993d5fb831/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/171137c0-2190-4b53-ac06-e0993d5fb831/image?v=1797373819976",
+   "banner": "banners/171137c0-2190-4b53-ac06-e0993d5fb831-1797373819976.jpg"
   },
   {
    "id": "a6f723ce-68b5-43e5-947f-194330ef1c6f",
@@ -3578,7 +3874,8 @@
    "lat": -27.79055,
    "lng": -50.3071,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/a6f723ce-68b5-43e5-947f-194330ef1c6f/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/a6f723ce-68b5-43e5-947f-194330ef1c6f/image?v=1797373819976",
+   "banner": "banners/a6f723ce-68b5-43e5-947f-194330ef1c6f-1797373819976.jpg"
   },
   {
    "id": "9f3d4c72-d20f-4cea-a869-b6083fb7ee1b",
@@ -3590,7 +3887,8 @@
    "lat": -1.38,
    "lng": -48.444,
    "uf": "PA",
-   "imageUrl": "https://motovoz.com.br/api/public-places/9f3d4c72-d20f-4cea-a869-b6083fb7ee1b/image?v=1797510700966"
+   "imageUrl": "https://motovoz.com.br/api/public-places/9f3d4c72-d20f-4cea-a869-b6083fb7ee1b/image?v=1797510700966",
+   "banner": "banners/9f3d4c72-d20f-4cea-a869-b6083fb7ee1b-1797510700966.jpg"
   },
   {
    "id": "310b3db1-9e45-48a5-9390-6a1dce3ca4eb",
@@ -3602,7 +3900,8 @@
    "lat": -20.7758,
    "lng": -41.6764,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/310b3db1-9e45-48a5-9390-6a1dce3ca4eb/image?v=1797510700958"
+   "imageUrl": "https://motovoz.com.br/api/public-places/310b3db1-9e45-48a5-9390-6a1dce3ca4eb/image?v=1797510700958",
+   "banner": "banners/310b3db1-9e45-48a5-9390-6a1dce3ca4eb-1797510700958.jpg"
   },
   {
    "id": "e56290d4-1a77-455b-a772-1b2c7a78dc87",
@@ -3614,7 +3913,8 @@
    "lat": -22.1719,
    "lng": -43.5878,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/e56290d4-1a77-455b-a772-1b2c7a78dc87/image?v=1797510700960"
+   "imageUrl": "https://motovoz.com.br/api/public-places/e56290d4-1a77-455b-a772-1b2c7a78dc87/image?v=1797510700960",
+   "banner": "banners/e56290d4-1a77-455b-a772-1b2c7a78dc87-1797510700960.jpg"
   },
   {
    "id": "85081a91-fd08-4daa-82ac-85b3829c9bdf",
@@ -3626,7 +3926,8 @@
    "lat": -22.16646,
    "lng": -43.58509,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/85081a91-fd08-4daa-82ac-85b3829c9bdf/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/85081a91-fd08-4daa-82ac-85b3829c9bdf/image?v=1797373819976",
+   "banner": "banners/85081a91-fd08-4daa-82ac-85b3829c9bdf-1797373819976.jpg"
   },
   {
    "id": "78dae36d-d858-4fd5-9819-ce2072847ee2",
@@ -3638,7 +3939,8 @@
    "lat": -29.37884,
    "lng": -50.87389,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/78dae36d-d858-4fd5-9819-ce2072847ee2/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/78dae36d-d858-4fd5-9819-ce2072847ee2/image?v=1797373819976",
+   "banner": "banners/78dae36d-d858-4fd5-9819-ce2072847ee2-1797373819976.jpg"
   },
   {
    "id": "9162202e-804b-4696-9c77-9c3738d88220",
@@ -3650,7 +3952,8 @@
    "lat": -21.1417,
    "lng": -48.00949,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/9162202e-804b-4696-9c77-9c3738d88220/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/9162202e-804b-4696-9c77-9c3738d88220/image?v=1797373819976",
+   "banner": "banners/9162202e-804b-4696-9c77-9c3738d88220-1797373819976.jpg"
   },
   {
    "id": "817267f4-8629-410b-89ce-871894d01e0f",
@@ -3662,7 +3965,8 @@
    "lat": -19.92448,
    "lng": -43.93534,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/817267f4-8629-410b-89ce-871894d01e0f/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/817267f4-8629-410b-89ce-871894d01e0f/image?v=1797373819976",
+   "banner": "banners/817267f4-8629-410b-89ce-871894d01e0f-1797373819976.jpg"
   },
   {
    "id": "5eba9c32-1fad-4e0f-9965-a856c47fcc98",
@@ -3674,7 +3978,8 @@
    "lat": -16.7107547,
    "lng": -49.2279081,
    "uf": "GO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5eba9c32-1fad-4e0f-9965-a856c47fcc98/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5eba9c32-1fad-4e0f-9965-a856c47fcc98/image?v=1797367200000",
+   "banner": "banners/5eba9c32-1fad-4e0f-9965-a856c47fcc98-1797367200000.jpg"
   },
   {
    "id": "48ed0cb1-6334-4c76-b005-889ad6a66176",
@@ -3686,7 +3991,8 @@
    "lat": -8.038,
    "lng": -34.871,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/48ed0cb1-6334-4c76-b005-889ad6a66176/image?v=1797510701047"
+   "imageUrl": "https://motovoz.com.br/api/public-places/48ed0cb1-6334-4c76-b005-889ad6a66176/image?v=1797510701047",
+   "banner": "banners/48ed0cb1-6334-4c76-b005-889ad6a66176-1797510701047.jpg"
   },
   {
    "id": "941301d3-d127-42a3-86db-9291e8c284fd",
@@ -3698,7 +4004,8 @@
    "lat": -20.5081422,
    "lng": -48.5950812,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/941301d3-d127-42a3-86db-9291e8c284fd/image?v=1797366900000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/941301d3-d127-42a3-86db-9291e8c284fd/image?v=1797366900000",
+   "banner": "banners/941301d3-d127-42a3-86db-9291e8c284fd-1797366900000.jpg"
   },
   {
    "id": "45cb0fc6-d66e-4c6d-8fcb-4674c7ee1472",
@@ -3710,7 +4017,8 @@
    "lat": -20.51523,
    "lng": -48.59983,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/45cb0fc6-d66e-4c6d-8fcb-4674c7ee1472/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/45cb0fc6-d66e-4c6d-8fcb-4674c7ee1472/image?v=1797373819976",
+   "banner": "banners/45cb0fc6-d66e-4c6d-8fcb-4674c7ee1472-1797373819976.jpg"
   },
   {
    "id": "746a2a9f-e49f-4922-8069-73d2bca4d74c",
@@ -3722,7 +4030,8 @@
    "lat": -22.02602,
    "lng": -42.36035,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/746a2a9f-e49f-4922-8069-73d2bca4d74c/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/746a2a9f-e49f-4922-8069-73d2bca4d74c/image?v=1797373819976",
+   "banner": "banners/746a2a9f-e49f-4922-8069-73d2bca4d74c-1797373819976.jpg"
   },
   {
    "id": "9c15be35-220e-4564-b185-342d91e11581",
@@ -3734,7 +4043,8 @@
    "lat": -22.7562,
    "lng": -47.41545,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/9c15be35-220e-4564-b185-342d91e11581/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/9c15be35-220e-4564-b185-342d91e11581/image?v=1797373819976",
+   "banner": "banners/9c15be35-220e-4564-b185-342d91e11581-1797373819976.jpg"
   },
   {
    "id": "24406dd9-53cd-44e6-9cff-832557ae7c01",
@@ -3746,7 +4056,8 @@
    "lat": -22.470416,
    "lng": -46.6288207,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/24406dd9-53cd-44e6-9cff-832557ae7c01/image?v=1797346800000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/24406dd9-53cd-44e6-9cff-832557ae7c01/image?v=1797346800000",
+   "banner": "banners/24406dd9-53cd-44e6-9cff-832557ae7c01-1797346800000.jpg"
   },
   {
    "id": "fcb7a145-9f93-4a9f-8ede-29e1f75a10a7",
@@ -3758,7 +4069,8 @@
    "lat": -8.32638,
    "lng": -36.14131,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/fcb7a145-9f93-4a9f-8ede-29e1f75a10a7/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/fcb7a145-9f93-4a9f-8ede-29e1f75a10a7/image?v=1797373819976",
+   "banner": "banners/fcb7a145-9f93-4a9f-8ede-29e1f75a10a7-1797373819976.jpg"
   },
   {
    "id": "4cc49937-002b-4778-bbe8-a2bffdbac4e9",
@@ -3770,7 +4082,8 @@
    "lat": -5.1892861,
    "lng": -37.3443142,
    "uf": "RN",
-   "imageUrl": "https://motovoz.com.br/api/public-places/4cc49937-002b-4778-bbe8-a2bffdbac4e9/image?v=1797368020530"
+   "imageUrl": "https://motovoz.com.br/api/public-places/4cc49937-002b-4778-bbe8-a2bffdbac4e9/image?v=1797368020530",
+   "banner": "banners/4cc49937-002b-4778-bbe8-a2bffdbac4e9-1797368020530.jpg"
   },
   {
    "id": "e493cb8f-cd66-4f56-8f53-40327fc09aa5",
@@ -3782,7 +4095,8 @@
    "lat": -21.81107,
    "lng": -43.37903,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/e493cb8f-cd66-4f56-8f53-40327fc09aa5/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/e493cb8f-cd66-4f56-8f53-40327fc09aa5/image?v=1797373819976",
+   "banner": "banners/e493cb8f-cd66-4f56-8f53-40327fc09aa5-1797373819976.jpg"
   },
   {
    "id": "5ced3fef-6f57-44bf-8781-21a5a0fe0262",
@@ -3794,7 +4108,8 @@
    "lat": -21.0119,
    "lng": -40.8339,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5ced3fef-6f57-44bf-8781-21a5a0fe0262/image?v=1797510700963"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5ced3fef-6f57-44bf-8781-21a5a0fe0262/image?v=1797510700963",
+   "banner": "banners/5ced3fef-6f57-44bf-8781-21a5a0fe0262-1797510700963.jpg"
   },
   {
    "id": "e9c85423-aa09-4b4f-9f97-30f80a1bc542",
@@ -3806,7 +4121,8 @@
    "lat": -9.66425,
    "lng": -35.72253,
    "uf": null,
-   "imageUrl": "https://motovoz.com.br/api/public-places/e9c85423-aa09-4b4f-9f97-30f80a1bc542/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/e9c85423-aa09-4b4f-9f97-30f80a1bc542/image?v=1797373819976",
+   "banner": "banners/e9c85423-aa09-4b4f-9f97-30f80a1bc542-1797373819976.jpg"
   },
   {
    "id": "67b1235e-efac-436c-ad4d-76b507118bdb",
@@ -3818,7 +4134,8 @@
    "lat": -25.43998,
    "lng": -49.27654,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/67b1235e-efac-436c-ad4d-76b507118bdb/image?v=1797488713170"
+   "imageUrl": "https://motovoz.com.br/api/public-places/67b1235e-efac-436c-ad4d-76b507118bdb/image?v=1797488713170",
+   "banner": "banners/67b1235e-efac-436c-ad4d-76b507118bdb-1797488713170.jpg"
   },
   {
    "id": "a7245d50-31b4-4c8f-9823-3cbb01f99e68",
@@ -3830,7 +4147,8 @@
    "lat": -29.84765,
    "lng": -51.17814,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/a7245d50-31b4-4c8f-9823-3cbb01f99e68/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/a7245d50-31b4-4c8f-9823-3cbb01f99e68/image?v=1797373819976",
+   "banner": "banners/a7245d50-31b4-4c8f-9823-3cbb01f99e68-1797373819976.jpg"
   },
   {
    "id": "89e0009f-4c9a-4bf6-b19b-43460f1e6db6",
@@ -3842,7 +4160,8 @@
    "lat": -15.59888,
    "lng": -56.09462,
    "uf": "MT",
-   "imageUrl": "https://motovoz.com.br/api/public-places/89e0009f-4c9a-4bf6-b19b-43460f1e6db6/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/89e0009f-4c9a-4bf6-b19b-43460f1e6db6/image?v=1797373819976",
+   "banner": "banners/89e0009f-4c9a-4bf6-b19b-43460f1e6db6-1797373819976.jpg"
   },
   {
    "id": "d4bac9bd-363b-4cf3-8f54-03e7fa9e7443",
@@ -3854,7 +4173,8 @@
    "lat": 0.009,
    "lng": -51.102,
    "uf": "AP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d4bac9bd-363b-4cf3-8f54-03e7fa9e7443/image?v=1797510701028"
+   "imageUrl": "https://motovoz.com.br/api/public-places/d4bac9bd-363b-4cf3-8f54-03e7fa9e7443/image?v=1797510701028",
+   "banner": "banners/d4bac9bd-363b-4cf3-8f54-03e7fa9e7443-1797510701028.jpg"
   },
   {
    "id": "7e935688-c794-4863-8bc1-c58e252eabe0",
@@ -3866,7 +4186,8 @@
    "lat": -22.9777554,
    "lng": -43.4116227,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/7e935688-c794-4863-8bc1-c58e252eabe0/image?v=1797368020530"
+   "imageUrl": "https://motovoz.com.br/api/public-places/7e935688-c794-4863-8bc1-c58e252eabe0/image?v=1797368020530",
+   "banner": "banners/7e935688-c794-4863-8bc1-c58e252eabe0-1797368020530.jpg"
   },
   {
    "id": "2701c5ab-df25-4613-9087-8208b1caa64b",
@@ -3878,7 +4199,8 @@
    "lat": -26.50308,
    "lng": -49.09023,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/2701c5ab-df25-4613-9087-8208b1caa64b/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/2701c5ab-df25-4613-9087-8208b1caa64b/image?v=1797373819976",
+   "banner": "banners/2701c5ab-df25-4613-9087-8208b1caa64b-1797373819976.jpg"
   },
   {
    "id": "c3923faf-43e7-4097-9600-218385ff8275",
@@ -3890,7 +4212,8 @@
    "lat": -23.7018189,
    "lng": -46.696924,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/c3923faf-43e7-4097-9600-218385ff8275/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/c3923faf-43e7-4097-9600-218385ff8275/image?v=1797367200000",
+   "banner": "banners/c3923faf-43e7-4097-9600-218385ff8275-1797367200000.jpg"
   },
   {
    "id": "6180bcf2-17af-4c1e-b9b6-855e83d880c2",
@@ -3902,7 +4225,8 @@
    "lat": -23.70133,
    "lng": -46.69759,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/6180bcf2-17af-4c1e-b9b6-855e83d880c2/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/6180bcf2-17af-4c1e-b9b6-855e83d880c2/image?v=1797373819976",
+   "banner": "banners/6180bcf2-17af-4c1e-b9b6-855e83d880c2-1797373819976.jpg"
   },
   {
    "id": "9eb8c223-237f-4b8c-ba36-a40af571e82c",
@@ -3914,7 +4238,8 @@
    "lat": -29.69231,
    "lng": -53.78913,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/9eb8c223-237f-4b8c-ba36-a40af571e82c/image?v=1797488754650"
+   "imageUrl": "https://motovoz.com.br/api/public-places/9eb8c223-237f-4b8c-ba36-a40af571e82c/image?v=1797488754650",
+   "banner": "banners/9eb8c223-237f-4b8c-ba36-a40af571e82c-1797488754650.jpg"
   },
   {
    "id": "a28dc56e-f2c0-4c24-bbb0-b27f58a1391a",
@@ -3926,7 +4251,8 @@
    "lat": -16.63001,
    "lng": -49.27842,
    "uf": "GO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/a28dc56e-f2c0-4c24-bbb0-b27f58a1391a/image?v=1797488769148"
+   "imageUrl": "https://motovoz.com.br/api/public-places/a28dc56e-f2c0-4c24-bbb0-b27f58a1391a/image?v=1797488769148",
+   "banner": "banners/a28dc56e-f2c0-4c24-bbb0-b27f58a1391a-1797488769148.jpg"
   },
   {
    "id": "b292b2ad-f6a9-47ba-922e-215036ad864b",
@@ -3938,7 +4264,8 @@
    "lat": -23.08403,
    "lng": -52.45162,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/b292b2ad-f6a9-47ba-922e-215036ad864b/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/b292b2ad-f6a9-47ba-922e-215036ad864b/image?v=1797373819976",
+   "banner": "banners/b292b2ad-f6a9-47ba-922e-215036ad864b-1797373819976.jpg"
   },
   {
    "id": "b96f9aaf-34dd-4311-b220-f0ad613df2c1",
@@ -3950,7 +4277,8 @@
    "lat": -23.70133,
    "lng": -46.69759,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/b96f9aaf-34dd-4311-b220-f0ad613df2c1/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/b96f9aaf-34dd-4311-b220-f0ad613df2c1/image?v=1797373819976",
+   "banner": "banners/b96f9aaf-34dd-4311-b220-f0ad613df2c1-1797373819976.jpg"
   },
   {
    "id": "38bf87fa-907c-420b-91e0-f152365db412",
@@ -3962,7 +4290,8 @@
    "lat": -17.72776,
    "lng": -48.62623,
    "uf": "GO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/38bf87fa-907c-420b-91e0-f152365db412/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/38bf87fa-907c-420b-91e0-f152365db412/image?v=1797373819976",
+   "banner": "banners/38bf87fa-907c-420b-91e0-f152365db412-1797373819976.jpg"
   },
   {
    "id": "cac41b2b-5742-4f18-a8f5-0502f5bac66e",
@@ -3974,7 +4303,8 @@
    "lat": -3.75746,
    "lng": -38.48343,
    "uf": "CE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/cac41b2b-5742-4f18-a8f5-0502f5bac66e/image?v=1797488764504"
+   "imageUrl": "https://motovoz.com.br/api/public-places/cac41b2b-5742-4f18-a8f5-0502f5bac66e/image?v=1797488764504",
+   "banner": "banners/cac41b2b-5742-4f18-a8f5-0502f5bac66e-1797488764504.jpg"
   },
   {
    "id": "082907d4-2a51-4c16-b8fd-5afb4192f059",
@@ -3986,7 +4316,8 @@
    "lat": -21.64703,
    "lng": -41.74517,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/082907d4-2a51-4c16-b8fd-5afb4192f059/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/082907d4-2a51-4c16-b8fd-5afb4192f059/image?v=1797373819976",
+   "banner": "banners/082907d4-2a51-4c16-b8fd-5afb4192f059-1797373819976.jpg"
   },
   {
    "id": "ec9b09c0-802b-4598-bf80-29524a5c7a49",
@@ -3998,7 +4329,8 @@
    "lat": -8.0321844,
    "lng": -34.8705989,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/ec9b09c0-802b-4598-bf80-29524a5c7a49/image?v=1797415200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/ec9b09c0-802b-4598-bf80-29524a5c7a49/image?v=1797415200000",
+   "banner": "banners/ec9b09c0-802b-4598-bf80-29524a5c7a49-1797415200000.jpg"
   },
   {
    "id": "d5879f4c-f35f-4638-a233-753e5d729384",
@@ -4010,7 +4342,8 @@
    "lat": -26.916036,
    "lng": -49.0850638,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d5879f4c-f35f-4638-a233-753e5d729384/image?v=1797366900000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/d5879f4c-f35f-4638-a233-753e5d729384/image?v=1797366900000",
+   "banner": "banners/d5879f4c-f35f-4638-a233-753e5d729384-1797366900000.jpg"
   },
   {
    "id": "af9a8d32-28b5-4335-93c1-b6786ee90d05",
@@ -4022,7 +4355,8 @@
    "lat": -29.7093794,
    "lng": -52.4320326,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/af9a8d32-28b5-4335-93c1-b6786ee90d05/image?v=1797366900000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/af9a8d32-28b5-4335-93c1-b6786ee90d05/image?v=1797366900000",
+   "banner": "banners/af9a8d32-28b5-4335-93c1-b6786ee90d05-1797366900000.jpg"
   },
   {
    "id": "cd015df6-c5d6-4284-8b68-6dec4dd1ff75",
@@ -4034,7 +4368,8 @@
    "lat": -29.71098,
    "lng": -52.43107,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/cd015df6-c5d6-4284-8b68-6dec4dd1ff75/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/cd015df6-c5d6-4284-8b68-6dec4dd1ff75/image?v=1797373819976",
+   "banner": "banners/cd015df6-c5d6-4284-8b68-6dec4dd1ff75-1797373819976.jpg"
   },
   {
    "id": "3e6db0dc-2d7b-499f-9f66-714a3b20578c",
@@ -4046,7 +4381,8 @@
    "lat": -20.904373,
    "lng": -40.780103,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/3e6db0dc-2d7b-499f-9f66-714a3b20578c/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/3e6db0dc-2d7b-499f-9f66-714a3b20578c/image?v=1797367200000",
+   "banner": "banners/3e6db0dc-2d7b-499f-9f66-714a3b20578c-1797367200000.jpg"
   },
   {
    "id": "f6dd3329-db52-44a4-81d4-be71a5be3fd7",
@@ -4058,7 +4394,8 @@
    "lat": -20.89898,
    "lng": -40.77768,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f6dd3329-db52-44a4-81d4-be71a5be3fd7/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/f6dd3329-db52-44a4-81d4-be71a5be3fd7/image?v=1797373819976",
+   "banner": "banners/f6dd3329-db52-44a4-81d4-be71a5be3fd7-1797373819976.jpg"
   },
   {
    "id": "f6c5ebbb-27c1-4f06-9b67-db96bb1509a0",
@@ -4070,7 +4407,8 @@
    "lat": -26.53463,
    "lng": -53.33184,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f6c5ebbb-27c1-4f06-9b67-db96bb1509a0/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/f6c5ebbb-27c1-4f06-9b67-db96bb1509a0/image?v=1797373819976",
+   "banner": "banners/f6c5ebbb-27c1-4f06-9b67-db96bb1509a0-1797373819976.jpg"
   },
   {
    "id": "64c8ed43-ce1f-4dba-a4e1-d6b826257219",
@@ -4082,7 +4420,8 @@
    "lat": -14.8591481,
    "lng": -40.833046,
    "uf": "BA",
-   "imageUrl": "https://motovoz.com.br/api/public-places/64c8ed43-ce1f-4dba-a4e1-d6b826257219/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/64c8ed43-ce1f-4dba-a4e1-d6b826257219/image?v=1797368400000",
+   "banner": "banners/64c8ed43-ce1f-4dba-a4e1-d6b826257219-1797368400000.jpg"
   },
   {
    "id": "3227ff74-badf-4e60-acd5-71ac94ad99ae",
@@ -4094,7 +4433,8 @@
    "lat": -23.5693436,
    "lng": -46.6947698,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/3227ff74-badf-4e60-acd5-71ac94ad99ae/image?v=1797368400000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/3227ff74-badf-4e60-acd5-71ac94ad99ae/image?v=1797368400000",
+   "banner": "banners/3227ff74-badf-4e60-acd5-71ac94ad99ae-1797368400000.jpg"
   },
   {
    "id": "bc06a734-3163-4956-9d06-528033d92980",
@@ -4106,7 +4446,8 @@
    "lat": -22.4030049,
    "lng": -43.133741,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/bc06a734-3163-4956-9d06-528033d92980/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/bc06a734-3163-4956-9d06-528033d92980/image?v=1797367200000",
+   "banner": "banners/bc06a734-3163-4956-9d06-528033d92980-1797367200000.jpg"
   },
   {
    "id": "080a9e96-a57d-4149-a31c-9782678fc41e",
@@ -4118,7 +4459,8 @@
    "lat": -22.40189,
    "lng": -43.13501,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/080a9e96-a57d-4149-a31c-9782678fc41e/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/080a9e96-a57d-4149-a31c-9782678fc41e/image?v=1797373819976",
+   "banner": "banners/080a9e96-a57d-4149-a31c-9782678fc41e-1797373819976.jpg"
   },
   {
    "id": "f527a274-e5c2-4b05-a836-abad5be615ff",
@@ -4130,7 +4472,8 @@
    "lat": -23.51511,
    "lng": -46.64275,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f527a274-e5c2-4b05-a836-abad5be615ff/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/f527a274-e5c2-4b05-a836-abad5be615ff/image?v=1797373819976",
+   "banner": "banners/f527a274-e5c2-4b05-a836-abad5be615ff-1797373819976.jpg"
   },
   {
    "id": "020d3fd3-1bc3-48ff-830d-7c17f358b286",
@@ -4142,7 +4485,8 @@
    "lat": -25.44812,
    "lng": -49.27688,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/020d3fd3-1bc3-48ff-830d-7c17f358b286/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/020d3fd3-1bc3-48ff-830d-7c17f358b286/image?v=1797373819976",
+   "banner": "banners/020d3fd3-1bc3-48ff-830d-7c17f358b286-1797373819976.jpg"
   },
   {
    "id": "964de0a3-3c40-4a03-b331-f075dfc29250",
@@ -4154,7 +4498,8 @@
    "lat": -8.038,
    "lng": -34.871,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/964de0a3-3c40-4a03-b331-f075dfc29250/image?v=1797510701046"
+   "imageUrl": "https://motovoz.com.br/api/public-places/964de0a3-3c40-4a03-b331-f075dfc29250/image?v=1797510701046",
+   "banner": "banners/964de0a3-3c40-4a03-b331-f075dfc29250-1797510701046.jpg"
   },
   {
    "id": "102f5abd-8ed3-418b-998b-10f5cc09434b",
@@ -4166,7 +4511,8 @@
    "lat": -22.4030049,
    "lng": -43.133741,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/102f5abd-8ed3-418b-998b-10f5cc09434b/image?v=1797367200000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/102f5abd-8ed3-418b-998b-10f5cc09434b/image?v=1797367200000",
+   "banner": "banners/102f5abd-8ed3-418b-998b-10f5cc09434b-1797367200000.jpg"
   },
   {
    "id": "5831c78e-2a8e-42ea-ac56-0f10e43bc59d",
@@ -4178,7 +4524,8 @@
    "lat": -22.40189,
    "lng": -43.13501,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5831c78e-2a8e-42ea-ac56-0f10e43bc59d/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5831c78e-2a8e-42ea-ac56-0f10e43bc59d/image?v=1797373819976",
+   "banner": "banners/5831c78e-2a8e-42ea-ac56-0f10e43bc59d-1797373819976.jpg"
   },
   {
    "id": "2cc9e085-8218-4b3d-b129-32b41e4898d9",
@@ -4190,7 +4537,8 @@
    "lat": -25.50699,
    "lng": -48.53162,
    "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/2cc9e085-8218-4b3d-b129-32b41e4898d9/image?v=1797488756054"
+   "imageUrl": "https://motovoz.com.br/api/public-places/2cc9e085-8218-4b3d-b129-32b41e4898d9/image?v=1797488756054",
+   "banner": "banners/2cc9e085-8218-4b3d-b129-32b41e4898d9-1797488756054.jpg"
   },
   {
    "id": "a657b7c1-ff3e-42b0-b675-bcfb5b3ea18b",
@@ -4202,7 +4550,8 @@
    "lat": -19.93188,
    "lng": -43.98867,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/a657b7c1-ff3e-42b0-b675-bcfb5b3ea18b/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/a657b7c1-ff3e-42b0-b675-bcfb5b3ea18b/image?v=1797373819976",
+   "banner": "banners/a657b7c1-ff3e-42b0-b675-bcfb5b3ea18b-1797373819976.jpg"
   },
   {
    "id": "7f22cc04-3de1-4184-acc0-4b23fbff6143",
@@ -4214,7 +4563,8 @@
    "lat": -23.21725,
    "lng": -44.71257,
    "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/7f22cc04-3de1-4184-acc0-4b23fbff6143/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/7f22cc04-3de1-4184-acc0-4b23fbff6143/image?v=1797373819976",
+   "banner": "banners/7f22cc04-3de1-4184-acc0-4b23fbff6143-1797373819976.jpg"
   },
   {
    "id": "7f659f10-8f01-4572-92d6-f72eba8d78a9",
@@ -4226,7 +4576,8 @@
    "lat": -29.6378633,
    "lng": -51.0167619,
    "uf": "RS",
-   "imageUrl": "https://motovoz.com.br/api/public-places/7f659f10-8f01-4572-92d6-f72eba8d78a9/image?v=1797346800000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/7f659f10-8f01-4572-92d6-f72eba8d78a9/image?v=1797346800000",
+   "banner": "banners/7f659f10-8f01-4572-92d6-f72eba8d78a9-1797346800000.jpg"
   },
   {
    "id": "8ac59503-124a-4a7d-8093-8738d04101c7",
@@ -4238,7 +4589,8 @@
    "lat": -26.747746,
    "lng": -49.1779698,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/8ac59503-124a-4a7d-8093-8738d04101c7/image?v=1797346800000"
+   "imageUrl": "https://motovoz.com.br/api/public-places/8ac59503-124a-4a7d-8093-8738d04101c7/image?v=1797346800000",
+   "banner": "banners/8ac59503-124a-4a7d-8093-8738d04101c7-1797346800000.jpg"
   },
   {
    "id": "24a70727-111b-47ff-9cdb-f905e1e373a5",
@@ -4250,7 +4602,8 @@
    "lat": -26.73865,
    "lng": -49.17819,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/24a70727-111b-47ff-9cdb-f905e1e373a5/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/24a70727-111b-47ff-9cdb-f905e1e373a5/image?v=1797373819976",
+   "banner": "banners/24a70727-111b-47ff-9cdb-f905e1e373a5-1797373819976.jpg"
   },
   {
    "id": "5e643393-ea37-442e-892d-02f4f2008dd4",
@@ -4262,7 +4615,8 @@
    "lat": -23.64599,
    "lng": -46.62876,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5e643393-ea37-442e-892d-02f4f2008dd4/image?v=1797373819976"
+   "imageUrl": "https://motovoz.com.br/api/public-places/5e643393-ea37-442e-892d-02f4f2008dd4/image?v=1797373819976",
+   "banner": "banners/5e643393-ea37-442e-892d-02f4f2008dd4-1797373819976.jpg"
   }
  ]
 }

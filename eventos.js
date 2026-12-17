@@ -113,7 +113,7 @@
     var cards = upcoming.slice(0, 60).map(function (ev) {
       var b = BRANCH[branchOf(ev)];
       return '<article class="ev-card">'
-        + (ev.imageUrl ? '<figure class="ev-photo"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + esc(ev.imageUrl) + '" alt="Banner oficial de ' + esc(ev.name) + '" onerror="this.closest(\'figure\').remove()"></figure>' : '')
+        + ((ev.banner || ev.imageUrl) ? '<figure class="ev-photo"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + esc(ev.banner || ev.imageUrl) + '" data-fallback="' + esc(ev.imageUrl || '') + '" alt="Banner oficial de ' + esc(ev.name) + '" onerror="if(this.dataset.fallback&&this.src.indexOf(this.dataset.fallback)<0){this.src=this.dataset.fallback}else{this.closest(\'figure\').remove()}"></figure>' : '')
         + '<div class="ev-body"><div class="ev-meta"><span class="ev-branch">' + starHtml(b) + b.label + '</span>'
         + badge(ev) + (ev.uf ? '<span class="ev-uf">' + esc(ev.uf) + '</span>' : '') + '</div>'
         + '<h3>' + esc(ev.name) + '</h3>'

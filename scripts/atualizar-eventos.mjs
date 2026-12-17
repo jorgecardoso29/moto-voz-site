@@ -3,7 +3,7 @@
 // Roda no GitHub Actions (agendado de hora em hora): o site nunca precisa
 // de edição manual quando um evento entra, muda ou sai do aplicativo.
 // Só dados públicos de marcações de evento são copiados.
-import { writeFile } from 'node:fs/promises';
+import { writeFile, mkdir, readdir, unlink, access } from 'node:fs/promises';
 
 const STATE_POLYGONS = {
   PR: [[[[-49.13,-24.68],[-49.31,-24.66],[-49.25,-24.32],[-49.35,-24.22],[-49.34,-24.14],[-49.49,-24.02],[-49.61,-23.84],[-49.56,-23.79],[-49.63,-23.28],[-49.72,-23.15],[-50.05,-22.91],[-50.2,-22.95],[-50.58,-22.9],[-50.8,-22.95],[-50.82,-22.87],[-50.93,-22.8],[-51.3,-22.67],[-51.72,-22.67],[-52.03,-22.54],[-52.14,-22.53],[-52.18,-22.66],[-52.54,-22.62],[-52.59,-22.57],[-52.76,-22.61],[-52.92,-22.57],[-53.11,-22.62],[-53.55,-22.89],[-53.63,-23.0],[-53.64,-23.12],[-53.76,-23.36],[-53.96,-23.44],[-54.08,-23.86],[-54.35,-24.16],[-54.26,-24.38],[-54.46,-25.04],[-54.42,-25.15],[-54.62,-25.45],[-54.59,-25.59],[-54.45,-25.67],[-54.3,-25.56],[-54.18,-25.58],[-54.14,-25.52],[-53.85,-25.69],[-53.84,-25.97],[-53.73,-26.04],[-53.64,-26.25],[-53.43,-26.28],[-53.34,-26.25],[-53.17,-26.35],[-53.03,-26.37],[-52.7,-26.36],[-51.82,-26.58],[-51.51,-26.58],[-51.41,-26.72],[-51.39,-26.66],[-51.24,-26.63],[-51.3,-26.42],[-51.2,-26.3],[-51.08,-26.23],[-50.9,-26.29],[-50.7,-26.19],[-50.57,-26.0],[-50.37,-26.11],[-50.27,-26.04],[-50.19,-26.07],[-49.93,-26.02],[-49.6,-26.23],[-49.36,-26.14],[-49.23,-26.03],[-48.6,-25.98],[-48.48,-25.71],[-48.1,-25.31],[-48.24,-24.99],[-48.32,-25.04],[-48.41,-24.98],[-48.56,-25.08],[-48.6,-25.0],[-48.54,-24.73],[-48.6,-24.67]]],[[[-53.65,-25.35],[-53.63,-25.35],[-53.63,-25.35]]],[[[-53.38,-23.24],[-53.38,-23.24],[-53.38,-23.24]]]],
@@ -76,6 +76,7 @@ const events = (data.places || [])
     lng: p.lng,
     uf: stateFromLatLng(p.lat, p.lng),
     imageUrl: p.imageUrl ? new URL(p.imageUrl, 'https://motovoz.com.br').href : null,
+    banner: p.imageUrl ? 'banners/' + p.id + '-' + (new URL(p.imageUrl, 'https://motovoz.com.br').searchParams.get('v') || '1') + '.jpg' : null,
   }));
 const places = (data.places || []).filter(p => p.isCanonical !== false);
 const categories = {};
@@ -85,6 +86,26 @@ const stats = {
   totalEvents: places.filter(p => p.category === 'Evento').length,
   categories,
 };
+// Banners moram no próprio site: baixa os que faltam para banners/ e
+// apaga os de eventos que saíram (inclui a regra dos 7 dias do app),
+// para o navegador do visitante nunca buscar imagem em outro domínio.
+try {
+  const dir = new URL('../banners/', import.meta.url);
+  await mkdir(dir, { recursive: true });
+  const wanted = new Set(events.filter(e => e.banner).map(e => e.banner.slice(8)));
+  for (const f of await readdir(dir)) if (!wanted.has(f)) await unlink(new URL(f, dir));
+  let baixados = 0;
+  for (const e of events) {
+    if (!e.banner) continue;
+    const file = new URL(e.banner.slice(8), dir);
+    try { await access(file); continue; } catch {}
+    const r = await fetch(e.imageUrl, { headers: { 'User-Agent': 'moto-voz-site banner sync' } });
+    if (!r.ok) { e.banner = null; continue; }
+    await writeFile(file, Buffer.from(await r.arrayBuffer()));
+    baixados++;
+  }
+  console.log('banners:', wanted.size, 'no site,', baixados, 'baixados nesta rodada');
+} catch (err) { console.warn('Banners não sincronizados nesta rodada:', err.message); }
 const out = { updatedAt: new Date(now).toISOString(), source: SOURCE, count: events.length, stats, events };
 await writeFile(new URL('../eventos.json', import.meta.url), JSON.stringify(out, null, 1) + '\n');
 console.log('eventos.json atualizado:', events.length, 'eventos,', stats.totalPlaces, 'lugares');
