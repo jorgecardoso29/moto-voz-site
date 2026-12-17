@@ -98,7 +98,6 @@
 
     root.innerHTML =
       '<div class="ev-filters">' + chips
-      + '<p class="sub" style="flex-basis:100%;margin:2px 0 0">' + (branch === 'todos' ? 'Moto, Carro, Show e Festival, Feiras e Festa Locais, Comida de Rua, Solidário e Religião e Fé — toque num tema para filtrar.' : '<b>' + BRANCH[branch].label + ':</b> ' + BRANCH[branch].desc + '.') + '</p>'
       + '<select id="ev-uf" aria-label="Filtrar por estado"><option value="todos">Todos os estados</option>'
       + ufs.map(function (u) { return '<option value="' + u + '"' + (uf === u ? ' selected' : '') + '>' + u + '</option>'; }).join('')
       + '</select></div>'
