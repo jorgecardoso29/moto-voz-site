@@ -1,7 +1,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%;scrollbar-gutter:stable;scroll-padding-top:84px}
 html,body{overflow-x:clip;max-width:100%}
-body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#070708;color:#f5f2ec;line-height:1.6;overflow-x:hidden}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#070708;color:#f5f2ec;line-height:1.6}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
@@ -58,7 +58,8 @@ h1 em,h2 em{color:#ff7a00;font-style:italic}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:760px}
 .duo img{border-radius:24px;border:1px solid #33291a;width:100%}
 figcaption{text-align:center;color:#a89f8f;margin-top:12px;font-weight:700}
-.brasoes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,190px));gap:18px;justify-content:center}
+.brasoes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;justify-content:center}
+@media(min-width:641px) and (max-width:900px){.brasoes{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .brasao{background:#121110;border:1px solid #26221c;border-radius:20px;padding:18px}
 .brasao img{width:100%;max-width:210px;aspect-ratio:1;object-fit:contain;margin-inline:auto}
 .cta{padding:76px 0;text-align:center;background:radial-gradient(800px 400px at 50% 120%,rgba(255,106,0,.25),transparent 65%)}
