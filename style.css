@@ -456,3 +456,31 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
 .app-hero .lead{margin-bottom:0}
 .app-hero .toc{margin-top:26px}
 @media(max-width:900px){.app-hero{padding-bottom:22px}}
+
+/* Celular 2026-12-17: ranking sem nome cortado, filtro de estado visível, Baixar no menu */
+.nav .nav-mobile{display:none}
+@media(max-width:900px){
+ .nav .nav-mobile{display:block}
+ /* Calendário: estado fixo e visível no início da fileira, temas rolam ao lado */
+ .ev-filters select{order:-1;position:sticky;left:0;z-index:2;box-shadow:10px 0 14px -6px rgba(0,0,0,.65)}
+ /* Top 5 da inicial: nome inteiro na primeira linha, medalhas/km na segunda */
+ .rank-row{grid-template-columns:34px 38px minmax(0,1fr) auto auto;grid-template-areas:"pos foto nome pts ach" "pos foto medalhas km km";column-gap:8px}
+ .rank-row .rank-km{justify-self:end}
+ /* Tabela do Ranking: cada piloto em cartão de duas linhas, sem coluna espremida */
+ .rank-table,.rank-table tbody{display:block}
+ .rank-table thead{display:none}
+ .rank-table tr{display:grid;grid-template-columns:36px minmax(0,1fr) auto auto;grid-template-columns:36px minmax(0,1fr) auto auto auto;grid-template-areas:"pos piloto piloto piloto pts" "pos medalhas estado km ach";align-items:center;column-gap:10px;row-gap:6px;padding:12px 10px;border-bottom:1px solid rgba(255,255,255,.09)}
+ .rank-table td{border-bottom:none;padding:0;width:auto!important;text-align:left}
+ .rank-table td:nth-child(1){grid-area:pos;text-align:center}
+ .rank-table td:nth-child(2){grid-area:piloto}
+ .rank-table td:nth-child(3){grid-area:estado;justify-self:end;opacity:.8;font-weight:700}
+ .rank-table td:nth-child(4){grid-area:medalhas}
+ .rank-table td:nth-child(4) .rank-medals{justify-content:flex-start}
+ .rank-table td:nth-child(5){grid-area:pts;text-align:right}
+ .rank-table td:nth-child(5)::after{content:" pts";font-size:12px}
+ .rank-table td:nth-child(6){grid-area:km;text-align:right}
+ .rank-table td:nth-child(7){grid-area:ach;text-align:right;white-space:nowrap}
+ .rank-pilot{font-size:15px}
+ .rank-table .rank-photo{width:36px;height:36px;flex-basis:36px}
+ .rank-table .rank-medal{width:26px;height:26px}
+}
