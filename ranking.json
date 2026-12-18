@@ -12,6 +12,12 @@
    "achievements": 3,
    "medals": [
     {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste.png"
+    },
+    {
      "id": "sagaz",
      "name": "SAGAZ",
      "points": 100,
