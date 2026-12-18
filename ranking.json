@@ -1,6 +1,6 @@
 {
  "week": "2026-12-14",
- "generatedAt": 1797491953098,
+ "generatedAt": 1797625947664,
  "entries": [
   {
    "position": 1,
@@ -24,6 +24,16 @@
      "img": "emblema-urbana-desafio-brt-ida.png"
     }
    ]
+  },
+  {
+   "position": 2,
+   "name": "Lindão",
+   "uf": "RJ",
+   "photo": null,
+   "points": 0,
+   "km": 0.0,
+   "achievements": 1,
+   "medals": []
   }
  ]
 }
