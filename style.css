@@ -359,6 +359,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
 .toc{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
 .toc a{border:1px solid #3a3226;background:#121110;color:#cfc9bd;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700}
 .toc a:hover{border-color:#ff7a00;color:#fff}
+@media(max-width:900px){.toc{display:none}}
 .prose{max-width:860px;color:#cfc9bd;font-size:16.5px}
 .prose p{margin-bottom:16px}
 .prose strong{color:#fff}
