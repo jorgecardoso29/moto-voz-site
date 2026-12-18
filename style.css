@@ -450,3 +450,9 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
  .rank-table th{font-size:7.5px}
  .rank-table td:nth-child(6){font-size:12.5px}
 }
+
+/* O Aplicativo: abertura sem botões, sem buraco de espaçamento */
+.app-hero{padding-bottom:34px}
+.app-hero .lead{margin-bottom:0}
+.app-hero .toc{margin-top:26px}
+@media(max-width:900px){.app-hero{padding-bottom:22px}}
