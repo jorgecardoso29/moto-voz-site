@@ -130,6 +130,10 @@ try {
       uf: String(e.uf || '').slice(0, 2),
       photo: (typeof e.photo === 'string' && /^data:image\/(jpeg|png|webp);base64,/.test(e.photo)) ? e.photo : null,
       points: Number(e.points) || 0,
+      // Km rodados: sem este campo a rotina horária apagava o km que a
+      // API entrega e a coluna sumia do site (visto em 18/12/2026).
+      km: (e.km === null || e.km === undefined || !Number.isFinite(Number(e.km)))
+        ? null : Math.round(Number(e.km) * 10) / 10,
       achievements: Number(e.achievements) || 0,
       medals: (Array.isArray(e.medals) ? e.medals : []).slice(0, 7)
         .filter(m => m && typeof m.img === 'string' && /^emblema-[a-z0-9-]+\.png$/.test(m.img))
