@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-18T09:50:09.805Z",
+ "updatedAt": "2026-12-18T16:22:13.354Z",
  "source": "https://motovoz.com.br/api/public-places",
- "count": 354,
+ "count": 371,
  "stats": {
-  "totalPlaces": 2190,
-  "totalEvents": 354,
+  "totalPlaces": 2268,
+  "totalEvents": 371,
   "categories": {
-   "Mirante": 86,
-   "Ponto de visitação": 550,
-   "Praia": 204,
-   "Cachoeira": 155,
-   "Evento": 354,
-   "Motoclube": 795,
+   "Mirante": 95,
+   "Ponto de visitação": 561,
+   "Praia": 212,
+   "Cachoeira": 166,
+   "Evento": 371,
+   "Motoclube": 817,
    "Monumento Biker": 46
   }
  },
@@ -186,6 +186,19 @@
    "banner": "banners/ce0955cc-125b-4765-9fe3-18b0d21b8f08-1797488735106.jpg"
   },
   {
+   "id": "a615ffda-c2c9-4fef-964d-f5605480ee5b",
+   "name": "Estação Verão Show 2027 — Praia Grande/SP",
+   "description": "De 1º a 30 de janeiro de 2027, em dez noites às sextas e sábados, no Kartódromo Municipal de Praia Grande, Rua José Bonifácio, s/n, Bairro Sítio do Campo, Praia Grande/SP. Fonte oficial: Prefeitura de Praia Grande e site oficial do evento.",
+   "branch": "rock",
+   "startAt": 1798772400000,
+   "endAt": 1801364399000,
+   "lat": -23.99968,
+   "lng": -46.4156,
+   "uf": null,
+   "imageUrl": "https://motovoz.com.br/api/public-places/a615ffda-c2c9-4fef-964d-f5605480ee5b/image?v=1797598432900",
+   "banner": "banners/a615ffda-c2c9-4fef-964d-f5605480ee5b-1797598432900.jpg"
+  },
+  {
    "id": "e1cc2898-f171-43e9-84c9-820cbc7259fd",
    "name": "Tradicional Festa de Santo Amaro 2027 — Taquaritinga do Norte/PE",
    "description": "De 6 a 15 de janeiro de 2027, Taquaritinga do Norte/PE. Festa do padroeiro Santo Amaro, identidade visual oficial 2027. Fonte: Instagram da paróquia @paroquiasantoamarotqn. Fonte: https://www.instagram.com/p/DeIag9_s4Hh/",
@@ -210,6 +223,19 @@
    "uf": "SP",
    "imageUrl": "https://motovoz.com.br/api/public-places/0a2ee01b-2ba0-46f3-a9a0-097d4988e56c/image?v=1797035565432",
    "banner": "banners/0a2ee01b-2ba0-46f3-a9a0-097d4988e56c-1797035565432.jpg"
+  },
+  {
+   "id": "724cd516-b7f7-4b7c-b754-2e7a442db3e6",
+   "name": "Festa do Padroeiro São Sebastião 2027 — Porto Ferreira/SP",
+   "description": "De 8 a 24 de janeiro de 2027, na Praça da Matriz (Praça Cornélio Procópio, Centro), Porto Ferreira/SP, na comemoração dos 135 anos da Paróquia São Sebastião. Fonte oficial: Instagram do Santuário São Sebastião @santuariosaosebastiao (https://www.instagram.com/p/DhDiMYWujbb/).",
+   "branch": "religiao",
+   "startAt": 1799377200000,
+   "endAt": 1800845999000,
+   "lat": -21.853466,
+   "lng": -47.479366,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/724cd516-b7f7-4b7c-b754-2e7a442db3e6/image?v=1797598259024",
+   "banner": "banners/724cd516-b7f7-4b7c-b754-2e7a442db3e6-1797598259024.jpg"
   },
   {
    "id": "daa240ea-e02a-49d9-8e75-ec6445886e5c",
@@ -537,6 +563,19 @@
    "banner": "banners/dee63a3e-37a5-498d-90e2-481f687aa7b5-1797488762285.jpg"
   },
   {
+   "id": "19c34185-eb33-42b2-b63a-9d9e06b75d1e",
+   "name": "76ª Festa do Figo e 31ª Expogoiaba 2027 — Valinhos/SP",
+   "description": "De 15 a 31 de janeiro de 2027, no Parque da Festa do Figo (Parque Municipal Monsenhor Bruno Nardini), Rua Dom João VI, 82, Jardim Planalto, Valinhos/SP. Gastronomia típica, exposição e venda de frutas. Fonte oficial: Prefeitura de Valinhos (https://www.valinhos.sp.gov.br/portal/noticias/0/3/60241/76-festa-do-figo-e-31-expogoiaba-confirma-jorge--mateus-entre-as-grandes-atracoes-de-2027) e Instagram oficial @festadofigodevalinhos.",
+   "branch": "comida",
+   "startAt": 1799982000000,
+   "endAt": 1801450799000,
+   "lat": -22.979264,
+   "lng": -47.001995,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/19c34185-eb33-42b2-b63a-9d9e06b75d1e/image?v=1797598259024",
+   "banner": "banners/19c34185-eb33-42b2-b63a-9d9e06b75d1e-1797598259024.jpg"
+  },
+  {
    "id": "1674afe2-5939-4d77-a0e5-2baeb1b63c8f",
    "name": "Kombi Neve Experience 2027 — Capão Alto/SC",
    "description": "15, 16 e 17 de janeiro de 2027 (das 14h do dia 15 às 17h do dia 17), no Parque de Exposições Juca Vieira, Rodovia SC-390, Capão Alto/SC. Encontro de Kombis, carros antigos (até ano 2000), motorhomes e camping. Fonte: https://www.sympla.com.br/evento/kombi-neve-camping/3617005",
@@ -769,6 +808,19 @@
    "uf": "RS",
    "imageUrl": "https://motovoz.com.br/api/public-places/c5b1758e-14b7-4235-9c6d-4252b6e92af0/image?v=1797368006763",
    "banner": "banners/c5b1758e-14b7-4235-9c6d-4252b6e92af0-1797368006763.jpg"
+  },
+  {
+   "id": "e67c54e6-58e9-46aa-8a93-aff9e8f4886d",
+   "name": "5º Aniversário Arkaham MC 2027 — Rio de Janeiro/RJ",
+   "description": "17 de janeiro de 2027, a partir das 13h, Praça da Acapu, Rua Acapu, 106, Marechal Hermes, Rio de Janeiro/RJ. Fonte oficial: Instagram do organizador @arkaham.mc.",
+   "branch": "moto",
+   "startAt": 1800154800000,
+   "endAt": 1800241199000,
+   "lat": -22.855,
+   "lng": -43.36691,
+   "uf": "RJ",
+   "imageUrl": "https://motovoz.com.br/api/public-places/e67c54e6-58e9-46aa-8a93-aff9e8f4886d/image?v=1797598563332",
+   "banner": "banners/e67c54e6-58e9-46aa-8a93-aff9e8f4886d-1797598563332.jpg"
   },
   {
    "id": "23743846-4d69-4479-8e98-b65899bc63d9",
@@ -1317,6 +1369,19 @@
    "banner": "banners/f7adb885-ba27-4259-b09a-e3ba56466403-1797488744630.jpg"
   },
   {
+   "id": "c4b3b9a9-a3f5-4aa3-bf0b-46537e77cd10",
+   "name": "Festival Rec-Beat 2027 — Recife/PE",
+   "description": "6 a 9 de fevereiro de 2027, no Cais da Alfândega, Recife Antigo, Recife/PE. Festival gratuito durante o Carnaval. Fonte oficial: Instagram @recbeatfestival (post de 15/12/2026) e bio oficial do festival.",
+   "branch": "rock",
+   "startAt": 1801882800000,
+   "endAt": 1802228399000,
+   "lat": -8.0631,
+   "lng": -34.8713,
+   "uf": "PE",
+   "imageUrl": "https://motovoz.com.br/api/public-places/c4b3b9a9-a3f5-4aa3-bf0b-46537e77cd10/image?v=1797598078862",
+   "banner": "banners/c4b3b9a9-a3f5-4aa3-bf0b-46537e77cd10-1797598078862.jpg"
+  },
+  {
    "id": "340cd501-6ddb-4002-919b-e16e980480b6",
    "name": "13º Encontro de Veículos Antigos — Ituporanga/SC",
    "description": "Nos dias 6 e 7 de fevereiro de 2027, no Parque da Cebola, em Ituporanga/SC, o Clube de Veículos Antigos de Ituporanga promove o 13º Encontro de Veículos Antigos, com apoio da Prefeitura. Entrada gratuita com doação voluntária de 1 kg de alimento, bandas ao vivo, camping e sorteio anunciado de um Ford Del Rey 1989. Fonte: https://autogarageclassicos.com.br/eventos/13-encontro-de-veiculos-antigos-de-ituporanga-2027-sc-06-02-2027",
@@ -1549,6 +1614,19 @@
    "uf": "PE",
    "imageUrl": "https://motovoz.com.br/api/public-places/59ff7af0-2ebc-456f-a6d3-3333cf523554/image?v=1797373819976",
    "banner": "banners/59ff7af0-2ebc-456f-a6d3-3333cf523554-1797373819976.jpg"
+  },
+  {
+   "id": "6040036f-f7b6-4b12-b236-15be6fcece7b",
+   "name": "63ª Festa da Uva e 15ª Festa do Vinho 2027 — Vinhedo/SP",
+   "description": "Nos dias 26, 27 e 28 de fevereiro e 4, 5, 6, 7, 11, 12, 13 e 14 de março de 2027, no Parque Municipal Jayme Ferragut, Vinhedo/SP. Fonte oficial: Prefeitura de Vinhedo (https://www.vinhedo.sp.gov.br/portal/secretarias-paginas/277/festas-da-uva-e-do-vinho/) e Instagram oficial @festadauva2027.",
+   "branch": "comida",
+   "startAt": 1803610800000,
+   "endAt": 1805079599000,
+   "lat": -23.0442758,
+   "lng": -46.9835138,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/6040036f-f7b6-4b12-b236-15be6fcece7b/image?v=1797598259024",
+   "banner": "banners/6040036f-f7b6-4b12-b236-15be6fcece7b-1797598259024.jpg"
   },
   {
    "id": "92256bdb-690b-43ca-938c-b740ed5e01f6",
@@ -1902,6 +1980,19 @@
    "banner": "banners/d29e6820-02a4-4a1c-a347-2d81a460c07b-1797488705033.jpg"
   },
   {
+   "id": "c8c37e39-171c-4625-80f7-c1ba7c9f8b4d",
+   "name": "2º Motofest Penha SC 2027 — Penha/SC",
+   "description": "13 de março de 2027, a partir das 10h, Penhasco Cervejaria, Penha/SC. Fonte oficial: Instagram do organizador @motofestpenhasc.",
+   "branch": "moto",
+   "startAt": 1804906800000,
+   "endAt": 1804993199000,
+   "lat": -26.81149,
+   "lng": -48.66575,
+   "uf": "SC",
+   "imageUrl": "https://motovoz.com.br/api/public-places/c8c37e39-171c-4625-80f7-c1ba7c9f8b4d/image?v=1797598563332",
+   "banner": "banners/c8c37e39-171c-4625-80f7-c1ba7c9f8b4d-1797598563332.jpg"
+  },
+  {
    "id": "e7d9665d-8921-495f-b069-387f55a935ad",
    "name": "Otacílio Rock Festival (19ª edição) — Otacílio Costa/SC",
    "description": "Sábado, 13, e domingo, 14 de março de 2027, em Otacílio Costa/SC (local exato a confirmar pela organização; as edições recentes ocorreram no Parque Cambará). 19ª edição do festival de metal, com atrações já anunciadas como Lacrima Mortis (death/doom, de Blumenau) e Flesh Grinder (splatter death metal, de Joinville). Fonte: https://www.instagram.com/p/DfslVY3AyzH/",
@@ -2162,6 +2253,19 @@
    "banner": "banners/ae90f9a9-eafc-4397-b398-3dee7e9408d5-1797367200000.jpg"
   },
   {
+   "id": "e4db1157-c6a2-4bbf-93d2-39c40ff108cc",
+   "name": "Festa da Penha 2027 — Vila Velha/ES",
+   "description": "De 28 de março a 5 de abril de 2027, no Convento da Penha e no Parque da Prainha, Vila Velha/ES, com o tema “Que a graça de Deus cresça em nós!”. Inclui a Moto Romaria em 4 de abril de 2027, com concentração às 8h no Parque de Exposições de Viana e saída às 9h rumo à Prainha, organizada pela PRF. Fonte oficial: Franciscanos/Convento da Penha (https://franciscanos.org.br/noticias/que-a-graca-de-deus-cresca-em-nos-e-o-tema-da-festa-da-penha-2027.html) e Instagram oficial @festadapenhaoficial (https://www.instagram.com/p/DgsWQClPzHL/).",
+   "branch": "religiao",
+   "startAt": 1806202800000,
+   "endAt": 1806980399000,
+   "lat": -20.3293225,
+   "lng": -40.2870728,
+   "uf": "ES",
+   "imageUrl": "https://motovoz.com.br/api/public-places/e4db1157-c6a2-4bbf-93d2-39c40ff108cc/image?v=1797598259024",
+   "banner": "banners/e4db1157-c6a2-4bbf-93d2-39c40ff108cc-1797598259024.jpg"
+  },
+  {
    "id": "d85455d3-6f7b-484a-a246-c390faa666c0",
    "name": "Expogrande 2027 — Campo Grande/MS",
    "description": "De 1º a 11 de abril de 2027, no Parque de Exposições Laucídio Coelho (Av. Américo Carlos da Costa, 320, Jardim América), em Campo Grande/MS. 87ª edição da feira agropecuária da Acrissul, com o tema “Conexões que movem o agro” (data antecipada de maio para abril). Fonte: https://www.acrissul.com.br/agenda-de-shows",
@@ -2227,6 +2331,19 @@
    "banner": "banners/6ce43e1c-7279-4551-a926-331ee8a606eb-1797488733134.jpg"
   },
   {
+   "id": "53f08dfa-0cd9-4bfa-9e6b-22333ce73780",
+   "name": "10º Aniversário Discípulos do Brucutu 2027 — Três Corações/MG",
+   "description": "3 de abril de 2027, Círculo Militar de Três Corações/MG. Fonte oficial: Instagram do organizador @discipulosdobrucutu.",
+   "branch": "moto",
+   "startAt": 1806721200000,
+   "endAt": 1806807599000,
+   "lat": -21.6614,
+   "lng": -45.28559,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/53f08dfa-0cd9-4bfa-9e6b-22333ce73780/image?v=1797598563332",
+   "banner": "banners/53f08dfa-0cd9-4bfa-9e6b-22333ce73780-1797598563332.jpg"
+  },
+  {
    "id": "47685dff-a990-4211-ad48-e44cc3bae7df",
    "name": "17º Aniversário do Araruama Motoclube — Araruama/RJ",
    "description": "4 de abril de 2027, a partir das 12h, Rua Antônio S Mendes, 02, Araruama/RJ. @araruama_motoclube; caráter filantrópico em prol de dois lares de idosos, bandas Emiless e Redplush, almoço 0800. Fonte: Feti Moto (cartaz oficial). Fonte: https://www.fetimoto.com.br/eventos?page=4",
@@ -2251,6 +2368,19 @@
    "uf": "GO",
    "imageUrl": "https://motovoz.com.br/api/public-places/5f2cb344-961d-42fe-ac57-f80d3711ff16/image?v=1797373819976",
    "banner": "banners/5f2cb344-961d-42fe-ac57-f80d3711ff16-1797373819976.jpg"
+  },
+  {
+   "id": "e4149b17-56bf-4ab1-af5d-b00e30f7b236",
+   "name": "11ª Expoagro 2027 — Santo Cristo/RS",
+   "description": "De 7 a 11 de abril de 2027, no Parque Municipal de Eventos José Reinoldo Steffen, Santo Cristo/RS, com shows na Arena Sicredi. Fonte oficial: agenda do turismo de Santo Cristo para abertura e local; programação de shows e venda de ingressos confirmam o encerramento em 11 de abril.",
+   "branch": "feiras",
+   "startAt": 1807066800000,
+   "endAt": 1807498799000,
+   "lat": -27.82987,
+   "lng": -54.65183,
+   "uf": "RS",
+   "imageUrl": "https://motovoz.com.br/api/public-places/e4149b17-56bf-4ab1-af5d-b00e30f7b236/image?v=1797598432900",
+   "banner": "banners/e4149b17-56bf-4ab1-af5d-b00e30f7b236-1797598432900.jpg"
   },
   {
    "id": "37103f8c-b0e4-407c-a623-9cb790634650",
@@ -2615,6 +2745,19 @@
    "uf": "MG",
    "imageUrl": "https://motovoz.com.br/api/public-places/029eb694-f47d-468f-8f7f-2add31bc13a2/image?v=1797488770911",
    "banner": "banners/029eb694-f47d-468f-8f7f-2add31bc13a2-1797488770911.jpg"
+  },
+  {
+   "id": "3d87c9aa-b817-445e-932f-fb831b753f0b",
+   "name": "Nômade Festival 2027 — São Paulo/SP",
+   "description": "Dias 24 e 25 de abril de 2027, no Parque Villa-Lobos, Avenida Queiroz Filho, 1365, São Paulo/SP. Fonte oficial: página oficial de venda do festival na Sympla.",
+   "branch": "rock",
+   "startAt": 1808535600000,
+   "endAt": 1808708399000,
+   "lat": -23.54267,
+   "lng": -46.73108,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/3d87c9aa-b817-445e-932f-fb831b753f0b/image?v=1797598432900",
+   "banner": "banners/3d87c9aa-b817-445e-932f-fb831b753f0b-1797598432900.jpg"
   },
   {
    "id": "2fefaeff-0d75-4174-a2af-7a2da0dc2f0f",
@@ -3150,6 +3293,19 @@
    "banner": "banners/4b62aa29-34f0-4517-afac-0997ebeaa682-1797373819976.jpg"
   },
   {
+   "id": "80566f16-49ea-4fc1-a81d-04c1ad58346b",
+   "name": "Planeta Brasil 2027 — Santa Luzia/MG",
+   "description": "Dias 15 e 16 de maio de 2027, no Mega Space, Avenida das Indústrias, 3000, Distrito Industrial II, Santa Luzia/MG. Fonte oficial: site oficial do festival e página oficial de venda na Ticketmaster.",
+   "branch": "rock",
+   "startAt": 1810350000000,
+   "endAt": 1810522799000,
+   "lat": -19.79183,
+   "lng": -43.88212,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/80566f16-49ea-4fc1-a81d-04c1ad58346b/image?v=1797598432900",
+   "banner": "banners/80566f16-49ea-4fc1-a81d-04c1ad58346b-1797598432900.jpg"
+  },
+  {
    "id": "9e9a4caa-b163-436e-86a6-42effaebfe12",
    "name": "8º Encontro de Carros Antigos de Valente — Valente/BA",
    "description": "15 e 16 de maio de 2027, na Praça do Forródromo, Valente/BA. Organização do Antigos de Valente (@antigosdevalente). Fonte: https://www.instagram.com/p/DYgFd18sf1A/",
@@ -3605,6 +3761,19 @@
    "banner": "banners/ef7b15b0-743b-4d34-ad1b-99fd69253dcd-1797368400000.jpg"
   },
   {
+   "id": "9249a051-0aff-48af-a82e-063cf6281aff",
+   "name": "18º Balneário Saboroso 2027 — Balneário Camboriú/SC",
+   "description": "De 2 a 31 de julho de 2027, festival gastronômico nos restaurantes participantes de Balneário Camboriú/SC e região, sem local único; pino no centro da cidade. Fonte oficial: Instagram @balneariosaboroso (https://www.instagram.com/p/Dg-QCOQl0JP/) e Balneário Camboriú Convention & Visitors Bureau (https://www.visitebalneariocamboriu.com.br/noticia/balneario-saboroso-evidenciou-a-gastronomia-durante-julho-e-gerou-impacto-de-r-2-milhoes-no-setor).",
+   "branch": "comida",
+   "startAt": 1814497200000,
+   "endAt": 1817089199000,
+   "lat": -26.9924395,
+   "lng": -48.6339782,
+   "uf": "SC",
+   "imageUrl": "https://motovoz.com.br/api/public-places/9249a051-0aff-48af-a82e-063cf6281aff/image?v=1797598259024",
+   "banner": "banners/9249a051-0aff-48af-a82e-063cf6281aff-1797598259024.jpg"
+  },
+  {
    "id": "3d7757c7-a1f9-48e1-86bd-802ace33f1cf",
    "name": "2º Motofest Minas Novas — Minas Novas/MG",
    "description": "2 e 3 de julho de 2027, em Minas Novas/MG, no Vale do Jequitinhonha. Segunda edição do Motofest Minas Novas, organizado pelos Fanadeiros do Asfalto. Fonte: https://www.instagram.com/p/DcQm9d0xhRr/",
@@ -3707,6 +3876,19 @@
    "uf": null,
    "imageUrl": "https://motovoz.com.br/api/public-places/0ab27633-109d-4c70-9c7b-0318a8a8b49b/image?v=1797510700951",
    "banner": "banners/0ab27633-109d-4c70-9c7b-0318a8a8b49b-1797510700951.jpg"
+  },
+  {
+   "id": "112e7f0e-f328-489a-b1b3-c3d23ac0900e",
+   "name": "Petrópolis Moto Fest 2027 — Petrópolis/RJ",
+   "description": "15 a 18 de julho de 2027, Parque Municipal Prefeito Paulo Rattes (Parque de Exposições de Itaipava), Estrada União e Indústria, 10.000, Itaipava, Petrópolis/RJ. Fonte oficial: Instagram do evento @petropolismotofest.",
+   "branch": "moto",
+   "startAt": 1815620400000,
+   "endAt": 1815965999000,
+   "lat": -22.40189,
+   "lng": -43.13501,
+   "uf": "RJ",
+   "imageUrl": "https://motovoz.com.br/api/public-places/112e7f0e-f328-489a-b1b3-c3d23ac0900e/image?v=1797598563332",
+   "banner": "banners/112e7f0e-f328-489a-b1b3-c3d23ac0900e-1797598563332.jpg"
   },
   {
    "id": "73027a20-ae4b-4ac7-a1b9-ca99f8fefd54",
@@ -3824,6 +4006,19 @@
    "uf": "MG",
    "imageUrl": "https://motovoz.com.br/api/public-places/ab7acab1-572b-45e0-814b-7fcce032a633/image?v=1797373819976",
    "banner": "banners/ab7acab1-572b-45e0-814b-7fcce032a633-1797373819976.jpg"
+  },
+  {
+   "id": "8f5c39c2-7d35-4523-8e2e-f53431f91257",
+   "name": "Festivalzinho 2027 — São Paulo/SP",
+   "description": "Dia 31 de julho de 2027, das 9h às 21h, no Jockey Club de São Paulo, Avenida Lineu de Paula Machado, 1263, São Paulo/SP. Fonte oficial: página oficial de venda do festival na Sympla.",
+   "branch": "rock",
+   "startAt": 1817002800000,
+   "endAt": 1817089199000,
+   "lat": -23.58324,
+   "lng": -46.69929,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/8f5c39c2-7d35-4523-8e2e-f53431f91257/image?v=1797598432900",
+   "banner": "banners/8f5c39c2-7d35-4523-8e2e-f53431f91257-1797598432900.jpg"
   },
   {
    "id": "485aa0a8-bd70-4c17-85a7-61eaaafe7f61",
@@ -4229,6 +4424,19 @@
    "banner": "banners/6180bcf2-17af-4c1e-b9b6-855e83d880c2-1797373819976.jpg"
   },
   {
+   "id": "7ef040ce-3899-448f-a368-50ee9d46c37f",
+   "name": "Klassic Auto Fest 2027 — Treze Tílias/SC",
+   "description": "5 de setembro de 2027, das 9h às 19h, Concha Acústica, Praça Ministro Andreas Thaler, 25, Centro, Treze Tílias/SC. Encontro de veículos clássicos com mais de 25 anos, entrada gratuita. Fonte oficial: Descubra SC (portal estadual de turismo) e calendário de eventos de Treze Tílias.",
+   "branch": "carros",
+   "startAt": 1820113200000,
+   "endAt": 1820199599000,
+   "lat": -26.99548,
+   "lng": -51.41241,
+   "uf": "SC",
+   "imageUrl": "https://motovoz.com.br/api/public-places/7ef040ce-3899-448f-a368-50ee9d46c37f/image?v=1797598563332",
+   "banner": "banners/7ef040ce-3899-448f-a368-50ee9d46c37f-1797598563332.jpg"
+  },
+  {
    "id": "9eb8c223-237f-4b8c-ba36-a40af571e82c",
    "name": "Romaria a Santa Maria, Mãe Peregrina de Schoenstatt — Santa Maria/RS",
    "description": "De 8 a 14 de setembro de 2027. Romaria da Campanha da Mãe Peregrina de Schoenstatt pelos santuários do Sul: sai do Santuário de Atibaia/SP, passa por Jacarezinho/Londrina (PR), Frederico Westphalen e Santo Ângelo (RS), com destino ao Santuário Tabor de Santa Maria/RS (ponto no mapa) e retorno via Curitiba/PR. Fonte: Secretariado da Campanha da Mãe Peregrina (maeperegrina.org.br).",
@@ -4370,6 +4578,19 @@
    "uf": "RS",
    "imageUrl": "https://motovoz.com.br/api/public-places/cd015df6-c5d6-4284-8b68-6dec4dd1ff75/image?v=1797373819976",
    "banner": "banners/cd015df6-c5d6-4284-8b68-6dec4dd1ff75-1797373819976.jpg"
+  },
+  {
+   "id": "51d5a05f-a3e3-458e-99e3-6881056ce901",
+   "name": "Festival MADA 2027 — Natal/RN",
+   "description": "15 e 16 de outubro de 2027, em Natal/RN (local exato ainda não anunciado oficialmente; coordenada no centro da cidade). Fonte oficial: Instagram @festivalmada (bio e post de pré-venda de 13/12/2026).",
+   "branch": "rock",
+   "startAt": 1823569200000,
+   "endAt": 1823741999000,
+   "lat": -5.7945,
+   "lng": -35.211,
+   "uf": "RN",
+   "imageUrl": "https://motovoz.com.br/api/public-places/51d5a05f-a3e3-458e-99e3-6881056ce901/image?v=1797598078862",
+   "banner": "banners/51d5a05f-a3e3-458e-99e3-6881056ce901-1797598078862.jpg"
   },
   {
    "id": "3e6db0dc-2d7b-499f-9f66-714a3b20578c",
