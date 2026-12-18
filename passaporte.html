@@ -342,6 +342,12 @@
 .pp10 .passport-header-art{width:min(216px,57vw);height:auto;max-height:64px;object-fit:contain;object-position:left center;display:block}
 .pp10 .ver-emblemas{width:calc(100% - 40px);margin:13px 20px 2px;min-height:48px;border:0;border-radius:13px;background:var(--caccent);color:#161006;font-weight:900;font-size:15px;letter-spacing:.6px;cursor:pointer}
 .pp10 .emblems[hidden]{display:none!important}
+.pp10 .emblems-screen{position:fixed;inset:0;z-index:9000;background:var(--cbg,#0b0b0d);color:var(--cink,#f4f4f5);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.pp10 .emblems-screen-head{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 12px) 16px 12px;background:rgba(10,10,12,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.pp10 .emblems-back{flex:0 0 auto;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--cline,#ffffff33);background:rgba(255,255,255,.08);color:var(--cink,#fff);font-weight:900;font-size:15px;cursor:pointer}
+.pp10 .emblems-screen-title{font-weight:900;font-size:19px;letter-spacing:.4px;color:var(--cink,#fff)}
+.pp10 .emblems-screen-body{max-width:560px;margin:0 auto;padding:10px 16px calc(env(safe-area-inset-bottom,0px) + 30px)}
+.pp10 .emblems-screen .emblems{padding:0}
 .pp10 .bg-upload{display:inline-flex;align-items:center;gap:7px;padding:9px 13px;border:1px solid #ffffff2e;border-radius:10px;background:#ffffff10;color:inherit;font-weight:800;font-size:13px;cursor:pointer}
 </style><main class="ppwrap">
   <h2 class="pp10-title">10 modelos de <span class="o">Passaporte</span></h2>
@@ -594,9 +600,9 @@
         '</div>' +
       '</div>' +
       /* ===== emblemas: só pelo botão VER EMBLEMAS ===== */
-      '<button type="button" class="ver-emblemas" aria-expanded="false">🏅 VER EMBLEMAS</button>' +
+      '<button type="button" class="ver-emblemas">🏅 VER EMBLEMAS</button>' +
       '<section class="emblems" hidden><h4>Emblemas <span>3 de 6</span></h4>' +
-        '<div class="emblem-ppgrid">' + emblemsHTML() + '</div>' +
+        '<div class="emblem-grid">' + emblemsHTML() + '</div>' +
       '</section>' +
     '</div>' +
     '<button type="button" class="choose" data-choose>Escolher o modelo ' + (i+1) + ' — ' + m.title + '</button>';
@@ -863,14 +869,34 @@
   }
   grid.addEventListener("click",function(e){
     var vb=e.target.closest(".ver-emblemas"); if(!vb) return;
-    var card=vb.closest(".passport"), panel=card.querySelector(".emblems");
-    panel.hidden=!panel.hidden;
-    vb.textContent=panel.hidden?"🏅 VER EMBLEMAS":"🏅 OCULTAR EMBLEMAS";
-    vb.setAttribute("aria-expanded",panel.hidden?"false":"true");
+    var card=vb.closest(".ppcard"), panel=card.querySelector(".emblems");
+    /* VER EMBLEMAS abre uma tela nova só com os emblemas (pedido do Jorge) */
+    document.querySelectorAll(".emblems-screen").forEach(function(el){ el.remove(); });
+    var screen=document.createElement("div");
+    screen.className="emblems-screen";
+    screen.setAttribute("role","dialog");
+    screen.setAttribute("aria-label","Emblemas do Passaporte");
+    var cs=getComputedStyle(card);
+    ["--cbg","--cink","--cmuted","--cline","--caccent"].forEach(function(v){
+      var val=cs.getPropertyValue(v); if(val) screen.style.setProperty(v,val.trim());
+    });
+    var head=document.createElement("div"); head.className="emblems-screen-head";
+    var back=document.createElement("button"); back.type="button"; back.className="emblems-back";
+    back.textContent="← Voltar"; back.setAttribute("aria-label","Voltar ao Passaporte");
+    back.addEventListener("click",function(){ screen.remove(); vb.focus(); });
+    var title=document.createElement("div"); title.className="emblems-screen-title"; title.textContent="🏅 Emblemas";
+    head.append(back,title);
+    var body=document.createElement("div"); body.className="emblems-screen-body";
+    var clone=panel.cloneNode(true); clone.hidden=false;
+    body.append(clone);
+    screen.append(head,body);
+    document.getElementById("pp10").append(screen);
+    screen.scrollTop=0;
+    back.focus();
   });
   grid.addEventListener("change",function(e){
     var inp=e.target.closest("[data-bg-image]"); if(!inp||!inp.files||!inp.files[0]) return;
-    var card=inp.closest(".passport"), r=new FileReader();
+    var card=inp.closest(".ppcard"), r=new FileReader();
     r.onload=function(){ setCardBg(card,{css:'linear-gradient(rgba(0,0,0,.58),rgba(0,0,0,.74)),url("'+r.result+'") center/cover no-repeat',ink:'#ffffff',muted:'rgba(255,255,255,.82)',line:'#ffffff2e'}); markGradient(card,"image"); };
     r.readAsDataURL(inp.files[0]); inp.value="";
   });
