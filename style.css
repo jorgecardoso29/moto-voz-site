@@ -315,7 +315,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
 .rank-row{grid-template-columns:56px 46px minmax(140px,1fr) minmax(0,auto) 96px 72px}
 .rank-medals{display:flex;align-items:center;justify-content:center;gap:6px;min-width:0;flex-wrap:wrap}
 .rank-medal{width:42px;height:42px;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(0,0,0,.55))}
-.rank-table th:nth-child(1),.rank-table td:nth-child(1){width:7%}
+.rank-table th:nth-child(1),.rank-table td:nth-child(1){width:5%}
 .rank-table th:nth-child(2),.rank-table td:nth-child(2){width:24%}
 .rank-table th:nth-child(3),.rank-table td:nth-child(3){width:9%}
 .rank-table th:nth-child(4),.rank-table td:nth-child(4){width:32%}
@@ -430,9 +430,9 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
 .rank-row{grid-template-columns:56px 46px minmax(140px,1fr) minmax(0,auto) 96px 104px 72px}
 .rank-table th:nth-child(1),.rank-table td:nth-child(1){width:6%}
 .rank-table th:nth-child(2),.rank-table td:nth-child(2){width:21%}
-.rank-table th:nth-child(3),.rank-table td:nth-child(3){width:8%}
+.rank-table th:nth-child(3),.rank-table td:nth-child(3){width:11%}
 .rank-table th:nth-child(4),.rank-table td:nth-child(4){width:28%}
-.rank-table th:nth-child(5),.rank-table td:nth-child(5){width:12%}
+.rank-table th:nth-child(5),.rank-table td:nth-child(5){width:14%}
 .rank-table th:nth-child(6),.rank-table td:nth-child(6){width:13%}
 .rank-table th:nth-child(7),.rank-table td:nth-child(7){width:12%}
 .rank-table td:nth-child(5){font-weight:900;color:#ff8c1a}
@@ -444,7 +444,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
  .rank-table th:nth-child(2),.rank-table td:nth-child(2){width:25%}
  .rank-table th:nth-child(3),.rank-table td:nth-child(3){width:9%}
  .rank-table th:nth-child(4),.rank-table td:nth-child(4){width:18%}
- .rank-table th:nth-child(5),.rank-table td:nth-child(5){width:13%}
+ .rank-table th:nth-child(5),.rank-table td:nth-child(5){width:15%}
  .rank-table th:nth-child(6),.rank-table td:nth-child(6){width:14%}
  .rank-table th:nth-child(7),.rank-table td:nth-child(7){width:13%}
  .rank-table th{font-size:7.5px}
@@ -483,4 +483,47 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
  .rank-pilot{font-size:15px}
  .rank-table .rank-photo{width:36px;height:36px;flex-basis:36px}
  .rank-table .rank-medal{width:26px;height:26px}
+}
+
+/* Ranking celular em UMA linha, idêntico ao computador (2026-12-17) */
+@media(max-width:900px){
+ .rank-row{grid-template-columns:30px 32px minmax(0,1fr) auto auto auto auto;grid-template-areas:none;column-gap:6px;row-gap:0;padding:10px 8px}
+ .rank-row .rank-pos,.rank-row .rank-photo,.rank-row .rank-name,.rank-row .rank-medals,.rank-row .rank-pts,.rank-row .rank-km,.rank-row .rank-ach{grid-area:auto}
+ .rank-row .rank-photo{width:32px;height:32px}
+ .rank-row .rank-name{font-size:13px}
+ .rank-row .rank-medals{flex-wrap:nowrap;gap:2px}
+ .rank-row .rank-medal{width:22px;height:22px}
+ .rank-row .rank-pts,.rank-row .rank-km,.rank-row .rank-ach{font-size:12px}
+ .rank-table{display:table}
+ .rank-table thead{display:table-header-group}
+ .rank-table tbody{display:table-row-group}
+ .rank-table tr{display:table-row;padding:0}
+ .rank-table th,.rank-table td{display:table-cell;padding:10px 2px;border-bottom:1px solid rgba(255,255,255,.09);text-align:center;vertical-align:middle}
+ .rank-table th{font-size:6.5px;letter-spacing:0;line-height:1.15;white-space:nowrap}
+ .rank-table td{font-size:12.5px}
+ .rank-table th:nth-child(1),.rank-table td:nth-child(1){width:7%}
+ .rank-table th:nth-child(2),.rank-table td:nth-child(2){width:24%;text-align:left}
+ .rank-table th:nth-child(3),.rank-table td:nth-child(3){width:8%}
+ .rank-table th:nth-child(4),.rank-table td:nth-child(4){width:17%}
+ .rank-table th:nth-child(5),.rank-table td:nth-child(5){width:13%}
+ .rank-table th:nth-child(6),.rank-table td:nth-child(6){width:14%}
+ .rank-table th:nth-child(7),.rank-table td:nth-child(7){width:12%}
+ .rank-table td:nth-child(5)::after{content:none}
+ .rank-pilot{gap:5px;font-size:12.5px}
+ .rank-table .rank-photo{width:28px;height:28px;flex-basis:28px}
+ .rank-table .rank-medals{flex-wrap:nowrap;gap:2px;justify-content:center}
+ .rank-table .rank-medal{width:22px;height:22px}
+ .rank-pos-num{font-size:17px}
+}
+@media(max-width:380px){
+ .rank-row{grid-template-columns:26px 28px minmax(0,1fr) auto auto auto auto;column-gap:4px;padding:9px 6px}
+ .rank-row .rank-photo{width:28px;height:28px}
+ .rank-row .rank-name{font-size:12px}
+ .rank-row .rank-medal{width:19px;height:19px}
+ .rank-row .rank-pts,.rank-row .rank-km,.rank-row .rank-ach{font-size:11px}
+ .rank-table td{font-size:11.5px;padding:9px 1px}
+ .rank-pilot{gap:4px;font-size:11.5px}
+ .rank-table .rank-photo{width:24px;height:24px;flex-basis:24px}
+ .rank-table .rank-medal{width:19px;height:19px}
+ .rank-pos-num{font-size:15px}
 }
