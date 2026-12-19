@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-19T00:41:44.327Z",
+ "updatedAt": "2026-12-19T03:01:51.638Z",
  "source": "https://motovoz.com.br/api/public-places",
- "count": 371,
+ "count": 373,
  "stats": {
-  "totalPlaces": 2268,
-  "totalEvents": 371,
+  "totalPlaces": 2342,
+  "totalEvents": 378,
   "categories": {
-   "Mirante": 95,
+   "Mirante": 144,
    "Ponto de visitação": 561,
    "Praia": 212,
-   "Cachoeira": 166,
-   "Evento": 371,
+   "Cachoeira": 184,
+   "Evento": 378,
    "Motoclube": 817,
    "Monumento Biker": 46
   }
@@ -3358,6 +3358,19 @@
    "banner": "banners/e71bb9b1-fa76-4b10-afdc-b43baa8f036f-1797373819976.jpg"
   },
   {
+   "id": "a9a8f8cb-6113-439d-84b7-202d84e4d47f",
+   "name": "Planeta Brasil 2027 — Santa Luzia/MG",
+   "description": "11ª edição do Planeta Brasil, de 15 a 16/05/2027, portões às 13h30, no Mega Space (Av. das Indústrias, 3000, Distrito Industrial II, Santa Luzia/MG). Atrações anunciadas incluem Djavan, Gilberto Gil, Alok, BaianaSystem, Cidade Negra, Steel Pulse e Pato Fu. Fonte: https://www.tenhomaisdiscosqueamigos.com/2026/12/17/planeta-brasil-2027-ingressos/",
+   "branch": "rock",
+   "startAt": 1810398600000,
+   "endAt": 1810522740000,
+   "lat": -19.7929452,
+   "lng": -43.8795122,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/a9a8f8cb-6113-439d-84b7-202d84e4d47f/image?v=1797588000000",
+   "banner": "banners/a9a8f8cb-6113-439d-84b7-202d84e4d47f-1797588000000.jpg"
+  },
+  {
    "id": "8792489f-b8a6-4e3c-8df4-d84008160d4e",
    "name": "ARVO Festival 2027 (11ª edição) — Florianópolis/SC",
    "description": "11ª edição em 15 de maio de 2027, das 14h às 4h, no Kartódromo Sapiens Parque (Av. Luiz Boiteux Piazza, 5566, Canasvieiras). Line-up: Gilberto Gil, Jão, Criolo, Nanda Tsunami, Jota.Pê e Dandara Manoela ft. Preta Coral. Fonte: site oficial arvofestival.com.br. Organizador: @arvofestival. Imagem: cartaz oficial do line-up 2027. Fonte: https://arvofestival.com.br/",
@@ -3421,6 +3434,19 @@
    "uf": "PE",
    "imageUrl": "https://motovoz.com.br/api/public-places/afb7fda1-b597-44bb-aad6-2e42a606a1b2/image?v=1797373819976",
    "banner": "banners/afb7fda1-b597-44bb-aad6-2e42a606a1b2-1797373819976.jpg"
+  },
+  {
+   "id": "652f8ff8-eba2-4fe1-ad29-1edcf1e41f94",
+   "name": "Suhai Festival Interlagos (Motos) — São Paulo/SP",
+   "description": "Edição de motos do Suhai Festival Interlagos 2027, de 20 a 23/05/2027 para o público geral (19/05 reservado à imprensa), no Autódromo de Interlagos, São Paulo/SP. Lançamentos, test rides e atrações a divulgar. Fonte: https://livemarketing.com.br/suhai-festival-interlagos-anuncia-datas-de-2027",
+   "branch": "moto",
+   "startAt": 1810814400000,
+   "endAt": 1811127540000,
+   "lat": -23.7018189,
+   "lng": -46.696924,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/652f8ff8-eba2-4fe1-ad29-1edcf1e41f94/image?v=1797588000000",
+   "banner": "banners/652f8ff8-eba2-4fe1-ad29-1edcf1e41f94-1797588000000.jpg"
   },
   {
    "id": "8a6ad9a0-b113-4e1c-839e-edf530bcb057",

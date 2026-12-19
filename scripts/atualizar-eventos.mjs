@@ -78,7 +78,10 @@ const events = (data.places || [])
     imageUrl: p.imageUrl ? new URL(p.imageUrl, 'https://motovoz.com.br').href : null,
     banner: p.imageUrl ? 'banners/' + p.id + '-' + (new URL(p.imageUrl, 'https://motovoz.com.br').searchParams.get('v') || '1') + '.jpg' : null,
   }));
-const places = (data.places || []).filter(p => p.isCanonical !== false);
+// Estatísticas contam todas as marcações visíveis, igual ao
+// /api/public-stats que o site lê direto do aplicativo (o calendário
+// acima continua só com eventos canônicos, sem duplicados).
+const places = (data.places || []);
 const categories = {};
 for (const p of places) categories[p.category] = (categories[p.category] || 0) + 1;
 const stats = {

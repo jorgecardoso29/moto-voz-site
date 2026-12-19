@@ -1,8 +1,8 @@
-// Ranking do site: lê ranking.json do próprio site (atualizado de hora
-// em hora a partir da API pública do aplicativo) e mostra o top 5 na
-// inicial e a tabela completa na página de ranking. Mesma origem, sem
-// requisição cruzada no navegador do visitante. A busca tenta de novo
-// em falha passageira, em vez de desistir na primeira tentativa.
+// Ranking do site: leitura direta da API pública do aplicativo
+// (motovoz.com.br/api/ranking, cache de 60s) — mudou no app, o site
+// mostra em até um minuto. Se o app não responder, cai para o
+// ranking.json do próprio site (rotina horária, último bom). Mostra o
+// top 5 na inicial e a tabela completa na página de ranking.
 (function () {
   var logo = (window.MV_ASSETS && window.MV_ASSETS.logo) || '';
   function esc(s) {
@@ -69,7 +69,7 @@
         : '<p class="sub">Ainda ninguém no ranking. Abra o Moto Voz, aceite o Ranking na entrada ou no Passaporte, preencha o Passaporte e participe — nome, estado, foto do Passaporte (ou a logo), pontuação, km rodados e conquistas.</p>';
     }
     var w = document.getElementById('rankWeek');
-    if (w && week) w.textContent = 'Semana de ' + week + ' · atualizado toda hora';
+    if (w && week) w.textContent = 'Semana de ' + week + ' · atualizado direto do aplicativo';
     // Foto que falhar ao carregar cai para a logo, sem quebrar a linha.
     document.querySelectorAll('.rank-photo').forEach(function (img) {
       img.addEventListener('error', function () { if (logo && img.src !== logo) img.src = logo; });
@@ -89,14 +89,24 @@
   function carregar(tentativa) {
     var ctrl = ('AbortController' in window) ? new AbortController() : null;
     var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 10000) : null;
-    fetch('ranking.json', {
-      cache: 'no-store',
-      signal: ctrl ? ctrl.signal : undefined
-    }).then(function (r) {
-      if (timer) clearTimeout(timer);
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      return r.json();
-    }).then(render).catch(function () {
+    function buscar(url) {
+      return fetch(url, {
+        cache: 'no-store',
+        signal: ctrl ? ctrl.signal : undefined
+      }).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      }).then(function (d) {
+        if (!d || !Array.isArray(d.entries)) throw new Error('sem entries');
+        return d;
+      });
+    }
+    buscar('https://motovoz.com.br/api/ranking')
+      .catch(function () { return buscar('ranking.json'); })
+      .then(function (d) {
+        if (timer) clearTimeout(timer);
+        render(d);
+      }).catch(function () {
       if (timer) clearTimeout(timer);
       if (tentativa < 3) setTimeout(function () { carregar(tentativa + 1); }, tentativa * 1500);
       else falhou();

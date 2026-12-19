@@ -1,5 +1,8 @@
-// Números vivos do site: vêm do eventos.json, que a rotina automática
-// atualiza de hora em hora a partir do endpoint público do aplicativo.
+// Números vivos do site: leitura direta do aplicativo
+// (motovoz.com.br/api/public-stats, cache de 15s) — importou marcação
+// no app, o site mostra em segundos. Se o app não responder, cai para
+// o eventos.json do próprio site (rotina horária) e, por último, para
+// os valores de reserva do HTML.
 // Na página inicial, cada número anima de 0 até a quantidade atual
 // quando entra na tela; se a busca falhar, anima até o valor do HTML.
 (function(){
@@ -80,7 +83,7 @@
         else if (item.el.dataset.num === 'events') valor = stats.totalEvents;
         else if (item.el.dataset.cat && stats.categories) valor = stats.categories[item.el.dataset.cat];
       }
-      item.final = typeof valor === 'number' ? Math.max(valor, item.reserva) : item.reserva;
+      item.final = typeof valor === 'number' ? valor : item.reserva;
       if (reduzido) mostrar(item, item.final);
     });
     verificarPosicoes();
@@ -95,9 +98,23 @@
       el.textContent = data.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'America/Sao_Paulo' });
     } catch (e) { /* mantém a data de reserva do HTML */ }
   }
-  fetch('eventos.json', { cache: 'no-cache' })
-    .then(function(r){ return r.json(); })
-    .then(function(d){ mostrarDataAtualizacao(d && d.updatedAt); aplicar(d && d.stats ? d.stats : null); })
+  function buscarJson(url, ms){
+    var ctrl = ('AbortController' in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, ms) : null;
+    return fetch(url, { cache: 'no-cache', signal: ctrl ? ctrl.signal : undefined })
+      .then(function(r){ if (timer) clearTimeout(timer); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .catch(function(e){ if (timer) clearTimeout(timer); throw e; });
+  }
+  buscarJson('https://motovoz.com.br/api/public-stats', 6000)
+    .then(function(d){
+      if (!d || !d.stats) throw new Error('sem stats');
+      mostrarDataAtualizacao(d.updatedAt); aplicar(d.stats);
+    })
+    .catch(function(){
+      return buscarJson('eventos.json', 6000).then(function(d){
+        mostrarDataAtualizacao(d && d.updatedAt); aplicar(d && d.stats ? d.stats : null);
+      });
+    })
     .catch(function(){ aplicar(null); });
   verificarPosicoes();
   tentarTodos();
