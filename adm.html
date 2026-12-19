@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0b0d">
+<title>ADM — Moto Voz</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#0b0b0d;color:#f5f2ec;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;padding:18px 14px 40px}
+  main{max-width:860px;margin:0 auto}
+  h1{font-size:24px;margin:6px 0 2px}
+  h1 b{color:#ff7a00}
+  .sub{color:#b8ab9a;margin:0 0 18px;font-size:14px}
+  #login{background:#1d1915;border:1px solid #38302a;border-radius:16px;padding:20px;max-width:420px;margin:40px auto}
+  #login label{display:block;font-weight:700;margin:12px 0 6px}
+  #login input{width:100%;padding:13px;border-radius:12px;border:1px solid #4a4038;background:#12100e;color:#fff;font-size:16px}
+  #login button{width:100%;margin-top:18px;padding:14px;border:0;border-radius:12px;background:#ff7a00;color:#16100a;font-size:16px;font-weight:800;cursor:pointer}
+  #login .erro{color:#ff9c9c;font-weight:700;min-height:20px}
+  .topo{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  #sair{padding:9px 14px;border-radius:999px;border:1px solid #4a4038;background:#1d1915;color:#d8cfc2;font-weight:700;cursor:pointer}
+  .dica{color:#b8ab9a;font-size:13px;line-height:1.5;margin-top:22px}
+</style>
+</head>
+<body>
+<main>
+  <div id="login">
+    <h1>🛡️ ADM <b>Moto Voz</b></h1>
+    <p class="sub">Painel de visitas do site e do aplicativo. Só para a administração.</p>
+    <form id="form">
+      <label for="usuario">Login</label>
+      <input id="usuario" autocomplete="username" required>
+      <label for="senha">Senha</label>
+      <input id="senha" type="password" autocomplete="current-password" required>
+      <p class="erro" id="erro" role="alert"></p>
+      <button type="submit" id="entrar">Entrar</button>
+    </form>
+  </div>
+  <div id="painel" hidden>
+    <div class="topo">
+      <div>
+        <h1>🛡️ ADM <b>Moto Voz</b></h1>
+        <p class="sub">Visitas do site e uso do aplicativo, em tempo real.</p>
+      </div>
+      <button id="sair" type="button">Sair</button>
+    </div>
+    <div id="conteudo"></div>
+    <p class="dica">Para virar atalho na tela inicial do celular: abra esta página no Chrome, toque nos três pontinhos ⋮ e escolha “Adicionar à tela inicial”. O ícone abre direto neste painel.</p>
+  </div>
+</main>
+<script src="https://motovoz.com.br/painel-adm.js"></script>
+<script>
+(function () {
+  'use strict';
+  var API = 'https://motovoz.com.br';
+  var KEY = 'mv-adm-token';
+  var handle = null;
+  function token() { try { return sessionStorage.getItem(KEY) || ''; } catch (e) { return ''; } }
+  function mostrarPainel() {
+    document.getElementById('login').hidden = true;
+    document.getElementById('painel').hidden = false;
+    if (handle) handle.stop();
+    handle = window.MotoPainelAdm.mount(document.getElementById('conteudo'), {
+      apiBase: API,
+      getToken: token,
+      onUnauthorized: sair
+    });
+  }
+  function sair() {
+    try { sessionStorage.removeItem(KEY); } catch (e) {}
+    if (handle) handle.stop();
+    document.getElementById('painel').hidden = true;
+    document.getElementById('login').hidden = false;
+  }
+  document.getElementById('sair').onclick = function () {
+    fetch(API + '/api/admin/logout', { method: 'POST', headers: { Authorization: 'Bearer ' + token() } }).catch(function () {});
+    sair();
+  };
+  document.getElementById('form').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var erro = document.getElementById('erro'), btn = document.getElementById('entrar');
+    erro.textContent = ''; btn.disabled = true; btn.textContent = 'Entrando…';
+    fetch(API + '/api/admin/login', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ username: document.getElementById('usuario').value.trim(), password: document.getElementById('senha').value })
+    }).then(function (r) {
+      return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || 'Não foi possível entrar'); return j; });
+    }).then(function (j) {
+      try { sessionStorage.setItem(KEY, j.token); } catch (e) {}
+      document.getElementById('senha').value = '';
+      mostrarPainel();
+    }).catch(function (e) {
+      erro.textContent = e.message;
+    }).finally(function () { btn.disabled = false; btn.textContent = 'Entrar'; });
+  });
+  if (token()) mostrarPainel();
+})();
+</script>
+</body>
+</html>
