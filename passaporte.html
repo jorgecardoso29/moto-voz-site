@@ -359,15 +359,15 @@
     <div class="fields">
       <div class="field">
         <label for="in-name">Nome do piloto</label>
-        <input type="text" id="in-name" value="Cardoso" maxlength="30" autocomplete="off">
+        <input type="text" id="in-name" value="" placeholder="Seu nome" maxlength="30" autocomplete="off">
       </div>
       <div class="field">
         <label for="in-moto">Moto</label>
-        <input type="text" id="in-moto" value="Mirage 250" maxlength="30" autocomplete="off">
+        <input type="text" id="in-moto" value="" placeholder="Sua moto" maxlength="30" autocomplete="off">
       </div>
       <div class="field">
         <label for="in-club">Motoclube / motogrupo</label>
-        <input type="text" id="in-club" value="MIRAGE RJ" maxlength="30" autocomplete="off">
+        <input type="text" id="in-club" value="" placeholder="Seu motoclube / motogrupo" maxlength="30" autocomplete="off">
       </div>
       <div class="field">
         <label for="in-state">Estado</label>
@@ -554,9 +554,9 @@
         '<div class="top-main">' +
           photoHTML("pilot", "pilot-photo", "Foto do piloto", "helmet") +
           '<div class="info">' +
-            '<span class="lbl">Piloto</span><h4 class="name" data-bind="name">Cardoso</h4>' +
-            '<span class="lbl">Moto</span><p class="moto" data-bind="moto">Mirage 250</p>' +
-            '<span class="lbl">Motoclube / motogrupo</span><p class="club" data-bind="club">MIRAGE RJ</p>' +
+            '<span class="lbl">Piloto</span><h4 class="name" data-bind="name">—</h4>' +
+            '<span class="lbl">Moto</span><p class="moto" data-bind="moto">—</p>' +
+            '<span class="lbl">Motoclube / motogrupo</span><p class="club" data-bind="club">—</p>' +
             '<p class="state"><img data-flag src="data:image/jpeg;base64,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" alt="Bandeira do Rio de Janeiro">' +
             '<span data-bind-state>RJ · Rio de Janeiro</span></p>' +
           '</div>' +
@@ -564,9 +564,9 @@
         '</div>' +
       '</section>' +
       '<section class="ppstats">' +
-        '<div class="stat"><b>122</b><span>Pontos</span></div>' +
-        '<div class="stat"><b>5,1 km</b><span>Km rodados</span></div>' +
-        '<div class="stat"><b>3</b><span>Conquistas</span></div>' +
+        '<div class="stat"><b>0</b><span>Pontos</span></div>' +
+        '<div class="stat"><b>0 km</b><span>Km rodados</span></div>' +
+        '<div class="stat"><b>0</b><span>Conquistas</span></div>' +
       '</section>' +
       '<div class="level"><div class="bar"><i></i></div><p>Nível do piloto · rumo a Lenda da estrada (2.000 pts)</p></div>' +
       /* ===== customizar: antes dos emblemas ===== */
