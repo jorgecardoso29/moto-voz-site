@@ -2,7 +2,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Seja nosso parceiro — Moto Voz</title><meta name="description" content="Seu negócio no roteiro de quem roda junto: proponha parceria com o Moto Voz.">
 <meta name="theme-color" content="#070708"><link rel="icon" data-asset="logo">
-<link rel="stylesheet" href="style.css?v=20261217k-29"><style>/*cabecalho-fixo*/html,body{overflow-x:clip!important}.top{position:sticky!important;top:0!important;z-index:50!important}html{scroll-padding-top:84px}.nav{margin-left:20px!important;padding-left:0!important;justify-content:flex-start!important}.top .btn.small{margin-left:auto!important}@media(min-width:901px) and (max-width:1180px){.nav{margin-left:6px!important}}</style></head><body>
+<link rel="stylesheet" href="style.css?v=20261217k-29"><style>/*cabecalho-fixo*/html,body{overflow-x:clip!important}.top{position:sticky!important;top:0!important;z-index:50!important}html{scroll-padding-top:84px}.nav{margin-left:20px!important;padding-left:0!important;justify-content:flex-start!important}.top .btn.small{margin-left:auto!important}@media(min-width:901px) and (max-width:1180px){.nav{margin-left:6px!important}}</style><style>/*filtro-tipo-negocio*/
+.pt-filter{margin:0 0 18px}
+.pt-btn{width:100%;display:flex;align-items:center;gap:10px;background:linear-gradient(135deg,#ff6a00,#ffa200);border:1px solid transparent;color:#fff;font:inherit;font-weight:800;font-size:16px;padding:13px 18px;border-radius:999px;cursor:pointer;text-align:left}
+.pt-btn .pt-chev{margin-left:auto;font-size:18px;line-height:1;transition:transform .2s}
+.pt-btn[aria-expanded="true"] .pt-chev{transform:rotate(180deg)}
+.pt-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.pt-desc{display:block;font-weight:600;color:#bdb4a4;font-size:13.5px;margin:9px 6px 0;line-height:1.45}
+.ptypes{display:none}
+.ptypes.open{display:grid;grid-template-columns:1fr;gap:10px;margin:12px 0 0;max-height:min(70vh,560px);overflow:auto;padding-right:2px;scrollbar-width:thin;scrollbar-color:#ff7a00 transparent}
+.ptypes.open::-webkit-scrollbar{width:6px}
+.ptypes.open::-webkit-scrollbar-thumb{background:#ff7a00;border-radius:99px}
+</style><noscript><style>.ptypes{display:grid!important}.pt-btn{display:none}</style></noscript></head><body>
 <header class="top"><a class="brand" href="index.html"><img data-asset="logo" alt="Moto Voz"><img class="wordmark" data-asset="wordmark" alt="MOTOVOZ"></a>
 <nav class="nav" id="nav"><a href="index.html" class="">Início</a><a href="aplicativo.html" class="">O Aplicativo</a><a href="eventos.html" class="">Calendário</a><a href="passaporte.html" class="">Passaporte</a><a href="conquistas.html">Conquistas</a><a href="motoclubes.html" class="">Motoclubes</a><a href="ranking.html" class="">Ranking</a><a href="parceiro.html" class="on">Parceiro</a><a href="faq.html" class="">FAQ</a><a href="baixar.html" class="nav-mobile">Baixar / Acessar</a></nav>
 <a class="btn small" href="https://motovoz.com.br">Abrir o app</a>
@@ -11,7 +22,10 @@
 <section class="sec" id="propor"><div class="wrap"><span class="kick">Formulário de parceria</span><h2>Conte do seu negócio</h2><p class="sub">Escolha o tipo, preencha os dados e envie. Nada é publicado automaticamente: primeiro a gente conversa.</p>
 <form class="club-form" id="partnerForm" novalidate>
 <label>Tipo do negócio *</label>
-<div class="ptypes">
+<div class="pt-filter">
+<button type="button" class="pt-btn" id="ptBtn" aria-haspopup="listbox" aria-expanded="false" aria-controls="ptList"><span id="ptBtnText">Escolha o tipo do negócio</span><span class="pt-chev" aria-hidden="true">▾</span></button>
+<small class="pt-desc" id="ptDesc" hidden></small>
+<div class="ptypes" id="ptList" role="listbox" aria-label="Tipo do negócio">
 <label class="ptype"><input type="radio" name="type" value="restaurante" required><span class="pt-ico">🍽️</span><span><b>Restaurantes, cafés e lanchonetes</b><small>Parada de almoço e café no roteiro — o grupo inteiro consumindo de uma vez.</small></span></label>
 <label class="ptype"><input type="radio" name="type" value="hotel" required><span class="pt-ico">🛏️</span><span><b>Hotel e Pousada</b><small>Pernoite para quem roda longe e precisa descansar com a moto segura.</small></span></label>
 <label class="ptype"><input type="radio" name="type" value="camping" required><span class="pt-ico">⛺</span><span><b>Camping</b><small>Campings e áreas de descanso para motociclistas.</small></span></label>
@@ -20,6 +34,7 @@
 <label class="ptype"><input type="radio" name="type" value="bar" required><span class="pt-ico">🍺</span><span><b>Bares, pubs e cervejarias</b><small>Ponto de encontro do grupo no fim do passeio.</small></span></label>
 <label class="ptype"><input type="radio" name="type" value="eventos" required><span class="pt-ico">🎉</span><span><b>Espaços de eventos e salões</b><small>Onde o motoclube faz aniversário e confraternização.</small></span></label>
 <label class="ptype"><input type="radio" name="type" value="outros" required><span class="pt-ico">🤝</span><span><b>Outros</b><small>Outro comércio que quer ser parceiro do Moto Voz? Conta pra gente.</small></span></label>
+</div>
 </div>
 <div class="row"><label>Nome do negócio *<input name="business" maxlength="100" required placeholder="Ex.: Restaurante Sabor da Estrada"></label>
 <label>Instagram do negócio<input name="instagram" maxlength="40" placeholder="@seunegocio"></label></div>
@@ -45,13 +60,28 @@ var UFS=['AC','AL','AP','AM','BA','CE','DF','ES','GO','MA','MT','MS','MG','PA','
 var sel=document.querySelector('select[name=uf]');
 UFS.forEach(function(u){var o=document.createElement('option');o.value=u;o.textContent=u;sel.appendChild(o);});
 var form=document.getElementById('partnerForm'),btn=document.getElementById('partnerSubmit'),msg=document.getElementById('partnerMsg');
+var ptBtn=document.getElementById('ptBtn'),ptList=document.getElementById('ptList'),ptBtnText=document.getElementById('ptBtnText'),ptDesc=document.getElementById('ptDesc');
+function ptOpen(){ptList.classList.add('open');ptBtn.setAttribute('aria-expanded','true');}
+function ptClose(){ptList.classList.remove('open');ptBtn.setAttribute('aria-expanded','false');}
+ptBtn.addEventListener('click',function(){ptList.classList.contains('open')?ptClose():ptOpen();});
+ptList.addEventListener('change',function(ev){
+  var lab=ev.target.closest('.ptype');if(!lab)return;
+  ptBtnText.textContent=lab.querySelector('.pt-ico').textContent+' '+lab.querySelector('b').textContent;
+  ptDesc.textContent=lab.querySelector('small').textContent;ptDesc.hidden=false;
+  ptClose();
+});
+document.addEventListener('click',function(ev){if(!ev.target.closest('.pt-filter'))ptClose();});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape')ptClose();});
+form.addEventListener('reset',function(){setTimeout(function(){
+  ptBtnText.textContent='Escolha o tipo do negócio';ptDesc.hidden=true;ptDesc.textContent='';ptClose();
+},0);});
 function show(t,ok){msg.hidden=false;msg.textContent=t;msg.className='club-msg '+(ok?'ok':'err');msg.scrollIntoView({behavior:'smooth',block:'center'});}
 form.addEventListener('submit',function(ev){
   ev.preventDefault();
   var fd=new FormData(form),d={};
   ['type','business','instagram','city','uf','address','site','message','responsible','phone','email','empresa'].forEach(function(k){d[k]=String(fd.get(k)||'').trim();});
   d.accept=!!form.accept.checked;
-  if(!d.type)return show('Escolha o tipo do seu negócio.',false);
+  if(!d.type){ptOpen();return show('Escolha o tipo do seu negócio.',false);}
   if(d.business.length<3)return show('Informe o nome do negócio.',false);
   if(!d.city||!d.uf)return show('Informe a cidade e o estado (UF).',false);
   if(d.address.length<8)return show('Informe o endereço completo (rua, número e bairro).',false);
