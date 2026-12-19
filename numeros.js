@@ -86,9 +86,18 @@
     verificarPosicoes();
     tentarTodos();
   }
+  function mostrarDataAtualizacao(iso){
+    var el = document.getElementById('siteUpdatedAt');
+    if (!el || !iso) return;
+    var data = new Date(iso);
+    if (isNaN(data.getTime())) return;
+    try {
+      el.textContent = data.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'America/Sao_Paulo' });
+    } catch (e) { /* mantém a data de reserva do HTML */ }
+  }
   fetch('eventos.json', { cache: 'no-cache' })
     .then(function(r){ return r.json(); })
-    .then(function(d){ aplicar(d && d.stats ? d.stats : null); })
+    .then(function(d){ mostrarDataAtualizacao(d && d.updatedAt); aplicar(d && d.stats ? d.stats : null); })
     .catch(function(){ aplicar(null); });
   verificarPosicoes();
   tentarTodos();

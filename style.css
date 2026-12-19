@@ -527,3 +527,23 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
  .rank-table .rank-medal{width:19px;height:19px}
  .rank-pos-num{font-size:15px}
 }
+
+/* Caixa da data de atualização ao lado do total (home) */
+.total-row{display:flex;gap:12px;align-items:stretch;flex-wrap:wrap}
+.update-inline{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px;background:linear-gradient(135deg,rgba(255,106,0,.18),rgba(255,162,0,.06)),#121110;border:1px solid #4a2c14;border-radius:16px;padding:14px 24px}
+.update-inline span{color:#cfc9bd;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;line-height:1.2}
+.update-inline b{font-size:clamp(26px,3.2vw,36px);line-height:1;color:#ffa200;font-weight:900;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:640px){
+ .total-row{gap:10px;flex-wrap:nowrap}
+ .total-inline{padding:10px 20px}
+ .total-inline b{font-size:44px}
+ .update-inline{padding:10px 16px}
+ .update-inline span{font-size:10px}
+ .update-inline b{font-size:21px}
+}
+@media(max-width:380px){
+ .total-inline{padding:10px 16px}
+ .total-inline b{font-size:40px}
+ .update-inline{padding:9px 13px}
+ .update-inline b{font-size:19px}
+}
