@@ -547,3 +547,19 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
  .update-inline{padding:9px 13px}
  .update-inline b{font-size:19px}
 }
+
+/* Destaques da home simétricos: duas fileiras de dois cartões */
+.features{grid-template-columns:repeat(2,minmax(0,1fr));max-width:960px;margin-inline:auto}
+.features .card{min-height:100%}
+@media(max-width:640px){
+ .features{gap:12px}
+ .features .card{padding:20px 14px}
+ .features .card h3{font-size:18px}
+ .features .card p{font-size:14px}
+}
+@media(max-width:380px){
+ .features{gap:10px}
+ .features .card{padding:16px 10px}
+ .features .card h3{font-size:17px}
+ .features .card p{font-size:13px}
+}
