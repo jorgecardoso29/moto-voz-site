@@ -100,6 +100,8 @@ footer{border-top:1px solid #26221c;padding:36px 0 24px;background:#0a0a0b}
 .ev-chip.on{background:linear-gradient(135deg,#ff6a00,#ffa200);color:#fff;border-color:transparent}
 .ev-filters select{background:linear-gradient(135deg,#ff6a00,#ffa200);border:1px solid transparent;color:#fff;font-weight:800;font-size:16px;padding:9px 14px;border-radius:999px;cursor:pointer;white-space:nowrap}
 .ev-filters select option{background:#fff;color:#17130f}
+#ev-branch{display:none}
+.ev-auto-uf{color:#ffb25e;font-weight:700;font-size:14px;margin:-8px 0 18px}
 @media(min-width:901px){
  .ev-filters{flex-wrap:nowrap;gap:4px}
  .ev-filters .ev-chip{flex:1 1 auto;min-width:0;text-align:center;font-size:clamp(9.5px,.82vw,12.5px);padding:9px clamp(5px,.55vw,10px);letter-spacing:-.01em}
@@ -118,10 +120,10 @@ footer{border-top:1px solid #26221c;padding:36px 0 24px;background:#0a0a0b}
 .cal-week,.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
 .cal-grid{grid-template-rows:repeat(6,78px)}
 @media(max-width:900px){
- .ev-filters{flex-wrap:nowrap;overflow-x:auto;gap:6px;padding-bottom:6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
- .ev-filters::-webkit-scrollbar{display:none}
- .ev-filters .ev-chip{flex:0 0 auto;font-size:13px;padding:8px 12px}
- .ev-filters select{flex:0 0 auto;padding:8px 12px}
+ .ev-filters{flex-wrap:nowrap;gap:8px}
+ .ev-filters .ev-chip{display:none}
+ .ev-filters select{flex:1 1 0;min-width:0;padding:10px 8px}
+ #ev-branch{display:block}
 }
 .cal-week span{text-align:center;color:#ffe2b8;text-shadow:0 1px 4px #000;font-size:13px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:6px 0}
 .cal-cell{background:linear-gradient(180deg,rgba(28,16,8,.78),rgba(14,8,4,.72));border:1px solid rgba(255,255,255,.12);border-radius:14px;min-height:74px;padding:8px 4px;color:#cfc9bd;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;font:inherit;transition:border-color .15s,transform .15s}
@@ -462,7 +464,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
 @media(max-width:900px){
  .nav .nav-mobile{display:block}
  /* Calendário: estado fixo e visível no início da fileira, temas rolam ao lado */
- .ev-filters select{order:-1;position:sticky;left:0;z-index:2;box-shadow:10px 0 14px -6px rgba(0,0,0,.65)}
+ .ev-filters select{order:0;position:static;box-shadow:none}
  /* Top 5 da inicial: nome inteiro na primeira linha, medalhas/km na segunda */
  .rank-row{grid-template-columns:34px 38px minmax(0,1fr) auto auto;grid-template-areas:"pos foto nome pts ach" "pos foto medalhas km km";column-gap:8px}
  .rank-row .rank-km{justify-self:end}

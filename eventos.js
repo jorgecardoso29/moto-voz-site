@@ -17,6 +17,9 @@
   function starHtml(b) { var shadow = b.outline ? 'text-shadow:-1px -1px 0 ' + b.outline + ',1px -1px 0 ' + b.outline + ',-1px 1px 0 ' + b.outline + ',1px 1px 0 ' + b.outline + ';' : ''; return '<span style="color:' + b.color + ';' + shadow + '">★</span> '; }
   var TZ = 'America/Sao_Paulo';
   var events = [], branch = 'todos', uf = 'todos', cursor = null, selectedDay = null;
+  var ufTouched = false, autoUf = null;
+  var UFS = ['AC','AL','AP','AM','BA','CE','DF','ES','GO','MA','MT','MS','MG','PA','PB','PR','PE','PI','RJ','RN','RS','RO','RR','SC','SP','SE','TO'];
+  try { var savedUf = localStorage.getItem('mv-cal-uf'); if (savedUf && (savedUf === 'todos' || UFS.indexOf(savedUf) >= 0)) { uf = savedUf; ufTouched = true; } } catch (e) {}
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
     return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -112,6 +115,12 @@
         + (b === 'todos' ? 'Todos' : starHtml(BRANCH[b]) + BRANCH[b].label) + ' · ' + n + '</button>';
     }).join('');
 
+    var branchOptions = ['todos'].concat(Object.keys(BRANCH)).map(function (b) {
+      var n = b === 'todos' ? events.length : events.filter(function (e) { return branchOf(e) === b; }).length;
+      return '<option value="' + b + '"' + (branch === b ? ' selected' : '') + '>'
+        + (b === 'todos' ? 'Tipo: todos' : '★ ' + BRANCH[b].label) + ' · ' + n + '</option>';
+    }).join('');
+
     var cards = upcoming.slice(0, 60).map(function (ev) {
       var b = BRANCH[branchOf(ev)];
       return '<article class="ev-card">'
@@ -128,9 +137,11 @@
 
     root.innerHTML =
       '<div class="ev-filters">' + chips
-      + '<select id="ev-uf" aria-label="Filtrar por estado"><option value="todos">Todos os estados</option>'
+      + '<select id="ev-branch" aria-label="Filtrar por tipo de evento">' + branchOptions + '</select>'
+      + '<select id="ev-uf" aria-label="Filtrar por estado"><option value="todos"' + (uf === 'todos' ? ' selected' : '') + '>Todos os estados</option>'
       + ufs.map(function (u) { return '<option value="' + u + '"' + (uf === u ? ' selected' : '') + '>' + u + '</option>'; }).join('')
       + '</select></div>'
+      + (autoUf && uf === autoUf ? '<p class="ev-auto-uf">📍 Mostrando os eventos do seu estado (' + autoUf + '). Para ver outro, troque no filtro de estado.</p>' : '')
       + '<div class="cal"><div class="cal-head"><button type="button" id="cal-prev" aria-label="Mês anterior">‹</button>'
       + '<b>' + monthName + '</b><button type="button" id="cal-next" aria-label="Próximo mês">›</button></div>'
       + '<div class="cal-week"><span>Dom</span><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span></div>'
@@ -145,8 +156,14 @@
     root.querySelectorAll('[data-branch]').forEach(function (el) {
       el.addEventListener('click', function () { branch = el.dataset.branch; render(); });
     });
+    var selBranch = document.getElementById('ev-branch');
+    if (selBranch) selBranch.addEventListener('change', function () { branch = selBranch.value; render(); });
     var sel = document.getElementById('ev-uf');
-    if (sel) sel.addEventListener('change', function () { uf = sel.value; render(); });
+    if (sel) sel.addEventListener('change', function () {
+      uf = sel.value; ufTouched = true; autoUf = null;
+      try { localStorage.setItem('mv-cal-uf', uf); } catch (e) {}
+      render();
+    });
     document.getElementById('cal-prev').addEventListener('click', function () { cursor.setMonth(cursor.getMonth() - 1); render(); });
     document.getElementById('cal-next').addEventListener('click', function () { cursor.setMonth(cursor.getMonth() + 1); render(); });
     root.querySelectorAll('[data-day]').forEach(function (el) {
@@ -158,6 +175,28 @@
     if (clear) clear.addEventListener('click', function () { selectedDay = null; render(); });
   }
 
+  // Estado do visitante pelo IP (só a UF é usada). Se ele já escolheu um
+  // estado antes, a escolha dele manda e nada é detectado de novo.
+  function detectUf() {
+    if (ufTouched) return;
+    function apply(code, country) {
+      if (ufTouched || country !== 'BR' || UFS.indexOf(code) < 0) return false;
+      if (!events.some(function (e) { return e.uf === code; })) return true;
+      uf = code; autoUf = code; render();
+      return true;
+    }
+    function ask(url, pick) {
+      var ctrl = ('AbortController' in window) ? new AbortController() : null;
+      var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 4500) : null;
+      return fetch(url, ctrl ? { signal: ctrl.signal } : {})
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (d) { if (timer) clearTimeout(timer); var v = pick(d); return apply(v[0], v[1]); });
+    }
+    ask('https://ipwho.is/', function (d) { return [d.region_code, d.country_code]; })
+      .catch(function () { return ask('https://ipapi.co/json/', function (d) { return [d.region_code, d.country_code]; }); })
+      .catch(function () { /* sem detecção: fica Todos os estados */ });
+  }
+
   root.innerHTML = '<p class="sub">Carregando os eventos do aplicativo…</p>';
   fetch('eventos.json', { cache: 'no-cache' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -166,6 +205,7 @@
       var now = new Date();
       cursor = new Date(now.getFullYear(), now.getMonth(), 1);
       render();
+      detectUf();
     })
     .catch(function () {
       root.innerHTML = '<p class="sub">Não consegui carregar os eventos agora. '
