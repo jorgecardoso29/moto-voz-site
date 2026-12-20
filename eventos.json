@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-20T06:34:43.870Z",
+ "updatedAt": "2026-12-20T13:31:01.889Z",
  "source": "https://motovoz.com.br/api/public-places",
- "count": 380,
+ "count": 410,
  "stats": {
-  "totalPlaces": 2422,
-  "totalEvents": 384,
+  "totalPlaces": 2535,
+  "totalEvents": 414,
   "categories": {
-   "Mirante": 156,
-   "Ponto de visitação": 586,
-   "Praia": 222,
-   "Cachoeira": 192,
-   "Evento": 384,
-   "Motoclube": 836,
+   "Mirante": 168,
+   "Ponto de visitação": 615,
+   "Praia": 234,
+   "Cachoeira": 204,
+   "Evento": 414,
+   "Motoclube": 854,
    "Monumento Biker": 46
   }
  },
@@ -160,6 +160,32 @@
    "banner": "banners/79164149-b076-4179-a9e4-1956b16a323c-1797301500000.jpg"
   },
   {
+   "id": "3fcf54d3-34fb-4673-a5ff-4cdd865e40ef",
+   "name": "Universo Paralello 19ª edição — Ituberá/BA",
+   "description": "27/12/2026 a 04/01/2027, Praia de Pratigi, Ituberá/BA. Festival de música eletrônica, tema Brasilidades, ingressos esgotados. Fonte oficial: https://www.instagram.com/p/DhIa6NIqC2O/",
+   "branch": "rock",
+   "startAt": 1798340400000,
+   "endAt": 1799117999000,
+   "lat": -13.72888,
+   "lng": -39.14006,
+   "uf": "BA",
+   "imageUrl": "https://motovoz.com.br/api/public-places/3fcf54d3-34fb-4673-a5ff-4cdd865e40ef/image?v=1797771072203",
+   "banner": "banners/3fcf54d3-34fb-4673-a5ff-4cdd865e40ef-1797771072203.jpg"
+  },
+  {
+   "id": "be557dc3-3b0b-4ad3-b61e-2b77d428e121",
+   "name": "Festival Virada Salvador 2027 — Salvador/BA",
+   "description": "30/12/2026 a 03/01/2027, Arena O Canto da Cidade, Boca do Rio, Salvador/BA. Réveillon gratuito da Prefeitura de Salvador. Fonte oficial: https://www.instagram.com/p/DfUmXp0iKPD/",
+   "branch": "rock",
+   "startAt": 1798599600000,
+   "endAt": 1799031599000,
+   "lat": -12.98044,
+   "lng": -38.43164,
+   "uf": "BA",
+   "imageUrl": "https://motovoz.com.br/api/public-places/be557dc3-3b0b-4ad3-b61e-2b77d428e121/image?v=1797771072203",
+   "banner": "banners/be557dc3-3b0b-4ad3-b61e-2b77d428e121-1797771072203.jpg"
+  },
+  {
    "id": "657da5d5-75f1-4ae7-b9da-77198b732abd",
    "name": "Mega Réveillon da Pisa 2027 — Porto Velho/RO",
    "description": "31 de dezembro de 2026 às 22h, Clube da OAB Rondônia (Av. Rio de Janeiro, 6202, Lagoinha), Porto Velho/RO. Dois palcos, open bar/food no setor Privilege. Fonte: Sympla (Pisa Festival @pisa.festival). Fonte: https://www.sympla.com.br/evento/mega-reveillon-da-pisa-2027-canal-remix-2-palcos/3667290",
@@ -210,6 +236,19 @@
    "uf": "PB",
    "imageUrl": "https://motovoz.com.br/api/public-places/35f18f5c-f679-4805-a930-dbb5023e9eea/image?v=1797684486485",
    "banner": "banners/35f18f5c-f679-4805-a930-dbb5023e9eea-1797684486485.jpg"
+  },
+  {
+   "id": "22ae559b-03a8-496a-820e-427d64236341",
+   "name": "Folia de Reis 2027 — Leme/SP",
+   "description": "6 de janeiro de 2027, Praça Rui Barbosa, em frente ao Santuário São Manoel e Nossa Senhora Aparecida, Leme/SP (coordenada do centro). Apresentação da Companhia de Folia de Reis Estrela Guia a partir das 19h. Fonte oficial: https://www.leme.sp.gov.br/noticia/folia-de-reis-2027-encerra-os-festejos-de-fim-de-ano-em-leme",
+   "branch": "religiao",
+   "startAt": 1799204400000,
+   "endAt": 1799290799000,
+   "lat": -22.18274,
+   "lng": -47.38685,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/22ae559b-03a8-496a-820e-427d64236341/image?v=1797770913652",
+   "banner": "banners/22ae559b-03a8-496a-820e-427d64236341-1797770913652.jpg"
   },
   {
    "id": "e1cc2898-f171-43e9-84c9-820cbc7259fd",
@@ -327,6 +366,19 @@
    "uf": "PA",
    "imageUrl": "https://motovoz.com.br/api/public-places/35225912-9c56-415b-a73a-4b29aebb3c95/image?v=1797488756907",
    "banner": "banners/35225912-9c56-415b-a73a-4b29aebb3c95-1797488756907.jpg"
+  },
+  {
+   "id": "d085bfa6-65d2-4ab6-8ab4-c3b6255b1a62",
+   "name": "Tradicional Festa de Santos Reis 2027 — Natércia/MG",
+   "description": "9 de janeiro de 2027, Bairro São Bernardo, Natércia/MG (coordenada do centro da cidade). Chegada da Folia de Reis e shows a partir das 19h. Fonte oficial: https://natercia.mg.gov.br/%f0%9f%8e%b6%f0%9f%91%91-tradicional-festa-de-santos-reis-no-bairro-sao-bernardo-%e2%9c%a8/",
+   "branch": "religiao",
+   "startAt": 1799463600000,
+   "endAt": 1799549999000,
+   "lat": -22.11918,
+   "lng": -45.51298,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/d085bfa6-65d2-4ab6-8ab4-c3b6255b1a62/image?v=1797770913652",
+   "banner": "banners/d085bfa6-65d2-4ab6-8ab4-c3b6255b1a62-1797770913652.jpg"
   },
   {
    "id": "70fc7620-c0f8-4102-929a-6a84c1cf4fc6",
@@ -511,6 +563,19 @@
    "banner": "banners/2c946820-963b-485a-b632-942904cf0656-1797684592307.jpg"
   },
   {
+   "id": "dc1830c4-1aaf-4405-8516-e9941d517f8c",
+   "name": "31ª Festa do Peão de Santa Cruz do Rio Pardo — Santa Cruz do Rio Pardo/SP",
+   "description": "14 a 17/01/2027, Recinto de Exposições José Rosso, Santa Cruz do Rio Pardo/SP. Rodeio e shows, organização Marrero Rodeio. Fonte oficial: https://www.instagram.com/p/DfYoWw-xyRR/",
+   "branch": "feiras",
+   "startAt": 1799895600000,
+   "endAt": 1800241199000,
+   "lat": -22.89693,
+   "lng": -49.63322,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/dc1830c4-1aaf-4405-8516-e9941d517f8c/image?v=1797771072203",
+   "banner": "banners/dc1830c4-1aaf-4405-8516-e9941d517f8c-1797771072203.jpg"
+  },
+  {
    "id": "7e061c59-f58b-4f6e-9998-7b32f60de6f5",
    "name": "Paulista Motofest — Paulista/PE",
    "description": "De 14 a 17 de janeiro de 2027, em Local ainda não divulgado, Paulista/PE. Festival de motociclismo promovido pela Prefeitura de Paulista, na Região Metropolitana do Recife, com passeio motociclístico e programação musical. O local da edição de 2027 ainda não foi divulgado. Fonte: https://www.instagram.com/p/DgxRxI4sWAm/",
@@ -613,6 +678,32 @@
    "uf": "SP",
    "imageUrl": "https://motovoz.com.br/api/public-places/19c34185-eb33-42b2-b63a-9d9e06b75d1e/image?v=1797598259024",
    "banner": "banners/19c34185-eb33-42b2-b63a-9d9e06b75d1e-1797598259024.jpg"
+  },
+  {
+   "id": "9c3fabde-132b-4fb1-ab96-0d8a04aab87e",
+   "name": "1º Motorock Machado — Machado/MG",
+   "description": "De 15 a 17 de janeiro de 2027, na Prainha (Pista de Kart), Machado/MG (coordenada do centro da cidade). Primeiro Motorock de Machado, com mais de 20 bandas, camping e praça de gastronomia. Fonte oficial: https://www.fetimoto.com.br/eventos?page=1",
+   "branch": "moto",
+   "startAt": 1799982000000,
+   "endAt": 1800241199000,
+   "lat": -21.67465,
+   "lng": -45.91914,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/9c3fabde-132b-4fb1-ab96-0d8a04aab87e/image?v=1797770764659",
+   "banner": "banners/9c3fabde-132b-4fb1-ab96-0d8a04aab87e-1797770764659.jpg"
+  },
+  {
+   "id": "f3bc4d22-99e3-4ecb-b8d8-73b038956f87",
+   "name": "Aniversário de Almenara 89 anos / Micareta — Almenara/MG",
+   "description": "15 a 17/01/2027, Almenara/MG (coordenadas do centro da cidade). Festa de aniversário da cidade com micareta de rua. Fonte oficial: https://www.almenara.mg.gov.br/noticia/detalhe/2416",
+   "branch": "rock",
+   "startAt": 1799982000000,
+   "endAt": 1800241199000,
+   "lat": -16.17875,
+   "lng": -40.69455,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/f3bc4d22-99e3-4ecb-b8d8-73b038956f87/image?v=1797771072203",
+   "banner": "banners/f3bc4d22-99e3-4ecb-b8d8-73b038956f87-1797771072203.jpg"
   },
   {
    "id": "1674afe2-5939-4d77-a0e5-2baeb1b63c8f",
@@ -743,6 +834,19 @@
    "uf": "SP",
    "imageUrl": "https://motovoz.com.br/api/public-places/43ae9f26-f0dc-4bce-bdcb-fa03517f87c5/image?v=1797684399514",
    "banner": "banners/43ae9f26-f0dc-4bce-bdcb-fa03517f87c5-1797684399514.jpg"
+  },
+  {
+   "id": "bf1bf99c-a69f-4724-9d40-41d97b5555f7",
+   "name": "Festa do Padroeiro São Sebastião (Comunidade do Alagamar) 2027 — São João do Car",
+   "description": "16 de janeiro de 2027, Comunidade do Alagamar, São João do Cariri/PB (coordenada do centro da cidade). Festa tradicional de São Sebastião com apresentações musicais. Fonte oficial: https://saojoaodocariri.pb.gov.br/noticias/comunidade-do-alagamar-celebra-festa-de-sao-sebastiao-em-16-de-janeiro-de-2027",
+   "branch": "religiao",
+   "startAt": 1800068400000,
+   "endAt": 1800154799000,
+   "lat": -7.38459,
+   "lng": -36.52794,
+   "uf": "PB",
+   "imageUrl": "https://motovoz.com.br/api/public-places/bf1bf99c-a69f-4724-9d40-41d97b5555f7/image?v=1797770913652",
+   "banner": "banners/bf1bf99c-a69f-4724-9d40-41d97b5555f7-1797770913652.jpg"
   },
   {
    "id": "b9468501-019c-4a71-b298-35475dc0ea46",
@@ -1291,6 +1395,19 @@
    "banner": "banners/11658004-ec8f-4528-bd6b-b47260c30e15-1797684399514.jpg"
   },
   {
+   "id": "0929eb9b-2eb5-44b7-82db-00c5ca6f3a2d",
+   "name": "Corrida e Caminhada Parkinson em Movimento 2027 — São Paulo/SP",
+   "description": "30 de janeiro de 2027, Parque do Ibirapuera, São Paulo/SP. Corrida e caminhada de inclusão, informação e solidariedade em apoio às pessoas com Parkinson. Fonte oficial: https://www.ticketsports.com.br/en/corrida-e-caminhada-parkinson-em-movimento-88974",
+   "branch": "solidario",
+   "startAt": 1801278000000,
+   "endAt": 1801364399000,
+   "lat": -23.5882,
+   "lng": -46.65657,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/0929eb9b-2eb5-44b7-82db-00c5ca6f3a2d/image?v=1797770913652",
+   "banner": "banners/0929eb9b-2eb5-44b7-82db-00c5ca6f3a2d-1797770913652.jpg"
+  },
+  {
    "id": "e7d3724f-2547-4940-870c-87d47e8c79d2",
    "name": "CenaBR Festival 2027 — São Paulo/SP",
    "description": "30 de janeiro de 2027, a partir das 14h, no Komplexo Tempo (Av. Henry Ford, 511, Parque da Mooca), São Paulo/SP. Festival de rock, indie, punk e hardcore nacional com mais de 20 atrações em 2 palcos: Braza, Terno Rei, Rancore, Dead Fish, Gloria, Dance of Days, Fake Number (reunião) e mais. Fonte: https://www.clubedoingresso.com/evento/cenabr-festival-2027",
@@ -1577,6 +1694,19 @@
    "banner": "banners/1f22f3ad-0dec-44cc-9e66-6eabf07157d5-1797035565432.jpg"
   },
   {
+   "id": "c9a13b48-f8ac-4d88-a6f9-e0bc28e250a5",
+   "name": "13º Aniversário PCM Motoclube — Santa Luzia/MG",
+   "description": "13 de fevereiro de 2027, no Bar do Liu, Avenida Antônio de Pinho Tavares, 72, Cristina A, Santa Luzia/MG. Aniversário do PCM Motoclube com show da Banda Ponto BR, churrasco 0800 e entrega de troféus. Fonte oficial: https://www.fetimoto.com.br/eventos?page=2",
+   "branch": "moto",
+   "startAt": 1802487600000,
+   "endAt": 1802573999000,
+   "lat": -19.78248,
+   "lng": -43.92736,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/c9a13b48-f8ac-4d88-a6f9-e0bc28e250a5/image?v=1797770764659",
+   "banner": "banners/c9a13b48-f8ac-4d88-a6f9-e0bc28e250a5-1797770764659.jpg"
+  },
+  {
    "id": "b7ddc3a8-5e79-4f09-b268-9aa464c9b758",
    "name": "8ª Confraternização Irmandade Velho Oeste — Xaxim",
    "description": "13 de fevereiro de 2027. Confraternização do MG Irmandade Velho Oeste na Praça Frei Bruno, Xaxim/SC, com Silver Machine, Se7entista e Kambimania e apoio da Prefeitura de Xaxim. Fonte: facebook.com/mgirmandadevelhooeste.",
@@ -1653,6 +1783,45 @@
    "uf": "RJ",
    "imageUrl": "https://motovoz.com.br/api/public-places/34655482-0fce-47d0-ab45-f9bc0b8a8b87/image?v=1797035565432",
    "banner": "banners/34655482-0fce-47d0-ab45-f9bc0b8a8b87-1797035565432.jpg"
+  },
+  {
+   "id": "ab08187f-2a55-488a-8563-4a2a259323e8",
+   "name": "3º Santana Motofest — Santana da Boa Vista/RS",
+   "description": "De 20 a 21 de fevereiro de 2027, no Parque Municipal Toca da Tigra, Santana da Boa Vista/RS. Encontro de motociclistas com estrutura de acampamento e lema Zoeira? Tô fora!. Fonte oficial: https://www.fetimoto.com.br/eventos?page=2",
+   "branch": "moto",
+   "startAt": 1803092400000,
+   "endAt": 1803265199000,
+   "lat": -30.86692,
+   "lng": -53.09077,
+   "uf": "RS",
+   "imageUrl": "https://motovoz.com.br/api/public-places/ab08187f-2a55-488a-8563-4a2a259323e8/image?v=1797770764659",
+   "banner": "banners/ab08187f-2a55-488a-8563-4a2a259323e8-1797770764659.jpg"
+  },
+  {
+   "id": "d23fad61-dfc7-4050-a525-98ecb077707e",
+   "name": "5º Moto Rock Gaúcho — Picada Café/RS",
+   "description": "20 de fevereiro de 2027, em Picada Café/RS (local exato não divulgado no cartaz; coordenada do centro da cidade). Quinta edição do encontro organizado pelo motoclube Anjos da Serra. Fonte oficial: https://www.fetimoto.com.br/eventos?page=2",
+   "branch": "moto",
+   "startAt": 1803092400000,
+   "endAt": 1803178799000,
+   "lat": -29.45213,
+   "lng": -51.13144,
+   "uf": "RS",
+   "imageUrl": "https://motovoz.com.br/api/public-places/d23fad61-dfc7-4050-a525-98ecb077707e/image?v=1797770764659",
+   "banner": "banners/d23fad61-dfc7-4050-a525-98ecb077707e-1797770764659.jpg"
+  },
+  {
+   "id": "7118c8c1-c6ca-4bd9-9a11-c618e91169e7",
+   "name": "9º Encontro de Veículos Antigos — Rolante/RS",
+   "description": "De 20 a 21 de fevereiro de 2027, na Rua Coberta (pré-evento no Parque da Kuchenfest), Rolante/RS (coordenada do centro da cidade). Encontro de veículos antigos do grupo Fora de Ponto, com shows ao vivo e camping gratuito. Fonte oficial: https://www.fetimoto.com.br/eventos?page=2",
+   "branch": "carros",
+   "startAt": 1803092400000,
+   "endAt": 1803265199000,
+   "lat": -29.64268,
+   "lng": -50.55549,
+   "uf": "RS",
+   "imageUrl": "https://motovoz.com.br/api/public-places/7118c8c1-c6ca-4bd9-9a11-c618e91169e7/image?v=1797770764659",
+   "banner": "banners/7118c8c1-c6ca-4bd9-9a11-c618e91169e7-1797770764659.jpg"
   },
   {
    "id": "45f6d58a-1da4-4781-959b-1364283531d5",
@@ -1785,6 +1954,19 @@
    "banner": "banners/38c83b2c-fd71-4d1b-b614-a9cc031474dc-1797488718613.jpg"
   },
   {
+   "id": "d9f77d36-3832-47d1-8271-09d1be438702",
+   "name": "18º Festival Brasileiro da Cerveja 2027 — Blumenau/SC",
+   "description": "3 a 6 de março de 2027, Parque Vila Germânica (Rua Alberto Stein, 199), Blumenau/SC. Festival com cervejarias, gastronomia regional de oito estabelecimentos e música brasileira. Fonte oficial: https://www.turismoblumenau.com.br/festival-brasileiro-da-cerveja-reune-mais-de-150-cervejarias-e-300-rotulos-em-blumenau-em-2027/",
+   "branch": "comida",
+   "startAt": 1804042800000,
+   "endAt": 1804388399000,
+   "lat": -26.91564,
+   "lng": -49.08477,
+   "uf": "SC",
+   "imageUrl": "https://motovoz.com.br/api/public-places/d9f77d36-3832-47d1-8271-09d1be438702/image?v=1797770913652",
+   "banner": "banners/d9f77d36-3832-47d1-8271-09d1be438702-1797770913652.jpg"
+  },
+  {
    "id": "aa3d8801-c98f-45fc-a2ec-92949bf318d0",
    "name": "27º Encontro Nacional de Motociclistas de Barbacena",
    "description": "4 a 7 de março de 2027. Encontro nacional tradicional na Praça de Santo Antônio, Barbacena/MG, organizado pela AMI-BQ: música ao vivo, camping e praça de alimentação. Fonte: instagram.com/ami_bq2005.",
@@ -1850,6 +2032,19 @@
    "banner": "banners/f86b3a54-98d3-4c5e-b6d0-2bd1924a94af-1797510700861.jpg"
   },
   {
+   "id": "68d46c1e-ee45-44e2-b721-3187f535070e",
+   "name": "20º Aniversário Tigres MC Guerreiros Brasil — Matão/SP",
+   "description": "De 5 a 6 de março de 2027, no Clube de Campo Metalúrgicos de Matão, Rodovia Brigadeiro Faria Lima, km 298, Matão/SP. Aniversário do Tigres MC com bandas de rock, café da manhã 0800, camping e praça de alimentação. Fonte oficial: https://www.fetimoto.com.br/eventos?page=3",
+   "branch": "moto",
+   "startAt": 1804215600000,
+   "endAt": 1804388399000,
+   "lat": -21.63768,
+   "lng": -48.33667,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/68d46c1e-ee45-44e2-b721-3187f535070e/image?v=1797770764659",
+   "banner": "banners/68d46c1e-ee45-44e2-b721-3187f535070e-1797770764659.jpg"
+  },
+  {
    "id": "4bdd3d03-3594-4bef-8c26-5bd7549b2a85",
    "name": "20º Aniversário Tigres Guerreiros MC — Matão",
    "description": "5 e 6 de março de 2027. Aniversário de 20 anos do Tigres Guerreiros MC Brasil no Clube de Campo Metalúrgicos de Matão, Rodovia Brigadeiro Faria Lima km 298, Matão/SP: bandas de rock, café da manhã 0800 e camping. Entrada R$ 15, parte para a ONG Amor sem Raça. Fonte: instagram.com/tigresguerreirosmc_mataosp.",
@@ -1900,6 +2095,19 @@
    "uf": "RS",
    "imageUrl": "https://motovoz.com.br/api/public-places/48771ce4-166d-4401-b473-abb8e8c07185/image?v=1797488775433",
    "banner": "banners/48771ce4-166d-4401-b473-abb8e8c07185-1797488775433.jpg"
+  },
+  {
+   "id": "f60e66ef-ec92-4466-94f6-afc8207dffc5",
+   "name": "4º Moto Acampamento Guardiões — Casca/RS",
+   "description": "6 de março de 2027, na Vila Evangelista, Casca/RS. Moto acampamento do Moto Clube Guardiões, com estrutura de camping para a comunidade motociclista. Fonte oficial: https://www.fetimoto.com.br/eventos?page=3",
+   "branch": "moto",
+   "startAt": 1804302000000,
+   "endAt": 1804388399000,
+   "lat": -28.63875,
+   "lng": -51.93936,
+   "uf": "RS",
+   "imageUrl": "https://motovoz.com.br/api/public-places/f60e66ef-ec92-4466-94f6-afc8207dffc5/image?v=1797770764659",
+   "banner": "banners/f60e66ef-ec92-4466-94f6-afc8207dffc5-1797770764659.jpg"
   },
   {
    "id": "7155ca87-8abe-4a06-9b96-9018396f5908",
@@ -2019,6 +2227,19 @@
    "banner": "banners/596821ba-0a8b-4f0a-a052-2ff168c5ef23-1797510700863.jpg"
   },
   {
+   "id": "00711233-4ee9-4461-8e0a-1fa9f43a5da1",
+   "name": "51ª Festa do Peão de Colorado — Colorado/PR",
+   "description": "12, 13 e 18 a 21/03/2027, Parque de Rodeios Benedito Ignácio Ribeiro, Colorado/PR. Rodeio e shows em seis noites. Fonte oficial: https://www.instagram.com/p/DhGjrJCO8yc/",
+   "branch": "feiras",
+   "startAt": 1804820400000,
+   "endAt": 1805684399000,
+   "lat": -22.84041,
+   "lng": -51.9912,
+   "uf": "PR",
+   "imageUrl": "https://motovoz.com.br/api/public-places/00711233-4ee9-4461-8e0a-1fa9f43a5da1/image?v=1797771072203",
+   "banner": "banners/00711233-4ee9-4461-8e0a-1fa9f43a5da1-1797771072203.jpg"
+  },
+  {
    "id": "67304715-2986-492d-9bc8-943ed04a2844",
    "name": "30º Moto Lagoa — São Lourenço do Sul",
    "description": "12, 13 e 14 de março de 2027. Edição de 30 anos do encontro tradicional na orla de São Lourenço do Sul/RS. Fonte: instagram.com/motolagoa.",
@@ -2095,6 +2316,19 @@
    "uf": "SC",
    "imageUrl": "https://motovoz.com.br/api/public-places/c8c37e39-171c-4625-80f7-c1ba7c9f8b4d/image?v=1797598563332",
    "banner": "banners/c8c37e39-171c-4625-80f7-c1ba7c9f8b4d-1797598563332.jpg"
+  },
+  {
+   "id": "cf354af7-9c81-4fd0-a215-afe4793cf088",
+   "name": "Encontro de Todas as Tribos — Santo Antônio da Patrulha/RS",
+   "description": "De 13 a 14 de março de 2027, em Santo Antônio da Patrulha/RS (local exato não divulgado no cartaz; coordenada do centro da cidade). Encontro automotivo com carros rebaixados, carros antigos e motos, shows com bandas e DJs. Fonte oficial: https://www.fetimoto.com.br/eventos?page=3",
+   "branch": "carros",
+   "startAt": 1804906800000,
+   "endAt": 1805079599000,
+   "lat": -29.83002,
+   "lng": -50.52181,
+   "uf": "RS",
+   "imageUrl": "https://motovoz.com.br/api/public-places/cf354af7-9c81-4fd0-a215-afe4793cf088/image?v=1797770764659",
+   "banner": "banners/cf354af7-9c81-4fd0-a215-afe4793cf088-1797770764659.jpg"
   },
   {
    "id": "e7d9665d-8921-495f-b069-387f55a935ad",
@@ -2279,6 +2513,19 @@
    "banner": "banners/46fab303-d36c-4425-9cfe-4d644e4f3ddc-1797510701026.jpg"
   },
   {
+   "id": "e2caaca7-7912-4f1d-8176-a615b2b866d3",
+   "name": "4º Motofest e 14º Aniversário Amigos do Rei — Miracema/RJ",
+   "description": "20 de março de 2027, na Avenida Antônio Mendes Linhares, 155, Miracema/RJ. Motofest do Amigos do Rei Moto Clube com camping coberto, almoço 0800 e bandas de rock. Fonte oficial: https://www.fetimoto.com.br/eventos?page=3",
+   "branch": "moto",
+   "startAt": 1805511600000,
+   "endAt": 1805597999000,
+   "lat": -21.41154,
+   "lng": -42.19279,
+   "uf": "RJ",
+   "imageUrl": "https://motovoz.com.br/api/public-places/e2caaca7-7912-4f1d-8176-a615b2b866d3/image?v=1797770764659",
+   "banner": "banners/e2caaca7-7912-4f1d-8176-a615b2b866d3-1797770764659.jpg"
+  },
+  {
    "id": "3cbe56eb-053c-40f1-b32d-4520cef15ffe",
    "name": "9º Encontro de Veículos Antigos de Campos Novos — Campos Novos/SC",
    "description": "20 e 21 de março de 2027, na Praça Lauro Müller, Campos Novos/SC. Organização do Lendas Car Club (@lendascarclub). Fonte: https://www.facebook.com/extraclassicos/posts/pfbid021bQs2XMJTfSEU4gEJa1honFC3GteBQJFd1TXPWYfXqGQrAxaZuTmBb4b59PZFSLal",
@@ -2394,6 +2641,32 @@
    "uf": "ES",
    "imageUrl": "https://motovoz.com.br/api/public-places/e4db1157-c6a2-4bbf-93d2-39c40ff108cc/image?v=1797598259024",
    "banner": "banners/e4db1157-c6a2-4bbf-93d2-39c40ff108cc-1797598259024.jpg"
+  },
+  {
+   "id": "cb6fcc40-8a45-4871-b482-cc454e8f9da3",
+   "name": "Corrida e Caminhada pela Inclusão SP 2027 (Instituto Olga Kos) — São Paulo/SP",
+   "description": "28 de março de 2027, arredores do Parque do Ibirapuera, São Paulo/SP. Prova do Instituto Olga Kos pela inclusão de pessoas com deficiência intelectual, em alusão ao Dia Internacional da Síndrome de Down. Fonte oficial: https://www.ticketsports.com.br/e/corrida-e-caminhada-pela-inclusao-sp-2027-89052",
+   "branch": "solidario",
+   "startAt": 1806202800000,
+   "endAt": 1806289199000,
+   "lat": -23.5882,
+   "lng": -46.65657,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/cb6fcc40-8a45-4871-b482-cc454e8f9da3/image?v=1797770913652",
+   "banner": "banners/cb6fcc40-8a45-4871-b482-cc454e8f9da3-1797770913652.jpg"
+  },
+  {
+   "id": "6d5d55b9-6fc5-49ea-a3ce-dfb174518713",
+   "name": "40ª Festa do Peão de Monte Sião — Monte Sião/MG",
+   "description": "01 a 03/04/2027, Monte Sião/MG (coordenadas do centro da cidade). Festa do peão com rodeio e shows. Fonte oficial: https://www.instagram.com/p/DggFPlzqKOr/",
+   "branch": "feiras",
+   "startAt": 1806548400000,
+   "endAt": 1806807599000,
+   "lat": -22.43269,
+   "lng": -46.5722,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/6d5d55b9-6fc5-49ea-a3ce-dfb174518713/image?v=1797771072203",
+   "banner": "banners/6d5d55b9-6fc5-49ea-a3ce-dfb174518713-1797771072203.jpg"
   },
   {
    "id": "d85455d3-6f7b-484a-a246-c390faa666c0",
@@ -2552,6 +2825,19 @@
    "banner": "banners/3f8533cc-c439-41b1-b0c0-fb568d5c60d0-1797510700937.jpg"
   },
   {
+   "id": "8e62148b-ad89-41c7-9a9e-dbda53d5e948",
+   "name": "Festa do Peão de Paulínia 2027 — Paulínia/SP",
+   "description": "09 a 17/04/2027, Paulínia/SP (coordenadas do centro da cidade). Festa do peão com rodeio e shows em dois fins de semana. Fonte oficial: https://www.instagram.com/p/DhBnqHzz9lx/",
+   "branch": "feiras",
+   "startAt": 1807239600000,
+   "endAt": 1808017199000,
+   "lat": -22.76396,
+   "lng": -47.15158,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/8e62148b-ad89-41c7-9a9e-dbda53d5e948/image?v=1797771072203",
+   "banner": "banners/8e62148b-ad89-41c7-9a9e-dbda53d5e948-1797771072203.jpg"
+  },
+  {
    "id": "a5ae0b64-0cc9-40b5-909c-1b05d7389435",
    "name": "Gramado Sobre Rodas — Gramado/RS",
    "description": "9, 10 e 11 de abril de 2027, no Centro de Eventos Tomasini (RS-235, km 31, Carazal), em Gramado/RS. Salão de exposição de veículos clássicos, leilão automotivo (10/04), conhecimento e negócios; 1º evento do Circuito Sul-Brasileiro de Leilões de Veículos Clássicos. Fonte: https://www.instagram.com/reel/Dg7aHMLhlHC/",
@@ -2667,6 +2953,19 @@
    "uf": "PE",
    "imageUrl": "https://motovoz.com.br/api/public-places/386f882e-692d-443c-8d95-c32a82c00869/image?v=1797488763876",
    "banner": "banners/386f882e-692d-443c-8d95-c32a82c00869-1797488763876.jpg"
+  },
+  {
+   "id": "0d00d818-334b-47fc-a421-f33fe96a1a1b",
+   "name": "3ª ExpoAgro Corupá — Corupá/SC",
+   "description": "15 a 18/04/2027, Seminário Sagrado Coração de Jesus, Corupá/SC (coordenadas do centro da cidade). Feira agrícola e industrial nos 130 anos da cidade, com rodeio e shows. Fonte oficial: https://www.instagram.com/p/DgyWEttkRZX/",
+   "branch": "feiras",
+   "startAt": 1807758000000,
+   "endAt": 1808103599000,
+   "lat": -26.42618,
+   "lng": -49.24277,
+   "uf": "SC",
+   "imageUrl": "https://motovoz.com.br/api/public-places/0d00d818-334b-47fc-a421-f33fe96a1a1b/image?v=1797771072203",
+   "banner": "banners/0d00d818-334b-47fc-a421-f33fe96a1a1b-1797771072203.jpg"
   },
   {
    "id": "db80075c-804a-42a5-8d4f-7c28ddbe5a60",
@@ -2916,6 +3215,19 @@
    "banner": "banners/1feaa657-6a49-4b1a-bb1b-f6750b06ea17-1797373819976.jpg"
   },
   {
+   "id": "0ea8edef-885d-4beb-8024-397aa1183e6d",
+   "name": "4ª Rotary Move — Movimento pela Saúde 2027 — Guarulhos/SP",
+   "description": "25 de abril de 2027, região da Vila Augusta (local provisório, sujeito a confirmação), Guarulhos/SP. Corrida e caminhada do Rotary Club de Guarulhos Vila Galvão com ação solidária de arrecadação de alimentos. Fonte oficial: https://www.esporte3.com.br/evento/4a-rotary-move-movimento-pela-saude-416",
+   "branch": "solidario",
+   "startAt": 1808622000000,
+   "endAt": 1808708399000,
+   "lat": -23.48102,
+   "lng": -46.54721,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/0ea8edef-885d-4beb-8024-397aa1183e6d/image?v=1797770913652",
+   "banner": "banners/0ea8edef-885d-4beb-8024-397aa1183e6d-1797770913652.jpg"
+  },
+  {
    "id": "0a0c298e-4a16-4277-a95c-ed4387b5c4ba",
    "name": "Agrishow 2027 — Ribeirão Preto/SP",
    "description": "De 26 a 30 de abril de 2027, das 8h às 18h, na Rod. Prefeito Antônio Duarte Nogueira, km 321, em Ribeirão Preto/SP. Uma das maiores feiras de tecnologia agrícola do Brasil, com máquinas, inovações e expositores do agro. Fonte: https://www.agrishow.com.br/en/visit/frequently-questions/",
@@ -3161,6 +3473,19 @@
    "uf": "MT",
    "imageUrl": "https://motovoz.com.br/api/public-places/b5f4bed3-a41d-4a58-811e-6556ea7fafa0/image?v=1797488697295",
    "banner": "banners/b5f4bed3-a41d-4a58-811e-6556ea7fafa0-1797488697295.jpg"
+  },
+  {
+   "id": "f5091934-a35c-48ef-ae9f-8f31a2ef6bb2",
+   "name": "11º Olímpia Rodeo Festival — Olímpia/SP",
+   "description": "06 a 08/05/2027, Olímpia/SP (coordenadas do centro da cidade). Rodeio e shows. Fonte oficial: https://www.instagram.com/p/DehTfObyaSz/",
+   "branch": "feiras",
+   "startAt": 1809572400000,
+   "endAt": 1809831599000,
+   "lat": -20.73792,
+   "lng": -48.91097,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/f5091934-a35c-48ef-ae9f-8f31a2ef6bb2/image?v=1797771072203",
+   "banner": "banners/f5091934-a35c-48ef-ae9f-8f31a2ef6bb2-1797771072203.jpg"
   },
   {
    "id": "dc9a85f5-d1dd-4a3d-ac3b-f8cee379314d",
@@ -3514,6 +3839,19 @@
    "banner": "banners/c7d777cf-8540-4b43-9952-c988f5870fbf-1797373819976.jpg"
   },
   {
+   "id": "eb15460b-ccac-4d4f-a9fd-25907227cedd",
+   "name": "Jaboticabal Rodeio Show 2027 — Jaboticabal/SP",
+   "description": "20 a 22/05/2027, Jaboticabal/SP (coordenadas do centro da cidade). Rodeio e shows. Fonte oficial: https://www.instagram.com/p/Dg5g4uuNp5r/",
+   "branch": "feiras",
+   "startAt": 1810782000000,
+   "endAt": 1811041199000,
+   "lat": -21.25518,
+   "lng": -48.32244,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/eb15460b-ccac-4d4f-a9fd-25907227cedd/image?v=1797771072203",
+   "banner": "banners/eb15460b-ccac-4d4f-a9fd-25907227cedd-1797771072203.jpg"
+  },
+  {
    "id": "afb7fda1-b597-44bb-aad6-2e42a606a1b2",
    "name": "Arcoverde Moto Festival — Arcoverde/PE",
    "description": "De 20 a 23 de maio de 2027, em Praça Winston Siqueira, Arcoverde/PE. Festival de motociclismo realizado pela Prefeitura de Arcoverde no Sertão pernambucano, com quatro dias de programação na Praça Winston Siqueira. Fonte: https://www.instagram.com/p/Dg8fpOpSGmE/",
@@ -3657,6 +3995,19 @@
    "banner": "banners/4c845b23-3317-40a0-962c-7c43ccb7309b-1797675828080.jpg"
   },
   {
+   "id": "40938ad7-eb2b-4e23-ad24-64779258f059",
+   "name": "18º Encontro Nacional de Motociclistas em Manhuaçu — Manhuaçu/MG",
+   "description": "De 28 a 30 de maio de 2027, em Manhuaçu/MG (local exato não divulgado no cartaz; coordenada do centro da cidade). Encontro nacional da Associação de Motociclistas de Manhuaçu e Região (AMMAR), com shows de rock, expositores e camping coberto. Fonte oficial: https://www.fetimoto.com.br/eventos?page=5",
+   "branch": "moto",
+   "startAt": 1811473200000,
+   "endAt": 1811732399000,
+   "lat": -20.26644,
+   "lng": -42.03595,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/40938ad7-eb2b-4e23-ad24-64779258f059/image?v=1797770764659",
+   "banner": "banners/40938ad7-eb2b-4e23-ad24-64779258f059-1797770764659.jpg"
+  },
+  {
    "id": "d15b1b7f-970e-4802-bb1c-1b5785f0db24",
    "name": "FIT Pantanal 2027 — Cuiabá/MT",
    "description": "De 3 a 6 de junho de 2027, no Centro de Eventos do Pantanal, em Cuiabá/MT. Feira Internacional de Turismo do Pantanal, com o tema 'Conexão do Ecoturismo Amazônia Legal'. Fonte: Governo de Mato Grosso (@govmatogrosso) e Fecomércio-MT.",
@@ -3694,6 +4045,19 @@
    "uf": "SP",
    "imageUrl": "https://motovoz.com.br/api/public-places/7e78a108-5a94-44b6-a0c8-238f947da7d5/image?v=1797684592307",
    "banner": "banners/7e78a108-5a94-44b6-a0c8-238f947da7d5-1797684592307.jpg"
+  },
+  {
+   "id": "3201f071-b35a-40e8-9a77-724c78618ee7",
+   "name": "Pedro Leopoldo Rodeio Show 2027 — Pedro Leopoldo/MG",
+   "description": "04, 05, 11 e 12/06/2027, Parque da Música, Pedro Leopoldo/MG. 22ª edição, rodeio e shows em quatro noites. Fonte oficial: https://www.instagram.com/p/DhInjgqlpuj/",
+   "branch": "feiras",
+   "startAt": 1812078000000,
+   "endAt": 1812855599000,
+   "lat": -19.60048,
+   "lng": -44.02826,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/3201f071-b35a-40e8-9a77-724c78618ee7/image?v=1797771072203",
+   "banner": "banners/3201f071-b35a-40e8-9a77-724c78618ee7-1797771072203.jpg"
   },
   {
    "id": "9a614ac7-f19e-4256-8635-25936f9361d6",
@@ -3980,6 +4344,19 @@
    "uf": "MG",
    "imageUrl": "https://motovoz.com.br/api/public-places/872bd5dc-3331-41b1-9498-3518f46801f5/image?v=1797510700949",
    "banner": "banners/872bd5dc-3331-41b1-9498-3518f46801f5-1797510700949.jpg"
+  },
+  {
+   "id": "ca986f75-8768-4a56-9030-d166bc5bacf8",
+   "name": "24º Miraí Moto Fest — Miraí/MG",
+   "description": "De 9 a 11 de julho de 2027, em Miraí/MG (local exato não divulgado no cartaz; coordenada do centro da cidade). Vigésima quarta edição do encontro de motociclistas de Miraí, com cultura do rock and roll. Fonte oficial: https://www.fetimoto.com.br/eventos?page=5",
+   "branch": "moto",
+   "startAt": 1815102000000,
+   "endAt": 1815361199000,
+   "lat": -21.19476,
+   "lng": -42.6113,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/ca986f75-8768-4a56-9030-d166bc5bacf8/image?v=1797770764659",
+   "banner": "banners/ca986f75-8768-4a56-9030-d166bc5bacf8-1797770764659.jpg"
   },
   {
    "id": "2b9be382-ac8a-4015-bba2-53ae9deafa51",
@@ -4955,6 +5332,19 @@
    "uf": "SP",
    "imageUrl": "https://motovoz.com.br/api/public-places/5e643393-ea37-442e-892d-02f4f2008dd4/image?v=1797373819976",
    "banner": "banners/5e643393-ea37-442e-892d-02f4f2008dd4-1797373819976.jpg"
+  },
+  {
+   "id": "238ba0bf-b1df-4ba7-84a8-a51b93f4d333",
+   "name": "Carnatal 2027 — Natal/RN",
+   "description": "10 a 12/12/2027, Arena das Dunas, Natal/RN. Micareta, tema Viver é Sentir, pré-venda aberta. Fonte oficial: https://www.instagram.com/p/DgqYiqWBtHr/",
+   "branch": "rock",
+   "startAt": 1828407600000,
+   "endAt": 1828666799000,
+   "lat": -5.82253,
+   "lng": -35.21373,
+   "uf": "RN",
+   "imageUrl": "https://motovoz.com.br/api/public-places/238ba0bf-b1df-4ba7-84a8-a51b93f4d333/image?v=1797771072203",
+   "banner": "banners/238ba0bf-b1df-4ba7-84a8-a51b93f4d333-1797771072203.jpg"
   }
  ]
 }
