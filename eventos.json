@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-20T01:12:30.023Z",
+ "updatedAt": "2026-12-20T06:34:43.870Z",
  "source": "https://motovoz.com.br/api/public-places",
- "count": 381,
+ "count": 380,
  "stats": {
-  "totalPlaces": 2423,
-  "totalEvents": 385,
+  "totalPlaces": 2422,
+  "totalEvents": 384,
   "categories": {
    "Mirante": 156,
    "Ponto de visitação": 586,
    "Praia": 222,
    "Cachoeira": 192,
-   "Evento": 385,
+   "Evento": 384,
    "Motoclube": 836,
    "Monumento Biker": 46
   }
@@ -67,19 +67,6 @@
    "uf": "SP",
    "imageUrl": "https://motovoz.com.br/api/public-places/f12c08c8-59f8-4604-95a0-a796732475e5/image?v=1797035565432",
    "banner": "banners/f12c08c8-59f8-4604-95a0-a796732475e5-1797035565432.jpg"
-  },
-  {
-   "id": "5fb9b09f-8bf6-4590-965e-298ae2e01b81",
-   "name": "1º Motofest Elas Sobre Duas Rodas — Linhares",
-   "description": "12 de dez de 2026. Motofest liderado por motoclube feminino, aberto ao público: shows, camping, expositores e ação solidária.",
-   "branch": "moto",
-   "startAt": 1797044400000,
-   "endAt": 1797130799000,
-   "lat": -19.3921925,
-   "lng": -40.0473961,
-   "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/5fb9b09f-8bf6-4590-965e-298ae2e01b81/image?v=1797035565432",
-   "banner": "banners/5fb9b09f-8bf6-4590-965e-298ae2e01b81-1797035565432.jpg"
   },
   {
    "id": "08c57a00-64c9-4de0-9469-a4644208340e",
