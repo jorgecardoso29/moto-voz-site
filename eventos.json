@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-20T13:31:01.889Z",
+ "updatedAt": "2026-12-20T18:35:35.502Z",
  "source": "https://motovoz.com.br/api/public-places",
- "count": 410,
+ "count": 413,
  "stats": {
-  "totalPlaces": 2535,
-  "totalEvents": 414,
+  "totalPlaces": 2538,
+  "totalEvents": 417,
   "categories": {
    "Mirante": 168,
    "Ponto de visitação": 615,
    "Praia": 234,
    "Cachoeira": 204,
-   "Evento": 414,
+   "Evento": 417,
    "Motoclube": 854,
    "Monumento Biker": 46
   }
@@ -3137,6 +3137,19 @@
    "banner": "banners/45f79d8b-e553-4aa1-b101-5561f9d0d0e5-1797339245351.jpg"
   },
   {
+   "id": "dc81fadb-ae84-495a-b301-4eca7500aeea",
+   "name": "10º Iúna Motofest — Iúna/ES",
+   "description": "10ª edição do Iúna Motofest, encontro de motociclistas com shows de rock and roll, nos dias 23 e 24/04/2027, em Iúna/ES, realizado pelo Moto Clube Lobos do Caparaó com apoio da Prefeitura. O local exato de 2027 ainda não foi divulgado; a marcação está no Parque de Exposições Cassiano Osório Leal Júnior (Av. Amintas Osório de Matos, 1181), sede das edições anteriores. Fonte: https://iuna.es.gov.br/noticia/620",
+   "branch": "moto",
+   "startAt": 1808481600000,
+   "endAt": 1808621940000,
+   "lat": -20.35594,
+   "lng": -41.53448,
+   "uf": "ES",
+   "imageUrl": "https://motovoz.com.br/api/public-places/dc81fadb-ae84-495a-b301-4eca7500aeea/image?v=1797760800000",
+   "banner": "banners/dc81fadb-ae84-495a-b301-4eca7500aeea-1797760800000.jpg"
+  },
+  {
    "id": "029eb694-f47d-468f-8f7f-2add31bc13a2",
    "name": "Axé Brasil Festival 2027 — Belo Horizonte/MG",
    "description": "24 de abril de 2027, na Esplanada do Mineirão, em Belo Horizonte/MG. Ivete Sangalo, Bell Marques, Durval Lelys, Saulo Fernandes, Tomate e Rafa e Pipo. Fonte: site oficial axebrasilfestival.com.br.",
@@ -4138,6 +4151,19 @@
    "banner": "banners/37817ab5-0a58-49cc-ba2c-143393cecf46-1797373819976.jpg"
   },
   {
+   "id": "798b5fe0-3ce4-4e6a-9e0e-c2cb68491a41",
+   "name": "17º Bourbon Festival Paraty — Paraty/RJ",
+   "description": "17ª edição do Bourbon Festival Paraty, festival gratuito de jazz, blues, soul e R&B, de 11 a 13/06/2027, no Centro Histórico de Paraty/RJ, conforme o Calendário Turístico e Cultural de Paraty 2027. Atrações e horários ainda a divulgar. Fonte: https://paraty.com.br/calendario-turistico-e-cultural-2027/",
+   "branch": "rock",
+   "startAt": 1812715200000,
+   "endAt": 1812941940000,
+   "lat": -23.21725,
+   "lng": -44.71257,
+   "uf": "RJ",
+   "imageUrl": "https://motovoz.com.br/api/public-places/798b5fe0-3ce4-4e6a-9e0e-c2cb68491a41/image?v=1797760800000",
+   "banner": "banners/798b5fe0-3ce4-4e6a-9e0e-c2cb68491a41-1797760800000.jpg"
+  },
+  {
    "id": "8a82d42b-a5d5-4c8c-98b9-3351749d8fda",
    "name": "Corrida Paraibana pelo Autismo 2027 — João Pessoa/PB",
    "description": "12 de junho de 2027 às 6h, Largo do Busto de Tamandaré, Cabo Branco, João Pessoa/PB. 5 km, 10 km e Family Run, organizada pela APA-PB (Associação Paraibana de Autismo). Fonte: Ticket Sports. Fonte: https://www.ticketsports.com.br/e/CORRIDA+PARAIBANA+PELO+AUTISMO+2027-88859",
@@ -4942,6 +4968,19 @@
    "uf": "SC",
    "imageUrl": "https://motovoz.com.br/api/public-places/7ef040ce-3899-448f-a368-50ee9d46c37f/image?v=1797598563332",
    "banner": "banners/7ef040ce-3899-448f-a368-50ee9d46c37f-1797598563332.jpg"
+  },
+  {
+   "id": "fa494e3d-3210-4c96-9246-419e06e68571",
+   "name": "Klassic Auto Fest — Treze Tílias/SC",
+   "description": "Klassic Auto Fest, encontro de carros antigos com entrada gratuita, em 05/09/2027, na Concha Acústica da Praça Ministro Andreas Thaler, 25, Centro, Treze Tílias/SC. Horário ainda não divulgado. Fonte: https://descubra.sc.gov.br/content/event/4db1dcce-1184-41bd-9b3f-9816d2d51274",
+   "branch": "carros",
+   "startAt": 1820145600000,
+   "endAt": 1820199540000,
+   "lat": -26.99945,
+   "lng": -51.40732,
+   "uf": "SC",
+   "imageUrl": "https://motovoz.com.br/api/public-places/fa494e3d-3210-4c96-9246-419e06e68571/image?v=1797760800000",
+   "banner": "banners/fa494e3d-3210-4c96-9246-419e06e68571-1797760800000.jpg"
   },
   {
    "id": "9eb8c223-237f-4b8c-ba36-a40af571e82c",
