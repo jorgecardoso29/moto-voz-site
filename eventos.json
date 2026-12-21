@@ -1,73 +1,21 @@
 {
- "updatedAt": "2026-12-21T02:19:14.574Z",
+ "updatedAt": "2026-12-21T10:51:13.542Z",
  "source": "https://motovoz.com.br/api/public-places",
- "count": 413,
+ "count": 409,
  "stats": {
-  "totalPlaces": 2538,
-  "totalEvents": 417,
+  "totalPlaces": 2534,
+  "totalEvents": 413,
   "categories": {
    "Mirante": 168,
    "Ponto de visitação": 615,
    "Praia": 234,
    "Cachoeira": 204,
-   "Evento": 417,
+   "Evento": 413,
    "Motoclube": 854,
    "Monumento Biker": 46
   }
  },
  "events": [
-  {
-   "id": "90663dc1-e23c-43a8-bca6-e080e842fc42",
-   "name": "21º Encontro Nacional de Motociclistas de São Pedro da Aldeia",
-   "description": "11 a 13 de dez de 2026. Encontro nacional tradicional de motoclubes na Região dos Lagos: 3 dias, 9 bandas, exposição de motos, camping e praça de alimentação.",
-   "branch": "moto",
-   "startAt": 1796958000000,
-   "endAt": 1797217199000,
-   "lat": -22.8384835,
-   "lng": -42.1031604,
-   "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/90663dc1-e23c-43a8-bca6-e080e842fc42/image?v=1797035565432",
-   "banner": "banners/90663dc1-e23c-43a8-bca6-e080e842fc42-1797035565432.jpg"
-  },
-  {
-   "id": "bdec1557-afcc-4f16-99e3-c64aa0d35304",
-   "name": "5º Motofest Rinópolis",
-   "description": "11 a 13 de dez de 2026. Motofest de 3 dias com manobras, shows de rock, camping e café gratuito para motociclistas no domingo.",
-   "branch": "moto",
-   "startAt": 1796958000000,
-   "endAt": 1797217199000,
-   "lat": -21.7257059,
-   "lng": -50.7216504,
-   "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/bdec1557-afcc-4f16-99e3-c64aa0d35304/image?v=1797035565432",
-   "banner": "banners/bdec1557-afcc-4f16-99e3-c64aa0d35304-1797035565432.jpg"
-  },
-  {
-   "id": "0188557a-c003-4b51-a5c0-c72f3f50f14a",
-   "name": "Grande Final da Copa Sul Minas de Velocross — Careaçu",
-   "description": "12 a 13 de dez de 2026. Final da principal competição de velocross de Minas Gerais, com pilotos de vários estados.",
-   "branch": "moto",
-   "startAt": 1797044400000,
-   "endAt": 1797217199000,
-   "lat": -22.0434124,
-   "lng": -45.6995247,
-   "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/0188557a-c003-4b51-a5c0-c72f3f50f14a/image?v=1797035565432",
-   "banner": "banners/0188557a-c003-4b51-a5c0-c72f3f50f14a-1797035565432.jpg"
-  },
-  {
-   "id": "f12c08c8-59f8-4604-95a0-a796732475e5",
-   "name": "Natal Easy Rider — São Paulo",
-   "description": "12 a 13 de dez de 2026. Encontro de motoclubes e motogrupos em Santo Amaro, com música ao vivo, gastronomia e expositores.",
-   "branch": "moto",
-   "startAt": 1797044400000,
-   "endAt": 1797217199000,
-   "lat": -23.6424673,
-   "lng": -46.6998932,
-   "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f12c08c8-59f8-4604-95a0-a796732475e5/image?v=1797035565432",
-   "banner": "banners/f12c08c8-59f8-4604-95a0-a796732475e5-1797035565432.jpg"
-  },
   {
    "id": "08c57a00-64c9-4de0-9469-a4644208340e",
    "name": "Sextou do Motociclista — Garanhuns",
