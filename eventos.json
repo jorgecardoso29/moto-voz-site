@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-21T10:51:13.542Z",
+ "updatedAt": "2026-12-21T20:19:13.115Z",
  "source": "https://motovoz.com.br/api/public-places",
- "count": 409,
+ "count": 446,
  "stats": {
-  "totalPlaces": 2534,
-  "totalEvents": 413,
+  "totalPlaces": 2660,
+  "totalEvents": 450,
   "categories": {
-   "Mirante": 168,
-   "Ponto de visitação": 615,
-   "Praia": 234,
-   "Cachoeira": 204,
-   "Evento": 413,
-   "Motoclube": 854,
+   "Mirante": 180,
+   "Ponto de visitação": 650,
+   "Praia": 246,
+   "Cachoeira": 216,
+   "Evento": 450,
+   "Motoclube": 872,
    "Monumento Biker": 46
   }
  },
@@ -108,6 +108,19 @@
    "banner": "banners/79164149-b076-4179-a9e4-1956b16a323c-1797301500000.jpg"
   },
   {
+   "id": "21dbc189-87ab-4afc-99a0-a2a7265746be",
+   "name": "Virada Recife 2027 — Recife/PE",
+   "description": "Réveillon oficial do Recife com três noites de shows gratuitos nos dias 26, 27 e 31 de dezembro de 2026, a partir das 18h, na Praia do Pina (orla do Pina, próximo a Brasília Teimosa), Recife/PE. Pista gratuita. Fonte: post oficial da Prefeitura do Recife (@prefeiturarecife), https://www.instagram.com/p/DfFOEYtIBRi/ . Obs.: Jorge & Mateus, que aparecem no banner, cancelaram; Alexandre Pires assumiu o dia 27 de dezembro.",
+   "branch": "rock",
+   "startAt": 1798254000000,
+   "endAt": 1798772399000,
+   "lat": -8.094539,
+   "lng": -34.881741,
+   "uf": "PE",
+   "imageUrl": "https://motovoz.com.br/api/public-places/21dbc189-87ab-4afc-99a0-a2a7265746be/image?v=1797857671254",
+   "banner": "banners/21dbc189-87ab-4afc-99a0-a2a7265746be-1797857671254.jpg"
+  },
+  {
    "id": "3fcf54d3-34fb-4673-a5ff-4cdd865e40ef",
    "name": "Universo Paralello 19ª edição — Ituberá/BA",
    "description": "27/12/2026 a 04/01/2027, Praia de Pratigi, Ituberá/BA. Festival de música eletrônica, tema Brasilidades, ingressos esgotados. Fonte oficial: https://www.instagram.com/p/DhIa6NIqC2O/",
@@ -132,6 +145,32 @@
    "uf": "BA",
    "imageUrl": "https://motovoz.com.br/api/public-places/be557dc3-3b0b-4ad3-b61e-2b77d428e121/image?v=1797771072203",
    "banner": "banners/be557dc3-3b0b-4ad3-b61e-2b77d428e121-1797771072203.jpg"
+  },
+  {
+   "id": "8356969b-279a-427a-9cf7-bb3879002398",
+   "name": "Festival de Verão do Rio 2027 — Rio de Janeiro/RJ",
+   "description": "Festival de verão de 30 de dezembro de 2026 a 3 de janeiro de 2027 (cinco noites, ingresso por noite), na área externa do Museu do Amanhã, Praça Mauá, 1, Centro, Rio de Janeiro/RJ. Fonte oficial: https://ffentretenimento.com/festivaldeveraodorio/ e post oficial @festivaldeveraodorio, https://www.instagram.com/p/Dg03FFVHSGk/ .",
+   "branch": "rock",
+   "startAt": 1798599600000,
+   "endAt": 1799031599000,
+   "lat": -22.894068,
+   "lng": -43.179405,
+   "uf": "RJ",
+   "imageUrl": "https://motovoz.com.br/api/public-places/8356969b-279a-427a-9cf7-bb3879002398/image?v=1797857671254",
+   "banner": "banners/8356969b-279a-427a-9cf7-bb3879002398-1797857671254.jpg"
+  },
+  {
+   "id": "cb6b250d-98d6-4434-afed-83f969bb94ea",
+   "name": "Réveillon de Todos 2027 — Fortaleza/CE",
+   "description": "Réveillon oficial de Fortaleza nos dias 30 e 31 de dezembro de 2026, com palco principal no Aterro da Praia de Iracema, Fortaleza/CE (no dia 30 também há polos na Arena Castelão e na Areninha do Conjunto Esperança). Fonte: post oficial da Prefeitura de Fortaleza (@prefeituradefortaleza), https://www.instagram.com/p/DfBH7pmIJUb/ , e grade oficial divulgada pela Prefeitura em 4 de dezembro de 2026.",
+   "branch": "rock",
+   "startAt": 1798599600000,
+   "endAt": 1798772399000,
+   "lat": -3.722111,
+   "lng": -38.506656,
+   "uf": "CE",
+   "imageUrl": "https://motovoz.com.br/api/public-places/cb6b250d-98d6-4434-afed-83f969bb94ea/image?v=1797857671254",
+   "banner": "banners/cb6b250d-98d6-4434-afed-83f969bb94ea-1797857671254.jpg"
   },
   {
    "id": "657da5d5-75f1-4ae7-b9da-77198b732abd",
@@ -238,6 +277,32 @@
    "banner": "banners/724cd516-b7f7-4b7c-b754-2e7a442db3e6-1797598259024.jpg"
   },
   {
+   "id": "f96e179c-4b13-49c5-b286-a4bdd67c41e4",
+   "name": "22º Rodeio Crioulo Estadual de Capitão — Capitão/RS",
+   "description": "Rodeio crioulo estadual de 8 a 10 de janeiro de 2027, no Parque Municipal de Eventos de Capitão/RS, do CTG Capitão Ribeiro (coordenadas do centro da cidade). Fonte: post oficial @ctgcapitaoribeiro, https://www.instagram.com/p/DfmnVgEoR9H/ .",
+   "branch": "feiras",
+   "startAt": 1799377200000,
+   "endAt": 1799636399000,
+   "lat": -29.2718294,
+   "lng": -51.9869716,
+   "uf": "RS",
+   "imageUrl": "https://motovoz.com.br/api/public-places/f96e179c-4b13-49c5-b286-a4bdd67c41e4/image?v=1797857671254",
+   "banner": "banners/f96e179c-4b13-49c5-b286-a4bdd67c41e4-1797857671254.jpg"
+  },
+  {
+   "id": "ff443e55-d7a9-49b8-8c97-81b67a3f56f9",
+   "name": "Verão Maior Paraná 2027 — Matinhos/PR",
+   "description": "Shows nacionais gratuitos de 8 a 31 de janeiro de 2027 (quatro fins de semana; temporada geral de 28 de dezembro de 2026 a 1º de fevereiro de 2027) no palco de Matinhos, na praia de Caiobá, próximo ao Molhe da Avenida Paraná, Matinhos/PR (há segundo palco em Pontal do Paraná). Fonte oficial do Governo do Paraná: https://www.parana.pr.gov.br/aen/Noticia/Do-sertanejo-ao-rock-do-pop-ao-pagode-confira-programacao-do-Verao-Maior-Parana e post oficial @governoparana, https://www.instagram.com/p/DhDX1MgJXWn/ .",
+   "branch": "rock",
+   "startAt": 1799377200000,
+   "endAt": 1801450799000,
+   "lat": -25.832693,
+   "lng": -48.53947,
+   "uf": "PR",
+   "imageUrl": "https://motovoz.com.br/api/public-places/ff443e55-d7a9-49b8-8c97-81b67a3f56f9/image?v=1797857671254",
+   "banner": "banners/ff443e55-d7a9-49b8-8c97-81b67a3f56f9-1797857671254.jpg"
+  },
+  {
    "id": "daa240ea-e02a-49d9-8e75-ec6445886e5c",
    "name": "Festival BEM.BOM 2027 — Porto Seguro/BA",
    "description": "8 e 9 de janeiro de 2027, na Fazenda Jacumã, entre Trancoso e Caraíva, Porto Seguro/BA. Primeira edição do festival, com Nando Reis, Nação Zumbi, Gilsons, Criolo, Sílvia Machete convida Letrux, Don L e BNegão. Fonte: https://www.festivalbembom.com.br/",
@@ -329,6 +394,19 @@
    "banner": "banners/d085bfa6-65d2-4ab6-8ab4-c3b6255b1a62-1797770913652.jpg"
   },
   {
+   "id": "4542b0cc-045c-4519-89a0-510ba72fe315",
+   "name": "Aniversário de Belém 411 anos — Belém/PA",
+   "description": "Shows gratuitos do aniversário de 411 anos de Belém nos dias 9 e 10 de janeiro de 2027, no Portal da Amazônia, Belém/PA: dia 9, noite gospel com Valesca Mayssa; dia 10, Sorriso Maroto, Nosso Tom, DJ Gigio Boy e Bregaço Pai D'Égua. Fonte: posts oficiais da Prefeitura de Belém (@prefeiturabelem) de 20 de dezembro de 2026, https://www.instagram.com/p/DhLoRJuBJ05/ .",
+   "branch": "feiras",
+   "startAt": 1799463600000,
+   "endAt": 1799636399000,
+   "lat": -1.470511,
+   "lng": -48.5049626,
+   "uf": "PA",
+   "imageUrl": "https://motovoz.com.br/api/public-places/4542b0cc-045c-4519-89a0-510ba72fe315/image?v=1797857671254",
+   "banner": "banners/4542b0cc-045c-4519-89a0-510ba72fe315-1797857671254.jpg"
+  },
+  {
    "id": "70fc7620-c0f8-4102-929a-6a84c1cf4fc6",
    "name": "8º Encontro de Carros Antigos — Nonoai/RS",
    "description": "Nos dias 9 e 10 de janeiro de 2027, em Nonoai/RS, o Car Clube Nonoai realiza o 8º Encontro de Carros Antigos, com apoio da Prefeitura Municipal. Exposição de veículos antigos, praça de alimentação, mercado de pulgas, espaço kids, área de camping e baile no sábado à noite. O cartaz oficial não nomeia o local exato; confirme o ponto de encontro nos canais do clube. Fonte: https://www.facebook.com/permalink.php?story_fbid=pfbid0SViSM64WDojRQAnz4HuDwvzuRrRTUDkxDAc7rGYsH2BZ9fwXNFhpXv3HSVLVovnQl&id=61581264592144",
@@ -392,6 +470,19 @@
    "uf": "PB",
    "imageUrl": "https://motovoz.com.br/api/public-places/f4d603a9-6989-45a3-a4ed-19d9a19a6c29/image?v=1797684486485",
    "banner": "banners/f4d603a9-6989-45a3-a4ed-19d9a19a6c29-1797684486485.jpg"
+  },
+  {
+   "id": "a472a424-f5f3-4c43-a64e-8fdf3ed822aa",
+   "name": "Festejo de São Sebastião 2027 — Uruçuí/PI",
+   "description": "Festejo do padroeiro São Sebastião de 10 a 20 de janeiro de 2027, na Paróquia de São Sebastião (Igreja Mãe/Igreja Nova), em Uruçuí/PI, com novenário de 11 a 19 de janeiro, carreata, quermesse e procissão de encerramento no dia 20 de janeiro, saindo da Igreja Mãe até a Igreja Nova. Tema: 'Um em Cristo, unidos na missão com São Sebastião'. Fonte oficial (Prefeitura de Uruçuí): https://urucui.pi.gov.br/festejo-de-sao-sebastiao-2027-tem-novenario-missas-e-procissao-de-10-a-20-de-janeiro/",
+   "branch": "religiao",
+   "startAt": 1799550000000,
+   "endAt": 1800500399000,
+   "lat": -7.23175,
+   "lng": -44.55488,
+   "uf": "PI",
+   "imageUrl": "https://motovoz.com.br/api/public-places/a472a424-f5f3-4c43-a64e-8fdf3ed822aa/image?v=1797857330696",
+   "banner": "banners/a472a424-f5f3-4c43-a64e-8fdf3ed822aa-1797857330696.jpg"
   },
   {
    "id": "6ca8447e-6d07-4f43-ae6d-e017e54f73d7",
@@ -927,6 +1018,19 @@
    "banner": "banners/e67c54e6-58e9-46aa-8a93-aff9e8f4886d-1797598563332.jpg"
   },
   {
+   "id": "28173510-e830-4616-964f-b02629f2dbe2",
+   "name": "Caminhada da Fé em Louvor a São Sebastião 2027 — Bom Sucesso/PR",
+   "description": "Caminhada da Fé de 10 km em louvor a São Sebastião, no dia 17 de janeiro de 2027, no Patrimônio Columbia, em Bom Sucesso/PR: concentração às 5h30 com café da manhã na Casa da Cultura e saída às 6h da antiga pista de caminhada da PR-546, com chegada e Celebração da Palavra na Capela do Patrimônio. Coordenada do centro da cidade. Fonte oficial (Prefeitura de Bom Sucesso): https://www.bomsucesso.pr.gov.br/noticia/1626",
+   "branch": "religiao",
+   "startAt": 1800154800000,
+   "endAt": 1800241199000,
+   "lat": -23.70635,
+   "lng": -51.76803,
+   "uf": "PR",
+   "imageUrl": "https://motovoz.com.br/api/public-places/28173510-e830-4616-964f-b02629f2dbe2/image?v=1797857330696",
+   "banner": "banners/28173510-e830-4616-964f-b02629f2dbe2-1797857330696.jpg"
+  },
+  {
    "id": "23743846-4d69-4479-8e98-b65899bc63d9",
    "name": "Dia Nacional do Fusca — São Bernardo do Campo/SP",
    "description": "17 de janeiro de 2027, das 9h às 15h, no São Bernardo Plaza Shopping (Av. Rotary, 624). Encontro do Dia Nacional do Fusca organizado pelo Fusca Clube do Brasil, reunindo Fuscas e derivados. Fonte: https://www.instagram.com/p/DgyQSIeIhw4/",
@@ -1278,6 +1382,19 @@
    "banner": "banners/cc2a1e6e-4336-41d4-8126-6f78ae9f4528-1797488691847.jpg"
   },
   {
+   "id": "0be84b42-cbc2-4a25-a7b8-50b6ef4a9ce9",
+   "name": "Festival Mistura Capixaba – Saboreando as Raízes do ES (Edição Mucurici) 2027 — ",
+   "description": "Festival gastronômico e de economia criativa de 29 a 31 de janeiro de 2027, no Balneário de Mucurici, em Mucurici/ES, com espaço gastronômico de comida de boteco, hamburguerias, pizzarias, churrascos, docerias e cervejarias artesanais. Coordenada do centro da cidade. Fonte oficial (Prefeitura de Mucurici): https://mucurici.es.gov.br/festival-mistura-capixaba-abre-chamamento-publico-para-expositores-em-mucurici/",
+   "branch": "comida",
+   "startAt": 1801191600000,
+   "endAt": 1801450799000,
+   "lat": -18.09451,
+   "lng": -40.51814,
+   "uf": "ES",
+   "imageUrl": "https://motovoz.com.br/api/public-places/0be84b42-cbc2-4a25-a7b8-50b6ef4a9ce9/image?v=1797857330696",
+   "banner": "banners/0be84b42-cbc2-4a25-a7b8-50b6ef4a9ce9-1797857330696.jpg"
+  },
+  {
    "id": "cf47a916-c369-45fc-a65b-232ca531fdc3",
    "name": "Planeta Atlântida 2027 — Xangri-Lá/RS",
    "description": "29 e 30 de janeiro de 2027, na sede campestre da SABA (Av. Interbalneários, 413, Balneário de Atlântida), Xangri-Lá/RS. Grande festival do litoral gaúcho; na sexta, a pegada rock fica com CPM 22, Fresno convida Di Ferrero e Lagum, entre atrações de vários estilos. Fonte: https://planetaatlantida.com.br/informacoes",
@@ -1356,6 +1473,32 @@
    "banner": "banners/0929eb9b-2eb5-44b7-82db-00c5ca6f3a2d-1797770913652.jpg"
   },
   {
+   "id": "ecec916a-16a6-489d-9a21-49135ea8a478",
+   "name": "12ª Festa Municipal da Uva — Monte Alegre dos Campos/RS",
+   "description": "Festa municipal da uva nos dias 30 e 31 de janeiro de 2027, no Parque de Eventos José Aderbal Duarte, Monte Alegre dos Campos/RS (coordenadas do centro da cidade), junto com o 1º Rodeio Artístico. Fonte: notícia oficial da Prefeitura com o cartaz da edição, https://www.montealegredoscampos.rs.gov.br/noticias/monte-alegre-dos-campos-realizara-a-12a-festa-municipal-da-uva-e-o-1o-rodeio-artistico .",
+   "branch": "feiras",
+   "startAt": 1801278000000,
+   "endAt": 1801450799000,
+   "lat": -28.6840498,
+   "lng": -50.7820322,
+   "uf": "RS",
+   "imageUrl": "https://motovoz.com.br/api/public-places/ecec916a-16a6-489d-9a21-49135ea8a478/image?v=1797857671254",
+   "banner": "banners/ecec916a-16a6-489d-9a21-49135ea8a478-1797857671254.jpg"
+  },
+  {
+   "id": "89ee24d3-73fb-449a-857f-6f4bd57b8e2d",
+   "name": "Inauguração do Monumento Rota Biker 41 — Casca/RS",
+   "description": "Inauguração do Monumento Rota Biker 41 no dia 30 de janeiro de 2027, na Vila Histórica de Evangelista, em Casca/RS, como pré-inauguração do 23º Sul e Motos. Coordenada da Vila Evangelista. Fonte: agenda Feti Moto (fetimoto.com.br/eventos), com o cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1801278000000,
+   "endAt": 1801364399000,
+   "lat": -28.6372458,
+   "lng": -51.9398833,
+   "uf": "RS",
+   "imageUrl": "https://motovoz.com.br/api/public-places/89ee24d3-73fb-449a-857f-6f4bd57b8e2d/image?v=1797857309480",
+   "banner": "banners/89ee24d3-73fb-449a-857f-6f4bd57b8e2d-1797857309480.jpg"
+  },
+  {
    "id": "e7d3724f-2547-4940-870c-87d47e8c79d2",
    "name": "CenaBR Festival 2027 — São Paulo/SP",
    "description": "30 de janeiro de 2027, a partir das 14h, no Komplexo Tempo (Av. Henry Ford, 511, Parque da Mooca), São Paulo/SP. Festival de rock, indie, punk e hardcore nacional com mais de 20 atrações em 2 palcos: Braza, Terno Rei, Rancore, Dead Fish, Gloria, Dance of Days, Fake Number (reunião) e mais. Fonte: https://www.clubedoingresso.com/evento/cenabr-festival-2027",
@@ -1406,6 +1549,19 @@
    "uf": "AM",
    "imageUrl": "https://motovoz.com.br/api/public-places/3f44fe89-95be-4190-b3d1-755eb056066e/image?v=1797488715466",
    "banner": "banners/3f44fe89-95be-4190-b3d1-755eb056066e-1797488715466.jpg"
+  },
+  {
+   "id": "ed52574e-d57e-43c2-9e18-ad674fd4c583",
+   "name": "Rotary Run Uberaba 2027 — Uberaba/MG",
+   "description": "Corrida solidária dos Clubes de Rotary da Área XI do Distrito 4770 ('uma corrida pela paz'), no dia 31 de janeiro de 2027, com largada às 7h na Praça Pôr do Sol, Avenida Nenê Sabino, 1666, Olinda, em Uberaba/MG. Corrida de 5 km e caminhada de 3 km. Fonte (página oficial de inscrição): https://sportbro.com.br/v3/rotary-run-uberaba-2027",
+   "branch": "solidario",
+   "startAt": 1801364400000,
+   "endAt": 1801450799000,
+   "lat": -19.75931,
+   "lng": -47.96564,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/ed52574e-d57e-43c2-9e18-ad674fd4c583/image?v=1797857330696",
+   "banner": "banners/ed52574e-d57e-43c2-9e18-ad674fd4c583-1797857330696.jpg"
   },
   {
    "id": "91e195bd-4e31-4cd5-9ea1-d656e46c196f",
@@ -1551,6 +1707,32 @@
    "banner": "banners/71dfe6c2-e364-4f4d-b148-18d9bbd41e08-1797684399514.jpg"
   },
   {
+   "id": "19598b6a-6e5f-449c-99e4-a758f7ab040a",
+   "name": "Ame Laroc Festival 2027 — Valinhos/SP",
+   "description": "Festival de música eletrônica nos dias 6 e 8 de fevereiro de 2027 (sábado e segunda-feira de Carnaval, a partir das 16h), no Laroc Club e Ame Club, Rodovia Dom Pedro I, km 118, Valinhos/SP. Fonte: post oficial @larocclub, https://www.instagram.com/p/DeP9cfiGJ2Y/ .",
+   "branch": "rock",
+   "startAt": 1801882800000,
+   "endAt": 1802141999000,
+   "lat": -22.934768,
+   "lng": -46.921649,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/19598b6a-6e5f-449c-99e4-a758f7ab040a/image?v=1797857671254",
+   "banner": "banners/19598b6a-6e5f-449c-99e4-a758f7ab040a-1797857671254.jpg"
+  },
+  {
+   "id": "e7f4cd69-a168-4768-bb8c-49d9db6fcf26",
+   "name": "CarnaRildy 2027 — Rio de Janeiro/RJ",
+   "description": "Carnaval nos dias 6, 7, 8 e 13 de fevereiro de 2027, na Axia Marina da Glória, Av. Infante Dom Henrique, s/n, Glória, Rio de Janeiro/RJ. Fonte: post oficial @carna.rildy, https://www.instagram.com/p/DhBfIwFvEzJ/ .",
+   "branch": "rock",
+   "startAt": 1801882800000,
+   "endAt": 1802573999000,
+   "lat": -22.918919,
+   "lng": -43.170094,
+   "uf": null,
+   "imageUrl": "https://motovoz.com.br/api/public-places/e7f4cd69-a168-4768-bb8c-49d9db6fcf26/image?v=1797857671254",
+   "banner": "banners/e7f4cd69-a168-4768-bb8c-49d9db6fcf26-1797857671254.jpg"
+  },
+  {
    "id": "340cd501-6ddb-4002-919b-e16e980480b6",
    "name": "13º Encontro de Veículos Antigos — Ituporanga/SC",
    "description": "Nos dias 6 e 7 de fevereiro de 2027, no Parque da Cebola, em Ituporanga/SC, o Clube de Veículos Antigos de Ituporanga promove o 13º Encontro de Veículos Antigos, com apoio da Prefeitura. Entrada gratuita com doação voluntária de 1 kg de alimento, bandas ao vivo, camping e sorteio anunciado de um Ford Del Rey 1989. Fonte: https://autogarageclassicos.com.br/eventos/13-encontro-de-veiculos-antigos-de-ituporanga-2027-sc-06-02-2027",
@@ -1694,6 +1876,19 @@
    "banner": "banners/2b4082f2-f0df-4668-8b99-8315af3de775-1797373819976.jpg"
   },
   {
+   "id": "d0e672e9-af76-4c3f-b457-419d7d3b4fdb",
+   "name": "19ª Osterfest — Pomerode/SC",
+   "description": "19ª edição da Osterfest, maior festa de Páscoa do Brasil, de 18/02 a 04/04/2027, sempre de quinta a domingo, das 10h às 20h, no Centro Cultural de Pomerode (Rua Hermann Weege, 111, Centro), em Pomerode/SC. Maior Ovo Decorado do Mundo, maior árvore de Páscoa, feira de artesanato, oficinas e atrações culturais. Ingresso R$ 12. Fonte: https://visitepomerode.com.br/osterfest-2027-datas-ingressos-e-tudo-o-que-voce-precisa-saber-sobre-a-pascoa-em-pomerode/",
+   "branch": "feiras",
+   "startAt": 1802955600000,
+   "endAt": 1806879600000,
+   "lat": -26.738532,
+   "lng": -49.17403,
+   "uf": "SC",
+   "imageUrl": "https://motovoz.com.br/api/public-places/d0e672e9-af76-4c3f-b457-419d7d3b4fdb/image?v=1797847200000",
+   "banner": "banners/d0e672e9-af76-4c3f-b457-419d7d3b4fdb-1797847200000.jpg"
+  },
+  {
    "id": "6ad78938-4f24-40c8-bce9-a14d62a8a633",
    "name": "Trilha in Foco — Rota do Café — Brejetuba",
    "description": "19 a 20 de fev de 2027. Trilha off-road organizada de mais de 70 km, vagas limitadas a 100 pilotos.",
@@ -1822,6 +2017,19 @@
    "uf": "MG",
    "imageUrl": "https://motovoz.com.br/api/public-places/254fe057-f5d0-4108-88fe-b359e26b9a11/image?v=1797488730129",
    "banner": "banners/254fe057-f5d0-4108-88fe-b359e26b9a11-1797488730129.jpg"
+  },
+  {
+   "id": "979bc225-24e1-4e9e-a565-5da734f3ae61",
+   "name": "2ª Corrida Rotary 2027 — Dourados/MS",
+   "description": "Corrida solidária dos Rotary Clubs de Dourados (campanha Elimine a Pólio Agora), no dia 21 de fevereiro de 2027, com largada às 7h no Centro de Convenções Antônio Tonani, Avenida Guaicurus, 2030, em Dourados/MS. Corridas de 5 km e 10 km, 5 km PCD, caminhada de 2 km e kids. Fonte oficial (Turismo de Dourados/Prefeitura): https://turismo.dourados.ms.gov.br/eventos/2a-corrida-rotary-rotary-clubs-de-dourados/",
+   "branch": "solidario",
+   "startAt": 1803178800000,
+   "endAt": 1803265199000,
+   "lat": -22.21704,
+   "lng": -54.84325,
+   "uf": "MS",
+   "imageUrl": "https://motovoz.com.br/api/public-places/979bc225-24e1-4e9e-a565-5da734f3ae61/image?v=1797857330696",
+   "banner": "banners/979bc225-24e1-4e9e-a565-5da734f3ae61-1797857330696.jpg"
   },
   {
    "id": "59ff7af0-2ebc-456f-a6d3-3333cf523554",
@@ -2316,6 +2524,19 @@
    "uf": "SP",
    "imageUrl": "https://motovoz.com.br/api/public-places/b423f0ab-4c4c-4280-9124-67e264fcb4b5/image?v=1797510700926",
    "banner": "banners/b423f0ab-4c4c-4280-9124-67e264fcb4b5-1797510700926.jpg"
+  },
+  {
+   "id": "b53265ea-7d2b-44b3-a2b7-161a727ac0d0",
+   "name": "10ª Corrida e Caminhada APAE de Praia Grande 2027 — Praia Grande/SP",
+   "description": "Corrida e caminhada beneficente em favor da APAE de Praia Grande, no dia 14 de março de 2027, na orla do Canto do Forte, em Praia Grande/SP (local de largada do banner oficial; o regulamento diz que o ponto exato será divulgado com o mapa dos percursos). Corridas de 5 km e 10 km e caminhada de 2,5 km, arrecadando recursos para a instituição. Fonte (página oficial de inscrição/regulamento): https://boraitapevi.com.br/corridas/10-corrida-e-caminhada-apae-da-praia-grande-2027-226682",
+   "branch": "solidario",
+   "startAt": 1804993200000,
+   "endAt": 1805079599000,
+   "lat": -24.01125,
+   "lng": -46.40637,
+   "uf": null,
+   "imageUrl": "https://motovoz.com.br/api/public-places/b53265ea-7d2b-44b3-a2b7-161a727ac0d0/image?v=1797857330696",
+   "banner": "banners/b53265ea-7d2b-44b3-a2b7-161a727ac0d0-1797857330696.jpg"
   },
   {
    "id": "73e5334b-6966-45b3-a14b-be4315b5e721",
@@ -3085,6 +3306,19 @@
    "banner": "banners/45f79d8b-e553-4aa1-b101-5561f9d0d0e5-1797339245351.jpg"
   },
   {
+   "id": "93a9a494-7769-4183-abe0-90c5ff486645",
+   "name": "3º Encontro Nacional de Motociclistas, Triciclistas e Motorhomes Caveirões — San",
+   "description": "3º Encontro Nacional de Motociclistas, Triciclistas e Motorhomes, organizado pelo Moto Clube Caveirões, de 23 a 25 de abril de 2027, em Santa Bárbara/MG. Local exato não divulgado no cartaz; coordenada do centro da cidade. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=4), com o cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1808449200000,
+   "endAt": 1808708399000,
+   "lat": -19.959444,
+   "lng": -43.415278,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/93a9a494-7769-4183-abe0-90c5ff486645/image?v=1797857309480",
+   "banner": "banners/93a9a494-7769-4183-abe0-90c5ff486645-1797857309480.jpg"
+  },
+  {
    "id": "dc81fadb-ae84-495a-b301-4eca7500aeea",
    "name": "10º Iúna Motofest — Iúna/ES",
    "description": "10ª edição do Iúna Motofest, encontro de motociclistas com shows de rock and roll, nos dias 23 e 24/04/2027, em Iúna/ES, realizado pelo Moto Clube Lobos do Caparaó com apoio da Prefeitura. O local exato de 2027 ainda não foi divulgado; a marcação está no Parque de Exposições Cassiano Osório Leal Júnior (Av. Amintas Osório de Matos, 1181), sede das edições anteriores. Fonte: https://iuna.es.gov.br/noticia/620",
@@ -3241,6 +3475,32 @@
    "banner": "banners/9c4620c7-38f2-4269-a9aa-b7bf70dcbdfe-1797684592307.jpg"
   },
   {
+   "id": "6fcb4943-c880-467f-b76f-1c865193b389",
+   "name": "16º Encontro de Motociclistas em Campo Belo — Campo Belo/MG",
+   "description": "16º Encontro de Motociclistas em Campo Belo/MG, nos dias 30 de abril e 1º de maio de 2027, com shows de rock, área de camping e café da manhã. Local exato não divulgado no cartaz; coordenada do centro da cidade. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=4), com o cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1809054000000,
+   "endAt": 1809226799000,
+   "lat": -20.9419831,
+   "lng": -45.2582469,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/6fcb4943-c880-467f-b76f-1c865193b389/image?v=1797857309480",
+   "banner": "banners/6fcb4943-c880-467f-b76f-1c865193b389-1797857309480.jpg"
+  },
+  {
+   "id": "4dd2cc45-91bc-49d0-b72d-de8b7520e14f",
+   "name": "18ª Confraternização de Motociclistas, Triciclistas e Motorhomes — Ouro Preto/MG",
+   "description": "18ª Confraternização de Motociclistas, Triciclistas e Motorhomes, evento beneficente do Kill Estradeiro e do Febronio Abutres, de 30 de abril a 2 de maio de 2027, na Vila Samarco, em Ouro Preto/MG. Coordenada do centro de Ouro Preto. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=4), com o cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1809054000000,
+   "endAt": 1809313199000,
+   "lat": -20.3856712,
+   "lng": -43.5036166,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/4dd2cc45-91bc-49d0-b72d-de8b7520e14f/image?v=1797857309480",
+   "banner": "banners/4dd2cc45-91bc-49d0-b72d-de8b7520e14f-1797857309480.jpg"
+  },
+  {
    "id": "9f1bbf8f-9f46-4421-9ae5-6cd205dd3010",
    "name": "4º Moto Fest de Luminárias — Luminárias/MG",
    "description": "De 30 de abril a 2 de maio de 2027, na praça central de Luminárias/MG. Organizado pelo Tiamat Moto Clube, com apoio da Prefeitura e da Câmara Municipal de Luminárias, entrada gratuita e área de camping. Fonte: https://www.instagram.com/p/DgIcUMOP9gT/",
@@ -3291,6 +3551,19 @@
    "uf": "SC",
    "imageUrl": "https://motovoz.com.br/api/public-places/67f33203-d362-43b5-b938-80cdc367d07d/image?v=1797373819976",
    "banner": "banners/67f33203-d362-43b5-b938-80cdc367d07d-1797373819976.jpg"
+  },
+  {
+   "id": "6eb01307-017c-4324-a3b7-ab1c31468960",
+   "name": "9ª Festa Nacional da Semente Crioula e 3º Festival Gastronômico do Milho Crioulo",
+   "description": "Festa da agricultura familiar com o 3º Festival Gastronômico do Milho Crioulo, nos dias 1º e 2 de maio de 2027, na Praça Municipal Orestes Gueller, Rua Vereador Geraldo Garlet, 2, Centro, em Anchieta/SC. Fonte oficial (portal Descubra SC, Governo de Santa Catarina): https://descubra.sc.gov.br/content/event/50b93814-f579-43fe-aa04-2a79c151ba6e",
+   "branch": "comida",
+   "startAt": 1809140400000,
+   "endAt": 1809313199000,
+   "lat": -26.53478,
+   "lng": -53.33215,
+   "uf": "SC",
+   "imageUrl": "https://motovoz.com.br/api/public-places/6eb01307-017c-4324-a3b7-ab1c31468960/image?v=1797857330696",
+   "banner": "banners/6eb01307-017c-4324-a3b7-ab1c31468960-1797857330696.jpg"
   },
   {
    "id": "92da3bc3-c771-46d3-bea6-202429a39d37",
@@ -3618,6 +3891,32 @@
    "banner": "banners/40ebd4f2-d795-469c-aff3-c5017efa55ef-1797510700945.jpg"
   },
   {
+   "id": "b0e48dc0-dc6b-4f48-89ac-8ca19afceec5",
+   "name": "4º Aniversário dos Pretos Estradeiros — Ouro Preto/MG",
+   "description": "4º Aniversário dos Pretos Estradeiros, nos dias 14 e 15 de maio de 2027, em Ouro Preto/MG. Local exato ainda não divulgado no cartaz; coordenada do centro da cidade. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=4), com o cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1810263600000,
+   "endAt": 1810436399000,
+   "lat": -20.3856712,
+   "lng": -43.5036166,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/b0e48dc0-dc6b-4f48-89ac-8ca19afceec5/image?v=1797857309480",
+   "banner": "banners/b0e48dc0-dc6b-4f48-89ac-8ca19afceec5-1797857309480.jpg"
+  },
+  {
+   "id": "c01572a0-4a72-4cac-b6b4-07f0d9635f92",
+   "name": "5º Motorock Fest Dores de Campos — Dores de Campos/MG",
+   "description": "5º Motorock Fest, encontro de motociclistas e triciclistas, nos dias 14 e 15 de maio de 2027, em Dores de Campos/MG. Local exato não divulgado no cartaz; coordenada do centro da cidade. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=4), com o cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1810263600000,
+   "endAt": 1810436399000,
+   "lat": -21.101403,
+   "lng": -43.9930549,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/c01572a0-4a72-4cac-b6b4-07f0d9635f92/image?v=1797857309480",
+   "banner": "banners/c01572a0-4a72-4cac-b6b4-07f0d9635f92-1797857309480.jpg"
+  },
+  {
    "id": "107f5fc3-71fa-4331-9cbf-ad0d9fc70513",
    "name": "3º São Francisco Moto Fest — São Francisco de Itabapoana/RJ",
    "description": "De 14 a 16 de maio de 2027, na Praça dos Três Poderes, Centro de São Francisco de Itabapoana/RJ. Shows ao vivo, exposição de motos, food trucks e área de camping, com entrada gratuita. Fonte: https://www.instagram.com/p/Ddrnzgoj7bD/",
@@ -3694,6 +3993,19 @@
    "uf": "MG",
    "imageUrl": "https://motovoz.com.br/api/public-places/80566f16-49ea-4fc1-a81d-04c1ad58346b/image?v=1797598432900",
    "banner": "banners/80566f16-49ea-4fc1-a81d-04c1ad58346b-1797598432900.jpg"
+  },
+  {
+   "id": "c76a9422-bfd9-4cd8-8913-9ca92d1b04a5",
+   "name": "1º Moto Fest de Rodeiro — Rodeiro/MG",
+   "description": "1º Moto Fest de Rodeiro, organizado pelo Sem Regras MC, no dia 15 de maio de 2027, na Praça São Sebastião, em Rodeiro/MG. Coordenada do centro da cidade. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=4), com o cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1810350000000,
+   "endAt": 1810436399000,
+   "lat": -21.2133608,
+   "lng": -42.8363193,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/c76a9422-bfd9-4cd8-8913-9ca92d1b04a5/image?v=1797857309480",
+   "banner": "banners/c76a9422-bfd9-4cd8-8913-9ca92d1b04a5-1797857309480.jpg"
   },
   {
    "id": "9e9a4caa-b163-436e-86a6-42effaebfe12",
@@ -3876,6 +4188,19 @@
    "uf": "MG",
    "imageUrl": "https://motovoz.com.br/api/public-places/2f48b331-64ad-44b1-9a9b-75e606cef7e8/image?v=1797510700947",
    "banner": "banners/2f48b331-64ad-44b1-9a9b-75e606cef7e8-1797510700947.jpg"
+  },
+  {
+   "id": "d455a619-aa39-4481-ad94-f45b8bc5f3ec",
+   "name": "Fenamilho 2027 — Patos de Minas/MG",
+   "description": "Festa Nacional do Milho de 21 a 30 de maio de 2027, no Parque de Exposições Sebastião Alves do Nascimento (Rua Major Gote, 1158, Alto dos Caiçaras), Patos de Minas/MG, com shows nos dias 21, 22, 23, 24, 26, 27, 28 e 29 de maio e final do rodeio no dia 30. Fonte: site oficial https://fenamilho.com.br/ e perfil oficial @fenamilho.",
+   "branch": "feiras",
+   "startAt": 1810868400000,
+   "endAt": 1811732399000,
+   "lat": -18.5685691,
+   "lng": -46.5133178,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/d455a619-aa39-4481-ad94-f45b8bc5f3ec/image?v=1797857671254",
+   "banner": "banners/d455a619-aa39-4481-ad94-f45b8bc5f3ec-1797857671254.jpg"
   },
   {
    "id": "78096973-a1a1-4b68-b7f2-063592b3a90c",
@@ -4138,6 +4463,32 @@
    "banner": "banners/1343ef98-f4da-480b-8830-5ad33edd1f06-1797373819976.jpg"
   },
   {
+   "id": "7c5461b9-4424-43ac-ae84-13d6d98e03fe",
+   "name": "Jubileu de Prata do MC Papa Road — Carangola/MG",
+   "description": "Jubileu de Prata (25 anos) do Moto Clube Papa Road, de 18 a 20 de junho de 2027, em Carangola/MG. Local exato não divulgado no cartaz; coordenada do centro da cidade. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=5), com o cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1813287600000,
+   "endAt": 1813546799000,
+   "lat": -20.733638,
+   "lng": -42.0299412,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/7c5461b9-4424-43ac-ae84-13d6d98e03fe/image?v=1797857309480",
+   "banner": "banners/7c5461b9-4424-43ac-ae84-13d6d98e03fe-1797857309480.jpg"
+  },
+  {
+   "id": "cc1015de-923c-4e23-aa96-fc78ffb6a2bd",
+   "name": "28 Anos do Veneno da Cobra Moto Clube — Duque de Caxias/RJ",
+   "description": "Encontro Nacional de Motociclistas pelos 28 anos do Veneno da Cobra Moto Clube, no dia 20 de junho de 2027, a partir das 9h, no Sítio Lagoa Azul, bairro Parque Barão do Amapá, em Duque de Caxias/RJ. Coordenada do centro de Duque de Caxias. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=5), com o cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1813460400000,
+   "endAt": 1813546799000,
+   "lat": -22.6429163,
+   "lng": -43.3021266,
+   "uf": "RJ",
+   "imageUrl": "https://motovoz.com.br/api/public-places/cc1015de-923c-4e23-aa96-fc78ffb6a2bd/image?v=1797857309480",
+   "banner": "banners/cc1015de-923c-4e23-aa96-fc78ffb6a2bd-1797857309480.jpg"
+  },
+  {
    "id": "34fb46cf-5b1e-4ef9-9276-e46d85e943f7",
    "name": "Bike Fest Tiradentes — Tiradentes/MG",
    "description": "De 23 a 27 de junho de 2027, em Tiradentes/MG. Um dos maiores encontros de motociclistas do Brasil; a programação e o local exato da edição de 2027 ainda serão divulgados (em 2026, a estrutura principal ficou no Campo do Aimorés, com atrações na Praça da Rodoviária, onde está o pino). Fonte: https://www.bikefestoficial.com.br/bike-fest-tiradentes-2027/",
@@ -4175,6 +4526,19 @@
    "uf": "GO",
    "imageUrl": "https://motovoz.com.br/api/public-places/77d53a7b-1ff2-4f26-9a09-ad537969ebda/image?v=1797488751651",
    "banner": "banners/77d53a7b-1ff2-4f26-9a09-ad537969ebda-1797488751651.jpg"
+  },
+  {
+   "id": "67f6b585-044c-41f8-9e69-29b391c2a990",
+   "name": "7º Aniversário do Geleia MC — Jaú/SP",
+   "description": "7º Aniversário do Geleia MC, de 25 a 27 de junho de 2027, no Rancho Jaú Espaço Eventos, Estrada Vicinal José Maria Verdini, km 7, distrito de Pontunduva, em Jaú/SP. Coordenada do centro de Jaú. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=5), com o cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1813892400000,
+   "endAt": 1814151599000,
+   "lat": -22.2998671,
+   "lng": -48.558485,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/67f6b585-044c-41f8-9e69-29b391c2a990/image?v=1797857309480",
+   "banner": "banners/67f6b585-044c-41f8-9e69-29b391c2a990-1797857309480.jpg"
   },
   {
    "id": "d4f735e1-421d-4eb6-8d29-182acb3a2cba",
@@ -4255,6 +4619,19 @@
    "banner": "banners/3d7757c7-a1f9-48e1-86bd-802ace33f1cf-1797368400000.jpg"
   },
   {
+   "id": "7c9f7970-08f3-4517-a787-ec524928af22",
+   "name": "10 Anos de Estrada Gorilas Moto Grupo — Rio de Janeiro/RJ",
+   "description": "Celebração dos 10 anos de estrada do Gorilas Moto Grupo, no dia 3 de julho de 2027, no Rio de Janeiro/RJ. Local exato ainda não divulgado no cartaz; coordenada do centro da cidade. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=5), com o cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1814583600000,
+   "endAt": 1814669999000,
+   "lat": -22.9110137,
+   "lng": -43.2093727,
+   "uf": "RJ",
+   "imageUrl": "https://motovoz.com.br/api/public-places/7c9f7970-08f3-4517-a787-ec524928af22/image?v=1797857309480",
+   "banner": "banners/7c9f7970-08f3-4517-a787-ec524928af22-1797857309480.jpg"
+  },
+  {
    "id": "d7e4d59f-2ab0-4a80-ae5e-819f36ce6f40",
    "name": "27ª Fenearte — Olinda/PE",
    "description": "27ª Fenearte, de 7 a 18 de julho de 2027, em Pernambuco Centro de Convenções, Olinda/PE: Feira Nacional de Negócios do Artesanato, com artesãos de todo o Brasil e área de alimentação. Fonte: https://www.fenearte.pe.gov.br/pt-BR/news/976",
@@ -4333,6 +4710,19 @@
    "banner": "banners/ca986f75-8768-4a56-9030-d166bc5bacf8-1797770764659.jpg"
   },
   {
+   "id": "f221cecb-a176-47a3-a048-aa5a12064ce1",
+   "name": "17º Aniversário do Moto Clube Os Mercenários de Elite — Ouro Preto/MG",
+   "description": "17º Aniversário do Moto Clube Os Mercenários de Elite, nos dias 10 e 11 de julho de 2027, em Amarantina, distrito de Ouro Preto/MG. Coordenada de Amarantina. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=5), com o cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1815188400000,
+   "endAt": 1815361199000,
+   "lat": -20.3132207,
+   "lng": -43.7103544,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/f221cecb-a176-47a3-a048-aa5a12064ce1/image?v=1797857309480",
+   "banner": "banners/f221cecb-a176-47a3-a048-aa5a12064ce1-1797857309480.jpg"
+  },
+  {
    "id": "2b9be382-ac8a-4015-bba2-53ae9deafa51",
    "name": "Dark Dimensions Fest 2027 — São Paulo/SP",
    "description": "10 e 11 de julho de 2027, abertura às 13h, na VIP Station, São Paulo/SP. Festival de heavy metal pelos 27 anos da Dark Dimensions, com Prong, Delain, Siegrid Ingrid, Stormsorrow, New Democracy, Storia, Medjay, Eclipsera e Master Dy, entre outros. Fonte: https://ingresso-master.com/108/dark-dimensions-fest-2027-27-anos/",
@@ -4370,6 +4760,19 @@
    "uf": "RJ",
    "imageUrl": "https://motovoz.com.br/api/public-places/112e7f0e-f328-489a-b1b3-c3d23ac0900e/image?v=1797598563332",
    "banner": "banners/112e7f0e-f328-489a-b1b3-c3d23ac0900e-1797598563332.jpg"
+  },
+  {
+   "id": "d4145709-b69c-414d-9088-a91ed8c69389",
+   "name": "53ª Festa do Peão de Tabapuã — Tabapuã/SP",
+   "description": "Festa do peão de 15 a 18 de julho de 2027 no Clube do Peão de Tabapuã, Tabapuã/SP (coordenadas do centro da cidade). Grade anunciada: 15/07 João Bosco & Vinícius, 16/07 Ana Castela, 17/07 Fernando & Sorocaba e 18/07 Gilberto & Gilmar; entrada gratuita. Fonte: post oficial @rodeiotabapua, https://www.instagram.com/p/DhIgmeBujLO/ .",
+   "branch": "feiras",
+   "startAt": 1815620400000,
+   "endAt": 1815965999000,
+   "lat": -20.9648397,
+   "lng": -49.0332398,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/d4145709-b69c-414d-9088-a91ed8c69389/image?v=1797857671254",
+   "banner": "banners/d4145709-b69c-414d-9088-a91ed8c69389-1797857671254.jpg"
   },
   {
    "id": "73027a20-ae4b-4ac7-a1b9-ca99f8fefd54",
@@ -4448,6 +4851,19 @@
    "uf": "MG",
    "imageUrl": "https://motovoz.com.br/api/public-places/7521090a-51a4-41f6-b49e-2456820ea2b9/image?v=1797368400000",
    "banner": "banners/7521090a-51a4-41f6-b49e-2456820ea2b9-1797368400000.jpg"
+  },
+  {
+   "id": "2d0afe55-813e-4af2-b7bb-9b4e8c04f3f0",
+   "name": "Aniversário de 3 Anos Skulls on The Ride — Belo Horizonte/MG",
+   "description": "Aniversário de 3 anos do Skulls on The Ride, no dia 24 de julho de 2027, em Belo Horizonte/MG. Local exato não divulgado no cartaz; coordenada do centro da cidade. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=5), com o cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1816398000000,
+   "endAt": 1816484399000,
+   "lat": -19.92861,
+   "lng": -43.935,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/2d0afe55-813e-4af2-b7bb-9b4e8c04f3f0/image?v=1797857309480",
+   "banner": "banners/2d0afe55-813e-4af2-b7bb-9b4e8c04f3f0-1797857309480.jpg"
   },
   {
    "id": "45e2147c-a377-47c2-bc3d-0e212947376e",
@@ -4593,6 +5009,45 @@
    "banner": "banners/e56290d4-1a77-455b-a772-1b2c7a78dc87-1797510700960.jpg"
   },
   {
+   "id": "ac2aadec-ae50-47dd-90da-022aa971c2f8",
+   "name": "2º Moto Fest Caeté Moto Grupo — Caeté/MG",
+   "description": "2º Moto Fest do Caeté Moto Grupo, de 6 a 8 de agosto de 2027, no Poliesportivo de Caeté/MG, com entrada franca. Coordenada do centro de Caeté. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=6), com o cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1817521200000,
+   "endAt": 1817780399000,
+   "lat": -19.897777,
+   "lng": -43.670278,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/ac2aadec-ae50-47dd-90da-022aa971c2f8/image?v=1797857309480",
+   "banner": "banners/ac2aadec-ae50-47dd-90da-022aa971c2f8-1797857309480.jpg"
+  },
+  {
+   "id": "c922e9fc-d9fc-4f13-a7ec-b780eceb2594",
+   "name": "3º Moto Iraí — Iraí/RS",
+   "description": "3º Moto Iraí, encontro de motociclistas de 6 a 8 de agosto de 2027, na Avenida General Flores da Cunha, em Iraí/RS. Coordenada do centro da cidade. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=6), com o cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1817521200000,
+   "endAt": 1817780399000,
+   "lat": -27.1955392,
+   "lng": -53.256791,
+   "uf": "SC",
+   "imageUrl": "https://motovoz.com.br/api/public-places/c922e9fc-d9fc-4f13-a7ec-b780eceb2594/image?v=1797857309480",
+   "banner": "banners/c922e9fc-d9fc-4f13-a7ec-b780eceb2594-1797857309480.jpg"
+  },
+  {
+   "id": "d43e130e-b1c3-480f-bd33-b5a6b6e3d51e",
+   "name": "São Carlos Rodeio Fest 2027 — São Carlos/SP",
+   "description": "Rodeio festival no período de 6 a 14 de agosto de 2027 (noites de programação ainda não detalhadas), na Avenida Getúlio Vargas, rotatória da antiga Cardinali, São Carlos/SP. Fonte: post oficial @saocarlosrodeiofest, https://www.instagram.com/p/DgI7RlsMkGB/ . Obs.: post oficial de pré-venda cita 5 a 14 de agosto; o save-the-date oficial diz 6 a 14 de agosto de 2027.",
+   "branch": "feiras",
+   "startAt": 1817521200000,
+   "endAt": 1818298799000,
+   "lat": -22.0353646,
+   "lng": -47.8667858,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/d43e130e-b1c3-480f-bd33-b5a6b6e3d51e/image?v=1797857671254",
+   "banner": "banners/d43e130e-b1c3-480f-bd33-b5a6b6e3d51e-1797857671254.jpg"
+  },
+  {
    "id": "85081a91-fd08-4daa-82ac-85b3829c9bdf",
    "name": "9º Rio das Flores Moto Fest — Rio das Flores/RJ",
    "description": "De 6 a 8 de agosto de 2027, em Parque de Eventos, Centro, Rio das Flores/RJ. Encontro tradicional do Vale do Café organizado pelo Rio das Flores Brasil MC, com bandas todos os dias, café da manhã no domingo, camping coberto e estacionamento para motorhomes. Fonte: https://www.fetimoto.com.br/eventos/9-rio-das-flores-moto-fest-14116",
@@ -4630,6 +5085,19 @@
    "uf": "SP",
    "imageUrl": "https://motovoz.com.br/api/public-places/9162202e-804b-4696-9c77-9c3738d88220/image?v=1797373819976",
    "banner": "banners/9162202e-804b-4696-9c77-9c3738d88220-1797373819976.jpg"
+  },
+  {
+   "id": "c57b38b6-4c03-4dc4-8cda-1d0b4edc0f17",
+   "name": "Rural Pride Kustom Kulture 10 Anos — Pindamonhangaba/SP",
+   "description": "Rural Pride Kustom Kulture, edição de 10 anos do encontro de cultura custom (hot rods, carros e motos customizados), de 13 a 15 de agosto de 2027, na Fazenda Princesa do Norte, em Pindamonhangaba/SP. Coordenada do centro da cidade. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=6), com o cartaz oficial do evento; a Fazenda Princesa do Norte fica em Pindamonhangaba, conforme a Prefeitura de Pindamonhangaba.",
+   "branch": "carros",
+   "startAt": 1818126000000,
+   "endAt": 1818385199000,
+   "lat": -22.9364,
+   "lng": -45.4622602,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/c57b38b6-4c03-4dc4-8cda-1d0b4edc0f17/image?v=1797857309480",
+   "banner": "banners/c57b38b6-4c03-4dc4-8cda-1d0b4edc0f17-1797857309480.jpg"
   },
   {
    "id": "817267f4-8629-410b-89ce-871894d01e0f",
@@ -4773,6 +5241,19 @@
    "uf": "MG",
    "imageUrl": "https://motovoz.com.br/api/public-places/e493cb8f-cd66-4f56-8f53-40327fc09aa5/image?v=1797373819976",
    "banner": "banners/e493cb8f-cd66-4f56-8f53-40327fc09aa5-1797373819976.jpg"
+  },
+  {
+   "id": "d657b4bf-ac83-4fa6-a387-39bb5a3eaef1",
+   "name": "14º Búzios Biker Fest — Armação dos Búzios/RJ",
+   "description": "14ª edição do Búzios Biker Fest, encontro internacional de motociclistas, de 26 a 29/08/2027, em Armação dos Búzios/RJ, realizado pelo Búzios Moto Clube em parceria com a Prefeitura. Shows de rock, camping, expositores, wheeling e globo da morte. O local exato de 2027 ainda não foi divulgado; a marcação está no Campo do Azul e Branco (bairro Armação), palco das edições de 2025 e 2026. Fonte: https://buziosmotoclube.com.br/",
+   "branch": "moto",
+   "startAt": 1819281600000,
+   "endAt": 1819594740000,
+   "lat": -22.752421,
+   "lng": -41.879632,
+   "uf": null,
+   "imageUrl": "https://motovoz.com.br/api/public-places/d657b4bf-ac83-4fa6-a387-39bb5a3eaef1/image?v=1797847200000",
+   "banner": "banners/d657b4bf-ac83-4fa6-a387-39bb5a3eaef1-1797847200000.jpg"
   },
   {
    "id": "5ced3fef-6f57-44bf-8781-21a5a0fe0262",
