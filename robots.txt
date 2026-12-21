@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /adm.html
+
+Sitemap: https://site.motovoz.com.br/sitemap.xml
