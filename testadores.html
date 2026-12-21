@@ -145,7 +145,7 @@ footer a:hover{color:var(--orange2)}
 
     <div class="form-card" id="inscricao">
       <h2>Quero participar do teste</h2>
-      <p class="sub">Preencha abaixo. Quando o link do teste sair, o convite chega no seu Gmail.</p>
+      <p class="sub">Preencha abaixo. Quando o link do teste sair, o convite chega no seu Gmail — e no WhatsApp, se você deixar o número.</p>
       <form id="testerForm" novalidate>
         <div class="field">
           <label for="f-name">Seu nome</label>
@@ -159,18 +159,24 @@ footer a:hover{color:var(--orange2)}
           <p class="err" id="err-email">Confira o e-mail — ele precisa estar certinho para o convite chegar.</p>
         </div>
         <div class="field">
+          <label for="f-whatsapp">WhatsApp <span style="color:var(--muted);font-weight:500">(opcional)</span></label>
+          <input id="f-whatsapp" name="whatsapp" type="tel" maxlength="20" autocomplete="tel" inputmode="tel" placeholder="(21) 99999-9999">
+          <p class="hint">Só para te avisar e enviar o link do teste. Não é publicado nem usado para propaganda.</p>
+          <p class="err" id="err-whatsapp">Confira o WhatsApp — DDD + número, ou deixe vazio.</p>
+        </div>
+        <div class="field">
           <label for="f-city">Cidade / UF <span style="color:var(--muted);font-weight:500">(opcional)</span></label>
           <input id="f-city" name="city" maxlength="80" placeholder="Ex.: Rio de Janeiro / RJ">
         </div>
         <label class="honey" aria-hidden="true">Empresa<input name="empresa" tabindex="-1" autocomplete="off"></label>
         <label class="consent">
           <input name="accept" type="checkbox" required>
-          <span>Autorizo o Moto Voz a usar meu e-mail <b>somente para me convidar para o teste fechado</b> e enviar orientações do teste. Sei que preciso manter o aplicativo instalado por 14 dias. Nada de spam.</span>
+          <span>Autorizo o Moto Voz a usar meu e-mail — e meu WhatsApp, se eu informar — <b>somente para me convidar para o teste fechado</b> e enviar orientações do teste. Sei que preciso manter o aplicativo instalado por 14 dias. Nada de spam.</span>
         </label>
         <button class="btn full" type="submit" id="testerSubmit">Quero participar do teste →</button>
         <div class="msg" id="testerMsg" role="status"></div>
       </form>
-      <p class="privacy-note">Seu e-mail não é publicado nem usado para propaganda.<br>
+      <p class="privacy-note">Seu e-mail e seu WhatsApp não são publicados nem usados para propaganda.<br>
       <a href="https://motovoz.com.br/privacy.html">Política de Privacidade</a> · <a href="mailto:app.motovoz@gmail.com">app.motovoz@gmail.com</a></p>
     </div>
   </div>
@@ -233,19 +239,21 @@ footer a:hover{color:var(--orange2)}
 <script>
 (function(){
 var form=document.getElementById('testerForm'),btn=document.getElementById('testerSubmit'),msg=document.getElementById('testerMsg');
-var fName=document.getElementById('f-name'),fEmail=document.getElementById('f-email');
+var fName=document.getElementById('f-name'),fEmail=document.getElementById('f-email'),fWhats=document.getElementById('f-whatsapp');
 function fieldErr(input,errId,on){input.setAttribute('aria-invalid',on?'true':'false');document.getElementById(errId).className='err'+(on?' on':'');}
-[fName,fEmail].forEach(function(i){i.addEventListener('input',function(){fieldErr(i,i===fName?'err-name':'err-email',false);});});
+[fName,fEmail,fWhats].forEach(function(i){i.addEventListener('input',function(){fieldErr(i,i===fName?'err-name':i===fEmail?'err-email':'err-whatsapp',false);});});
 function show(t,ok){msg.textContent=t;msg.className='msg '+(ok?'ok':'err');msg.scrollIntoView({behavior:'smooth',block:'center'});}
 form.addEventListener('submit',function(ev){
   ev.preventDefault();
   var fd=new FormData(form),d={};
-  ['name','email','city','empresa'].forEach(function(k){d[k]=String(fd.get(k)||'').trim();});
+  ['name','email','whatsapp','city','empresa'].forEach(function(k){d[k]=String(fd.get(k)||'').trim();});
   d.accept=!!form.accept.checked;
   var bad=false;
   if(d.name.length<2){fieldErr(fName,'err-name',true);bad=true;}
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email)){fieldErr(fEmail,'err-email',true);bad=true;}
-  if(bad){(d.name.length<2?fName:fEmail).focus();return;}
+  var wa=d.whatsapp.replace(/\D/g,'');if(wa.length>=12&&wa.indexOf('55')===0)wa=wa.slice(2);
+  if(wa&&!/^[1-9]\d9?\d{8}$/.test(wa)){fieldErr(fWhats,'err-whatsapp',true);bad=true;}
+  if(bad){(d.name.length<2?fName:!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email)?fEmail:fWhats).focus();return;}
   if(!d.accept)return show('Marque a autorização para podermos te enviar o convite do teste.',false);
   btn.disabled=true;btn.textContent='Enviando…';
   d.envioId=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():'envio-'+Date.now()+'-'+Math.random().toString(36).slice(2);
@@ -267,7 +275,7 @@ form.addEventListener('submit',function(ev){
     .catch(function(){return enviarClassico();});};
   enviar()
     .then(function(r){return r.json().catch(function(){return{};}).then(function(j){if(!r.ok)throw new Error(j.error||'Não foi possível enviar agora. Tente de novo em instantes.');});})
-    .then(function(){form.reset();show('Inscrição recebida! ✅ Quando o teste abrir na Google Play, o link de convite chega no seu e-mail. Fique de olho na caixa de entrada e no spam.',true);})
+    .then(function(){form.reset();show('Inscrição recebida! ✅ Quando o teste abrir na Google Play, o link de convite chega no seu e-mail'+(wa?' e no seu WhatsApp':'')+'. Fique de olho na caixa de entrada e no spam.',true);})
     .catch(function(e){var m=e&&e.message&&!/failed to fetch|networkerror|load failed/i.test(e.message)?e.message:'Não conseguimos enviar agora — pode ser instabilidade da conexão. Tente de novo em instantes ou escreva para app.motovoz@gmail.com.';show(m,false);})
     .finally(function(){btn.disabled=false;btn.textContent='Quero participar do teste →';});
 });
