@@ -55,7 +55,7 @@
           '<span class="rank-km">' + km(e) + '</span>' +
           '<span class="rank-ach">🏅 ' + num(e.achievements) + '</span></div>';
       }).join('')
-        : '<p class="sub">O ranking está começando — aceite participar na entrada do app ou no Passaporte e seja o primeiro.</p>';
+        : '<p class="sub">O ranking está começando — todos participam automaticamente ao preencher nome e estado no Passaporte; para sair, basta desativar no Passaporte.</p>';
     }
     var full = document.getElementById('rankFull');
     if (full) {
@@ -66,7 +66,7 @@
               '<span class="rank-pilot">' + photo(e) + esc(e.name) + '</span></td><td>' + esc(e.uf) +
               '</td><td class="rank-medals-td">' + medals(e) + '</td><td>' + fmt(e.points) + '</td><td class="rank-km-td">' + km(e) + '</td><td>🏅 ' + num(e.achievements) + '</td></tr>';
           }).join('') + '</tbody></table>'
-        : '<p class="sub">Ainda ninguém no ranking. Abra o Moto Voz, aceite o Ranking na entrada ou no Passaporte, preencha o Passaporte e participe — nome, estado, foto do Passaporte (ou a logo), pontuação, km rodados e conquistas.</p>';
+        : '<p class="sub">Ainda ninguém no ranking. Abra o Moto Voz e preencha nome e estado no Passaporte: a participação é automática — nome, estado, foto do Passaporte (ou a logo), pontuação, km rodados e conquistas. Para sair, basta desativar no Passaporte.</p>';
     }
     var w = document.getElementById('rankWeek');
     if (w && week) w.textContent = 'Semana de ' + week + ' · atualizado direto do aplicativo';
