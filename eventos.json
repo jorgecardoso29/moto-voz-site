@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-22T10:28:35.126Z",
+ "updatedAt": "2026-12-22T18:01:15.958Z",
  "source": "https://motovoz.com.br/api/public-places",
- "count": 446,
+ "count": 453,
  "stats": {
-  "totalPlaces": 2660,
-  "totalEvents": 450,
+  "totalPlaces": 2752,
+  "totalEvents": 457,
   "categories": {
-   "Mirante": 180,
-   "Ponto de visitação": 650,
-   "Praia": 246,
-   "Cachoeira": 216,
-   "Evento": 450,
-   "Motoclube": 872,
+   "Mirante": 185,
+   "Ponto de visitação": 664,
+   "Praia": 257,
+   "Cachoeira": 258,
+   "Evento": 457,
+   "Motoclube": 885,
    "Monumento Biker": 46
   }
  },
@@ -1031,6 +1031,19 @@
    "banner": "banners/28173510-e830-4616-964f-b02629f2dbe2-1797857330696.jpg"
   },
   {
+   "id": "8706956c-0a86-4c15-a7c4-17ce8082d2ee",
+   "name": "1ª Corrida Solidária da Favela — Alagoinhas/BA",
+   "description": "Em 17 de janeiro de 2027, a partir das 6h, com concentração no Largo do Cruzeirinho, Santo Antônio, em Alagoinhas/BA. Corrida solidária de 3 km e 5 km, com doação de alimentos para distribuição na comunidade. Fonte: imprensa local com divulgação do evento.",
+   "branch": "solidario",
+   "startAt": 1800176400000,
+   "endAt": 1800241199000,
+   "lat": -12.12738,
+   "lng": -38.44183,
+   "uf": "BA",
+   "imageUrl": "https://motovoz.com.br/api/public-places/8706956c-0a86-4c15-a7c4-17ce8082d2ee/image?v=1797935263419",
+   "banner": "banners/8706956c-0a86-4c15-a7c4-17ce8082d2ee-1797935263419.jpg"
+  },
+  {
    "id": "23743846-4d69-4479-8e98-b65899bc63d9",
    "name": "Dia Nacional do Fusca — São Bernardo do Campo/SP",
    "description": "17 de janeiro de 2027, das 9h às 15h, no São Bernardo Plaza Shopping (Av. Rotary, 624). Encontro do Dia Nacional do Fusca organizado pelo Fusca Clube do Brasil, reunindo Fuscas e derivados. Fonte: https://www.instagram.com/p/DgyQSIeIhw4/",
@@ -1081,6 +1094,19 @@
    "uf": "RS",
    "imageUrl": "https://motovoz.com.br/api/public-places/92828c92-9471-4dfc-bcc0-28a243f5fdcc/image?v=1797301500000",
    "banner": "banners/92828c92-9471-4dfc-bcc0-28a243f5fdcc-1797301500000.jpg"
+  },
+  {
+   "id": "9caf60d5-a3e3-4f7e-99ea-12264fdac235",
+   "name": "24º Encontro Nacional de Motociclistas de Afogados da Ingazeira — Afogados da In",
+   "description": "De 21 a 24 de janeiro de 2027, em Afogados da Ingazeira/PE, com local exato ainda não divulgado e coordenada no centro da cidade. Encontro nacional de motociclistas incluído no calendário oficial do município. Fonte: Empetur/Governo de Pernambuco, com cartaz oficial do evento.",
+   "branch": "moto",
+   "startAt": 1800500400000,
+   "endAt": 1800845999000,
+   "lat": -7.751,
+   "lng": -37.639,
+   "uf": "PE",
+   "imageUrl": "https://motovoz.com.br/api/public-places/9caf60d5-a3e3-4f7e-99ea-12264fdac235/image?v=1797935263419",
+   "banner": "banners/9caf60d5-a3e3-4f7e-99ea-12264fdac235-1797935263419.jpg"
   },
   {
    "id": "7f377c1a-c420-4edd-838d-74c49bcee818",
@@ -1237,6 +1263,19 @@
    "uf": "MG",
    "imageUrl": "https://motovoz.com.br/api/public-places/ce54a963-69e2-4ef0-9e73-61c0314c08e0/image?v=1797510700858",
    "banner": "banners/ce54a963-69e2-4ef0-9e73-61c0314c08e0-1797510700858.jpg"
+  },
+  {
+   "id": "c169645e-98de-44e7-a746-de7f0acd04c1",
+   "name": "SFX — Spotify Superfans Experience 2027 — São Paulo/SP",
+   "description": "De 23 a 24 de janeiro de 2027, no Distrito Anhembi, Av. Olavo Fontoura, 1209, Santana, em São Paulo/SP. Primeira edição do festival de superfãs do Spotify. Fonte: divulgação oficial do evento.",
+   "branch": "rock",
+   "startAt": 1800673200000,
+   "endAt": 1800845999000,
+   "lat": -23.51511,
+   "lng": -46.64275,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/c169645e-98de-44e7-a746-de7f0acd04c1/image?v=1797935263419",
+   "banner": "banners/c169645e-98de-44e7-a746-de7f0acd04c1-1797935263419.jpg"
   },
   {
    "id": "c1f3eb0d-eea0-4ca9-9324-395b560880e1",
@@ -1744,6 +1783,19 @@
    "uf": "SC",
    "imageUrl": "https://motovoz.com.br/api/public-places/340cd501-6ddb-4002-919b-e16e980480b6/image?v=1797373819976",
    "banner": "banners/340cd501-6ddb-4002-919b-e16e980480b6-1797373819976.jpg"
+  },
+  {
+   "id": "4fec6f84-f107-446b-80d7-951165e61b37",
+   "name": "1º Festival da Cerveja de Araçatuba - CervejAta — Araçatuba/SP",
+   "description": "Em 6 de fevereiro de 2027, das 10h às 22h, na Praça Dr. Hugo Lippi Junior, Praça Olímpica, em Araçatuba/SP. Festival da Prefeitura e da Secretaria de Turismo com oito cervejarias locais. Fonte: Prefeitura de Araçatuba.",
+   "branch": "comida",
+   "startAt": 1801918800000,
+   "endAt": 1801962000000,
+   "lat": -21.215653,
+   "lng": -50.444267,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/4fec6f84-f107-446b-80d7-951165e61b37/image?v=1797935263419",
+   "banner": "banners/4fec6f84-f107-446b-80d7-951165e61b37-1797935263419.jpg"
   },
   {
    "id": "ad0efc21-e1d0-45e2-9c32-f5f0c204727c",
@@ -3241,6 +3293,19 @@
    "banner": "banners/5a02c391-1e51-48ba-90a1-e1a45ed5b656-1797510700941.jpg"
   },
   {
+   "id": "d7f2c948-820b-4047-a5fd-e7d9ce76cbc3",
+   "name": "Nu RockCorps 2027 — São Paulo/SP",
+   "description": "Em 17 de abril de 2027, no Nubank Parque, Av. Francisco Matarazzo, 1705, em São Paulo/SP. Festival com Black Eyed Peas e João Gomes; entrada destinada a clientes Nubank que cumprirem quatro horas de voluntariado. Fonte: anúncio oficial do Nubank.",
+   "branch": "rock",
+   "startAt": 1807930800000,
+   "endAt": 1808017199000,
+   "lat": -23.52735,
+   "lng": -46.67926,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/d7f2c948-820b-4047-a5fd-e7d9ce76cbc3/image?v=1797935263419",
+   "banner": "banners/d7f2c948-820b-4047-a5fd-e7d9ce76cbc3-1797935263419.jpg"
+  },
+  {
    "id": "0c4fb2e3-2843-438c-b90e-328aafc08bcc",
    "name": "Corrida e Caminhada Solidária do Candinho — Campinas/SP",
    "description": "18 de abril de 2027, às 7h30, no Casarão Candido/Fazenda Cândido Ferreira (Rua Helena Fabrini, s/n, Sousas), Campinas/SP. Corrida de 5 e 10 km e caminhada de 5 km — 'Passos que Transformam Histórias' — em prol do Serviço de Saúde Dr. Cândido Ferreira. Fonte: página oficial de inscrição no Ticket Sports.",
@@ -4266,6 +4331,19 @@
    "uf": "SP",
    "imageUrl": "https://motovoz.com.br/api/public-places/ee427648-dbac-44ac-9689-68ece5c35b80/image?v=1797488750217",
    "banner": "banners/ee427648-dbac-44ac-9689-68ece5c35b80-1797488750217.jpg"
+  },
+  {
+   "id": "6445defd-124b-49f0-8e43-8e138076b1bf",
+   "name": "22ª Fenavinho — Festa Nacional do Vinho — Bento Gonçalves/RS",
+   "description": "De 27 de maio a 6 de junho de 2027, no Parque de Eventos de Bento Gonçalves/RS, junto à ExpoBento. Edição dos 60 anos da Festa Nacional do Vinho. Fonte: portal oficial de turismo de Bento Gonçalves.",
+   "branch": "comida",
+   "startAt": 1811386800000,
+   "endAt": 1812337199000,
+   "lat": -29.16752,
+   "lng": -51.49289,
+   "uf": "RS",
+   "imageUrl": "https://motovoz.com.br/api/public-places/6445defd-124b-49f0-8e43-8e138076b1bf/image?v=1797935263419",
+   "banner": "banners/6445defd-124b-49f0-8e43-8e138076b1bf-1797935263419.jpg"
   },
   {
    "id": "4c845b23-3317-40a0-962c-7c43ccb7309b",
@@ -5579,6 +5657,19 @@
    "uf": "ES",
    "imageUrl": "https://motovoz.com.br/api/public-places/f6dd3329-db52-44a4-81d4-be71a5be3fd7/image?v=1797373819976",
    "banner": "banners/f6dd3329-db52-44a4-81d4-be71a5be3fd7-1797373819976.jpg"
+  },
+  {
+   "id": "f747ddf1-40f4-4a5e-9ee8-fef41c3230df",
+   "name": "Encontro das Tribos Ribeirão Preto 2027 — Ribeirão Preto/SP",
+   "description": "Em 16 de outubro de 2027, no Estádio Dr. Francisco de Palma Travassos, em Ribeirão Preto/SP. Edição anunciada como a última do festival na cidade. Fonte: divulgação da arte oficial de line-up.",
+   "branch": "rock",
+   "startAt": 1823655600000,
+   "endAt": 1823741999000,
+   "lat": -21.18604,
+   "lng": -47.7795,
+   "uf": "SP",
+   "imageUrl": "https://motovoz.com.br/api/public-places/f747ddf1-40f4-4a5e-9ee8-fef41c3230df/image?v=1797935263419",
+   "banner": "banners/f747ddf1-40f4-4a5e-9ee8-fef41c3230df-1797935263419.jpg"
   },
   {
    "id": "f6c5ebbb-27c1-4f06-9b67-db96bb1509a0",
