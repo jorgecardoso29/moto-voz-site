@@ -1,0 +1,55 @@
+{
+  "atualizadoEm": "2026-12-22",
+  "itens": [
+    {
+      "tipo": "noticia",
+      "categoria": "mercado",
+      "titulo": "Honda Super Cub de até 105 km/l é eleita Moto do Ano de 2026 no Japão",
+      "resumo": "A cub mais vendida do mundo levou o prêmio japonês com consumo de até 105 km/l.",
+      "fonte": "MOTOO",
+      "data": "21/12/2026",
+      "link": "https://www.motoo.com.br/noticias/",
+      "imagem": ""
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "lancamento",
+      "titulo": "Kawasaki KLE500 2027 chega ao Brasil por R$ 39.990",
+      "resumo": "A trail média da Kawasaki estreia no país mirando quem quer estrada e terra leve.",
+      "fonte": "MOTOO",
+      "data": "21/12/2026",
+      "link": "https://www.motoo.com.br/noticias/",
+      "imagem": ""
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "motogp",
+      "titulo": "Márquez alerta: MotoGP precisa cuidar dos pilotos com calendário pesado",
+      "resumo": "O campeão chamou atenção para o desgaste físico e mental do calendário atual.",
+      "fonte": "Grande Prêmio",
+      "data": "21/12/2026",
+      "link": "https://grandepremio.com/br/motogp/marc-marquez-alerta-motogp-sobre-calendario-e-desgaste-dos-pilotos-precisam-cuidar-deles/",
+      "imagem": ""
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "eventos",
+      "titulo": "Festival Interlagos 2027 já tem datas em maio",
+      "resumo": "O maior festival de motos do país confirmou a edição de 2027 em Interlagos.",
+      "fonte": "MOTOO",
+      "data": "21/12/2026",
+      "link": "https://www.motoo.com.br/noticias/",
+      "imagem": ""
+    },
+    {
+      "tipo": "publicidade",
+      "categoria": "parceiro",
+      "titulo": "Sua loja, hotel ou restaurante aqui: anuncie para quem roda de moto",
+      "resumo": "Espaço de parceiro no widget de notícias do Moto Voz.",
+      "fonte": "Moto Voz Parceiros",
+      "data": "",
+      "link": "https://site.motovoz.com.br/parceiro.html",
+      "imagem": ""
+    }
+  ]
+}
