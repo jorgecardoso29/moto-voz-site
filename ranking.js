@@ -132,4 +132,13 @@
     }
   };
   carregar(1);
+  // Regra do Jorge (21/12/2026): atualizar tudo junto — aplicativo,
+  // site, página inicial e ranking. Página aberta relê o ranking do
+  // aplicativo a cada minuto e ao voltar para a aba.
+  setInterval(function () {
+    if (document.visibilityState !== 'hidden') carregar(1);
+  }, 60000);
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible') carregar(1);
+  });
 })();

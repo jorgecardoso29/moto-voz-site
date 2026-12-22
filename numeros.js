@@ -72,7 +72,7 @@
   }
   function aplicar(stats){
     itens.forEach(function(item){
-      if (item.final !== null) return;
+      if (item.el.hasAttribute('data-count')) return;
       var valor = null;
       if (stats){
         // Total soma lugares + rotas/desafios fixos (Serra, Via Urbana,
@@ -83,8 +83,17 @@
         else if (item.el.dataset.num === 'events') valor = stats.totalEvents;
         else if (item.el.dataset.cat && stats.categories) valor = stats.categories[item.el.dataset.cat];
       }
-      item.final = typeof valor === 'number' ? valor : item.reserva;
-      if (reduzido) mostrar(item, item.final);
+      if (typeof valor === 'number'){
+        // Atualização periódica: se o número mudou no aplicativo, a
+        // página aberta acompanha sem precisar recarregar.
+        if (item.final !== valor){
+          item.final = valor;
+          if (item.feito || reduzido) mostrar(item, item.final);
+        }
+      } else if (item.final === null){
+        item.final = item.reserva;
+        if (reduzido) mostrar(item, item.final);
+      }
     });
     verificarPosicoes();
     tentarTodos();
@@ -92,6 +101,8 @@
   function mostrarDataAtualizacao(iso){
     var el = document.getElementById('siteUpdatedAt');
     if (!el || !iso) return;
+    // Aceita ISO ou milissegundos (lastChangeAt do aplicativo): a data
+    // exibida é a da última mudança real nas marcações, não a da visita.
     var data = new Date(iso);
     if (isNaN(data.getTime())) return;
     try {
@@ -105,17 +116,29 @@
       .then(function(r){ if (timer) clearTimeout(timer); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .catch(function(e){ if (timer) clearTimeout(timer); throw e; });
   }
-  buscarJson('https://motovoz.com.br/api/public-stats', 6000)
-    .then(function(d){
-      if (!d || !d.stats) throw new Error('sem stats');
-      mostrarDataAtualizacao(d.updatedAt); aplicar(d.stats);
-    })
-    .catch(function(){
-      return buscarJson('eventos.json', 6000).then(function(d){
-        mostrarDataAtualizacao(d && d.updatedAt); aplicar(d && d.stats ? d.stats : null);
-      });
-    })
-    .catch(function(){ aplicar(null); });
+  function carregarNumeros(){
+    return buscarJson('https://motovoz.com.br/api/public-stats', 6000)
+      .then(function(d){
+        if (!d || !d.stats) throw new Error('sem stats');
+        mostrarDataAtualizacao(d.lastChangeAt || d.updatedAt); aplicar(d.stats);
+      })
+      .catch(function(){
+        return buscarJson('eventos.json', 6000).then(function(d){
+          mostrarDataAtualizacao(d && d.updatedAt); aplicar(d && d.stats ? d.stats : null);
+        });
+      })
+      .catch(function(){ aplicar(null); });
+  }
+  carregarNumeros();
+  // Regra do Jorge (21/12/2026): atualizar tudo junto — aplicativo,
+  // site, página inicial e ranking. Página aberta relê os números do
+  // aplicativo a cada minuto e ao voltar para a aba.
+  setInterval(function(){
+    if (document.visibilityState !== 'hidden') carregarNumeros();
+  }, 60000);
+  document.addEventListener('visibilitychange', function(){
+    if (document.visibilityState === 'visible') carregarNumeros();
+  });
   verificarPosicoes();
   tentarTodos();
 })();
