@@ -25,6 +25,17 @@
   .topo{display:flex;align-items:center;justify-content:space-between;gap:10px}
   #sair{padding:9px 14px;border-radius:999px;border:1px solid #4a4038;background:#1d1915;color:#d8cfc2;font-weight:700;cursor:pointer}
   .dica{color:#b8ab9a;font-size:13px;line-height:1.5;margin-top:22px}
+  #remocoes{margin-top:26px;background:#1d1915;border:1px solid #38302a;border-radius:16px;padding:18px}
+  #remocoes h2{margin:0 0 6px;font-size:20px}
+  #remocoes .status{color:#ffbc83;font-size:14px;min-height:20px}
+  .rem-card{background:#12100e;border:1px solid #38302a;border-radius:14px;padding:14px;margin-top:12px}
+  .rem-card h3{margin:0 0 6px;font-size:17px}
+  .rem-card p{color:#d8cfc2;font-size:14px;line-height:1.5;margin:6px 0}
+  .rem-card ul{margin:8px 0;padding-left:20px;color:#f5f2ec;font-size:14px;line-height:1.6}
+  .rem-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+  .rem-del{background:#7a1f16;color:#fff;border:1px solid #a33;border-radius:12px;padding:13px 18px;font-size:16px;font-weight:800;cursor:pointer}
+  .rem-del:disabled{opacity:.45;cursor:default}
+  .rem-dismiss{background:#242019;color:#d8cfc2;border:1px solid #4a4038;border-radius:12px;padding:13px 16px;font-weight:700;cursor:pointer}
 </style>
 </head>
 <body>
@@ -49,11 +60,16 @@
       </div>
       <button id="sair" type="button">Sair</button>
     </div>
+    <section id="remocoes" aria-label="Solicitações de remoção de marcações">
+      <h2>🗑️ Remoções</h2>
+      <p class="status" id="remocoesStatus" role="status" aria-live="polite"></p>
+      <div id="remocoesBody"></div>
+    </section>
     <div id="conteudo"></div>
     <p class="dica">Para virar atalho na tela inicial do celular: abra esta página no Chrome, toque nos três pontinhos ⋮ e escolha “Adicionar à tela inicial”. O ícone abre direto neste painel.</p>
   </div>
 </main>
-<script src="https://motovoz.com.br/painel-adm.js?v=285"></script>
+<script src="https://motovoz.com.br/painel-adm.js?v=286"></script>
 <script>
 (function () {
   'use strict';
@@ -61,10 +77,71 @@
   var KEY = 'mv-adm-token';
   var handle = null;
   function token() { try { return sessionStorage.getItem(KEY) || ''; } catch (e) { return ''; } }
+
+  function apiAdmin(path, body) {
+    return fetch(API + path, { method: body ? 'POST' : 'GET',
+      headers: Object.assign({ Authorization: 'Bearer ' + token() }, body ? { 'Content-Type': 'application/json' } : {}),
+      body: body ? JSON.stringify(body) : undefined
+    }).then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || 'Erro no servidor'); return j; }); });
+  }
+  function carregarRemocoes() {
+    var body = document.getElementById('remocoesBody'), status = document.getElementById('remocoesStatus');
+    status.textContent = 'Carregando…';
+    apiAdmin('/api/admin/removal-requests').then(function (result) {
+      var list = result.requests || [];
+      var pending = list.filter(function (r) { return r.status === 'pendente'; });
+      status.textContent = pending.length
+        ? pending.length + (pending.length === 1 ? ' solicitação aguardando sua decisão.' : ' solicitações aguardando sua decisão.')
+        : 'Nenhuma remoção aguardando. Solicitações conferidas do Ultron/J.A.R.V.I.S aparecem aqui para apagar com um clique.';
+      body.replaceChildren();
+      list.forEach(function (r) {
+        var card = document.createElement('article'); card.className = 'rem-card';
+        var h3 = document.createElement('h3'); h3.textContent = r.title; card.append(h3);
+        var meta = document.createElement('p');
+        meta.textContent = 'Pedido por ' + (r.requestedBy || 'Ultron') + ' · ' + new Date(r.createdAt).toLocaleString('pt-BR')
+          + ' · ' + r.items.length + ' marcações (' + r.existingCount + ' ainda no mapa)'
+          + (r.status === 'executada' ? ' · ✅ apagada (' + r.deletedCount + ' removidas)' : r.status === 'recusada' ? ' · recusada' : ' · aguardando');
+        card.append(meta);
+        if (r.reason) { var reason = document.createElement('p'); reason.textContent = r.reason; card.append(reason); }
+        var ul = document.createElement('ul');
+        r.items.forEach(function (item) {
+          var li = document.createElement('li');
+          li.textContent = (item.exists ? '' : '(já não está no mapa) ') + item.name + (item.category ? ' · ' + item.category : '');
+          ul.append(li);
+        });
+        card.append(ul);
+        if (r.status === 'pendente') {
+          var actions = document.createElement('div'); actions.className = 'rem-actions';
+          var del = document.createElement('button'); del.type = 'button'; del.className = 'rem-del';
+          del.textContent = '🗑️ Apagar ' + r.existingCount + (r.existingCount === 1 ? ' marcação' : ' marcações');
+          del.disabled = !r.existingCount;
+          del.onclick = function () {
+            if (!confirm('Apagar ' + r.existingCount + ' marcações de uma vez?\n\n' + r.title + '\n\nIsso remove do mapa agora.')) return;
+            del.disabled = true; status.textContent = 'Apagando…';
+            apiAdmin('/api/admin/removal-requests/execute', { id: r.id, confirm: 'APAGAR' }).then(function (done) {
+              status.textContent = '✅ ' + done.deleted + ' marcações apagadas. Mapa agora com ' + done.totalPlaces + '.';
+              carregarRemocoes();
+            }).catch(function (e) { status.textContent = e.message; del.disabled = false; });
+          };
+          var dismiss = document.createElement('button'); dismiss.type = 'button'; dismiss.className = 'rem-dismiss';
+          dismiss.textContent = 'Recusar solicitação';
+          dismiss.onclick = function () {
+            if (!confirm('Recusar esta solicitação? Nada é apagado.')) return;
+            dismiss.disabled = true;
+            apiAdmin('/api/admin/removal-requests/dismiss', { id: r.id }).then(carregarRemocoes)
+              .catch(function (e) { status.textContent = e.message; dismiss.disabled = false; });
+          };
+          actions.append(del, dismiss); card.append(actions);
+        }
+        body.append(card);
+      });
+    }).catch(function (e) { status.textContent = e.message; });
+  }
   function mostrarPainel() {
     document.getElementById('login').hidden = true;
     document.getElementById('painel').hidden = false;
     if (handle) handle.stop();
+    carregarRemocoes();
     handle = window.MotoPainelAdm.mount(document.getElementById('conteudo'), {
       apiBase: API,
       getToken: token,
