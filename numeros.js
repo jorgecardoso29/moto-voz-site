@@ -70,7 +70,7 @@
   } else {
     itens.forEach(function(item){ item.visivel = true; });
   }
-  function aplicar(stats){
+  function aplicar(stats, reserva){
     itens.forEach(function(item){
       if (item.el.hasAttribute('data-count')) return;
       var valor = null;
@@ -83,6 +83,9 @@
         else if (item.el.dataset.num === 'events') valor = stats.totalEvents;
         else if (item.el.dataset.cat && stats.categories) valor = stats.categories[item.el.dataset.cat];
       }
+      // Fallback velho (eventos.json parado) nunca regride abaixo da
+      // reserva do HTML: o numero so aumenta.
+      if (reserva && typeof valor === 'number' && valor < item.reserva) valor = item.reserva;
       if (typeof valor === 'number'){
         // Atualização periódica: se o número mudou no aplicativo, a
         // página aberta acompanha sem precisar recarregar.
@@ -124,7 +127,7 @@
       })
       .catch(function(){
         return buscarJson('eventos.json', 6000).then(function(d){
-          mostrarDataAtualizacao(d && d.updatedAt); aplicar(d && d.stats ? d.stats : null);
+          aplicar(d && d.stats ? d.stats : null, true);
         });
       })
       .catch(function(){ aplicar(null); });
