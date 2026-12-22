@@ -131,7 +131,6 @@
         + '<p class="ev-when">📅 ' + fmtDate(ev.startAt) + ' · ' + fmtTime(ev.startAt)
         + (dayKey(ev.endAt) !== dayKey(ev.startAt) ? ' até ' + fmtDate(ev.endAt) : '') + '</p>'
         + (ev.description ? '<p class="ev-desc">' + esc(ev.description) + '</p>' : '')
-        + '<a class="btn small" href="https://motovoz.com.br/#rota=' + ev.lat + ',' + ev.lng + '&nome=' + encodeURIComponent(ev.name) + '">🧭 Traçar rota no aplicativo</a>'
         + '</div></article>';
     }).join('');
 
@@ -209,6 +208,6 @@
     })
     .catch(function () {
       root.innerHTML = '<p class="sub">Não consegui carregar os eventos agora. '
-        + '<a href="https://motovoz.com.br" style="color:#ffa200;font-weight:700">Abrir o Moto Voz</a> para ver o calendário no aplicativo.</p>';
+        + '<a href="testadores.html" style="color:#ffa200;font-weight:700">🧪 QUERO SER TESTADOR</a> para participar do teste do Moto Voz.</p>';
     });
 })();

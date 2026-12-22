@@ -12,9 +12,9 @@ a{color:inherit;text-decoration:none}
 .brand img.wordmark{width:auto;height:28px;border-radius:0;object-fit:contain}
 @media(max-width:640px){.brand img.wordmark{height:23px}}
 .nav{display:flex;gap:2px;margin-left:20px;padding-left:0;flex-wrap:nowrap;justify-content:flex-start;white-space:nowrap}
-.top .btn.small{margin-left:auto}
+.top .btn.small{margin-left:auto;flex:none}
 .nav a{padding:8px 7px;border-radius:999px;font-size:13px;font-weight:600;color:#cfc9bd;white-space:nowrap}
-@media(min-width:901px) and (max-width:1180px){.top{gap:14px}.nav{margin-left:6px;padding-left:0}.nav a{padding:8px 3px;font-size:11.5px}.brand{gap:8px}.brand img{width:32px;height:32px}.brand img.wordmark{height:20px}.btn.small{padding:8px 10px;font-size:12px}}
+@media(min-width:901px) and (max-width:1180px){.top{gap:10px}.nav{margin-left:2px;padding-left:0}.nav a{padding:8px 2px;font-size:10.5px}.brand{gap:6px}.brand img{width:28px;height:28px}.brand img.wordmark{height:17px}.top .btn.small{padding:8px 9px;font-size:11px}}
 .nav a:hover{color:#fff;background:#1b1915}
 .nav a.on{color:#ffb25e;background:#2a1c0d}
 .btn{display:inline-block;background:linear-gradient(135deg,#ff6a00,#ffa200);color:#fff;font-weight:800;padding:13px 24px;border-radius:999px;box-shadow:0 10px 28px rgba(255,106,0,.35);white-space:nowrap}
@@ -84,7 +84,12 @@ footer{border-top:1px solid #26221c;padding:36px 0 24px;background:#0a0a0b}
  .nav.open{display:flex}
  .nav a{padding:13px 14px;font-size:16px}
  .burger{display:block}
- .top .btn.small{display:none}
+ .top{gap:10px;padding-inline:14px}
+ .top .btn.small{display:inline-block;margin-left:auto;padding:8px 11px;font-size:11px}
+ .burger{margin-left:0;padding:8px 2px}
+ .brand{gap:7px}
+ .brand img{width:34px;height:34px}
+ .brand img.wordmark{height:20px}
  .hero{padding:44px 0 40px}
  .hero-grid,.split{grid-template-columns:1fr;gap:32px}
  .hero-art img{aspect-ratio:16/11}
@@ -565,3 +570,5 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
  .features .card h3{font-size:17px}
  .features .card p{font-size:13px}
 }
+
+@media(max-width:380px){.top{gap:7px;padding-inline:10px}.brand img{width:30px;height:30px}.brand img.wordmark{height:17px}.top .btn.small{padding:7px 8px;font-size:10px}}
