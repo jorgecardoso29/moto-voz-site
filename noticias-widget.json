@@ -1,60 +1,60 @@
 {
-  "atualizadoEm": "2026-12-22",
+  "atualizadoEm": "2026-12-23",
   "itens": [
     {
       "categoria": "mercado",
+      "credito": "Foto: Cppfront · CC0",
       "data": "22/12/2026",
       "fonte": "MOTOO",
-      "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Honda_CB500X.jpg/1280px-Honda_CB500X.jpg",
-      "link": "https://www.motoo.com.br/quanto-custa-moto-honda-zero-km-dezembro-2026/",
-      "resumo": "Da Pop 110i, a R$ 10.588, à Gold Wing, a R$ 304.450, confira a tabela sugerida da Honda.",
+      "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/DOMINAR_400_naked_cruiser_img2.jpg/1280px-DOMINAR_400_naked_cruiser_img2.jpg",
+      "link": "https://www.motoo.com.br/bajaj-supera-80-mil-motos-emplacadas-no-brasil-veja-os-numeros-em-quatro-anos/",
+      "resumo": "Em quatro anos no país, a indiana chegou a 80.726 emplacamentos, com 85 lojas e alta de 34% em 2026.",
       "tipo": "noticia",
-      "titulo": "Honda zero km: preços das 46 versões no Brasil em dezembro",
-      "credito": "Foto: Corvettec6r · CC BY"
+      "titulo": "Bajaj passa de 80 mil motos emplacadas no Brasil"
     },
     {
-      "categoria": "mercado",
-      "data": "21/12/2026",
+      "categoria": "lancamentos",
+      "credito": "Foto: Divulgação VOGE",
+      "data": "22/12/2026",
       "fonte": "MOTOO",
-      "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2025_Honda_Super_Cub_110.jpg/1280px-2025_Honda_Super_Cub_110.jpg",
-      "link": "https://www.motoo.com.br/honda-105-km-l-supera-hayabusa-moto-do-ano-japao/",
-      "resumo": "Com apenas 4,8 cv, a Super Cub 110 Lite venceu a premiação japonesa com 52 modelos.",
+      "imagem": "https://www.vogeglobal.com/wp-content/uploads/2026/11/VOGE-R8001.webp",
+      "link": "https://www.motoo.com.br/voge-apresentou-sua-nova-naked-de-800-cc-95-cv-quickshifter-e-piloto-automatico/",
+      "resumo": "A naked de 798 cc e 95 cv tem quickshifter, piloto automático e painel TFT de 7 polegadas, sem preço divulgado.",
       "tipo": "noticia",
-      "titulo": "Honda Super Cub de até 105 km/l é eleita Moto do Ano de 2026 no Japão",
-      "credito": "Foto: Chanokchon · CC BY-SA"
+      "titulo": "VOGE R800: nova naked de 800 cc vira a mais potente da marca"
+    },
+    {
+      "categoria": "lancamentos",
+      "credito": "Foto: Rainmaker47 · CC BY-SA",
+      "data": "22/12/2026",
+      "fonte": "MOTOO",
+      "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2015_Yamaha_YZF-R1.JPG/1280px-2015_Yamaha_YZF-R1.JPG",
+      "link": "https://www.motoo.com.br/yamaha-aposenta-a-yzf-r1-de-rua-com-a-serie-especial-final-edition-saiba-onde/",
+      "resumo": "Após quase 30 anos, a superesportiva de 200 cv ganha série Final Edition no Japão, à venda em fevereiro de 2027.",
+      "tipo": "noticia",
+      "titulo": "Yamaha aposenta a YZF-R1 de rua com edição Final Edition"
     },
     {
       "categoria": "motogp",
-      "data": "21/12/2026",
+      "credito": "Foto: NickeldimeC · CC BY-SA",
+      "data": "22/12/2026",
       "fonte": "Grande Prêmio",
-      "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Marc_Marquez_MotoGP-2015.JPG/1280px-Marc_Marquez_MotoGP-2015.JPG",
-      "link": "https://grandepremio.com/br/motogp/marc-marquez-alerta-motogp-sobre-calendario-e-desgaste-dos-pilotos-precisam-cuidar-deles/",
-      "resumo": "Recém-aposentado, o espanhol pediu equilíbrio entre o espetáculo e o desgaste dos pilotos.",
+      "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Ai_Ogura_2024_%281%29.jpg/1280px-Ai_Ogura_2024_%281%29.jpg",
+      "link": "https://grandepremio.com/br/motogp/ogura-celebra-top-5-e-da-nota-perto-de-10-para-motogp-2026-nao-poderia-pedir-mais/",
+      "resumo": "Quinto no Mundial com 325 pontos, uma vitória e três pódios, o japonês da Trackhouse avaliou o ano perto da nota 10.",
       "tipo": "noticia",
-      "titulo": "Márquez alerta: MotoGP precisa cuidar dos pilotos com calendário pesado",
-      "credito": "Foto: Alberto-g-rovi · CC BY"
-    },
-    {
-      "categoria": "eventos",
-      "data": "21/12/2026",
-      "fonte": "MOTOO",
-      "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Aut%C3%B3dromo_de_Interlagos_em_Dezembro_de_2023.jpg/1280px-Aut%C3%B3dromo_de_Interlagos_em_Dezembro_de_2023.jpg",
-      "link": "https://www.motoo.com.br/festival-interlagos-2027-datas-do-evento-foram-definidas-para-maio/",
-      "resumo": "A edição de motos volta a maio em Interlagos, com abertura ao público de 20 a 23.",
-      "tipo": "noticia",
-      "titulo": "Festival Interlagos 2027: motos de 19 a 23 de maio",
-      "credito": "Foto: Boaventuravinicius · CC BY-SA"
+      "titulo": "Ogura celebra top-5 na MotoGP 2026: “não poderia pedir mais”"
     },
     {
       "categoria": "parceiro",
+      "credito": "",
       "data": "",
       "fonte": "Moto Voz Parceiros",
       "imagem": "",
       "link": "https://site.motovoz.com.br/parceiro.html",
       "resumo": "Espaço de parceiro no widget de notícias do Moto Voz.",
       "tipo": "publicidade",
-      "titulo": "Sua loja, hotel ou restaurante aqui: anuncie para quem roda de moto",
-      "credito": ""
+      "titulo": "Sua loja, hotel ou restaurante aqui: anuncie para quem roda de moto"
     }
   ]
 }
