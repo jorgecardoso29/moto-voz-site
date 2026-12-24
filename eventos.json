@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-23T23:45:40.265Z",
+ "updatedAt": "2026-12-24T06:21:46.124Z",
  "source": "https://motovoz.com.br/api/public-places",
- "count": 453,
+ "count": 460,
  "stats": {
-  "totalPlaces": 2752,
-  "totalEvents": 457,
+  "totalPlaces": 3025,
+  "totalEvents": 464,
   "categories": {
-   "Mirante": 185,
-   "Ponto de visitação": 664,
-   "Praia": 257,
-   "Cachoeira": 258,
-   "Evento": 457,
-   "Motoclube": 885,
+   "Mirante": 198,
+   "Ponto de visitação": 731,
+   "Praia": 327,
+   "Cachoeira": 262,
+   "Evento": 464,
+   "Motoclube": 997,
    "Monumento Biker": 46
   }
  },
@@ -171,6 +171,32 @@
    "uf": "CE",
    "imageUrl": "https://motovoz.com.br/api/public-places/cb6b250d-98d6-4434-afed-83f969bb94ea/image?v=1797857671254-2beb0f53",
    "banner": "banners/cb6b250d-98d6-4434-afed-83f969bb94ea-1797857671254-2beb0f53.jpg"
+  },
+  {
+   "id": "3b8bcd9e-c798-4d18-b72a-374bd790567b",
+   "name": "Réveillon Mix 2027 – Show de Virada — Abaetetuba/PA",
+   "description": "Em 31 de dezembro de 2026, na Casa de Shows Açaí e Arena Maratauíra, em Abaetetuba/PA. Show de virada de ano. Fonte: divulgação com cartaz oficial.",
+   "branch": "rock",
+   "startAt": 1798686000000,
+   "endAt": 1798772399000,
+   "lat": -1.70958,
+   "lng": -48.88161,
+   "uf": "PA",
+   "imageUrl": "https://motovoz.com.br/api/public-places/3b8bcd9e-c798-4d18-b72a-374bd790567b/image?v=1797936364472-8c90c072",
+   "banner": "banners/3b8bcd9e-c798-4d18-b72a-374bd790567b-1797936364472-8c90c072.jpg"
+  },
+  {
+   "id": "e4232a4d-b2c9-4c7c-acf9-e827c95ba71f",
+   "name": "Primeiro Sol – Réveillon 2027 Algodoal — Maracanã/PA",
+   "description": "Em 31 de dezembro de 2026, no Bar do Coco, Ilha de Algodoal, Maracanã/PA. Réveillon Primeiro Sol. Fonte: divulgação com cartaz oficial.",
+   "branch": "rock",
+   "startAt": 1798686000000,
+   "endAt": 1798772399000,
+   "lat": -0.77534,
+   "lng": -47.45224,
+   "uf": "PA",
+   "imageUrl": "https://motovoz.com.br/api/public-places/e4232a4d-b2c9-4c7c-acf9-e827c95ba71f/image?v=1797936364472-130c0bbb",
+   "banner": "banners/e4232a4d-b2c9-4c7c-acf9-e827c95ba71f-1797936364472-130c0bbb.jpg"
   },
   {
    "id": "657da5d5-75f1-4ae7-b9da-77198b732abd",
@@ -1408,6 +1434,19 @@
    "banner": "banners/102d2ca2-446c-41aa-9183-97b90aca128b-1797510700968-6b45ca4d.jpg"
   },
   {
+   "id": "baf5827d-b5f6-414d-91bb-576d29555f27",
+   "name": "XXXI Festival do Peixe Ornamental de Barcelos (FESPOB 2027) — Barcelos/AM",
+   "description": "De 28 a 31 de janeiro de 2027, no Piabódromo e na Praia Grande, em Barcelos/AM. Festival do Peixe Ornamental com disputa Cardinal x Acará-Disco e shows. Fonte: Prefeitura de Barcelos, com cartaz oficial.",
+   "branch": "feiras",
+   "startAt": 1801108800000,
+   "endAt": 1801454399000,
+   "lat": -0.97092,
+   "lng": -62.9265,
+   "uf": "AM",
+   "imageUrl": "https://motovoz.com.br/api/public-places/baf5827d-b5f6-414d-91bb-576d29555f27/image?v=1797936364472-e9f6f111",
+   "banner": "banners/baf5827d-b5f6-414d-91bb-576d29555f27-1797936364472-e9f6f111.jpg"
+  },
+  {
    "id": "cc2a1e6e-4336-41d4-8126-6f78ae9f4528",
    "name": "X Feira Gastronômica de Mariscos da Barra de Caravelas — Caravelas/BA",
    "description": "29 e 30 de janeiro de 2027, no Centro de Convivência da Barra de Caravelas, Caravelas/BA. Feira gastronômica de mariscos das marisqueiras e pescadores locais (AMPROB). Fonte: cartaz oficial divulgado no Instagram @marinapereiraportela.",
@@ -1549,6 +1588,19 @@
    "uf": "SP",
    "imageUrl": "https://motovoz.com.br/api/public-places/e7d3724f-2547-4940-870c-87d47e8c79d2/image?v=1797367200000-1797367200000",
    "banner": "banners/e7d3724f-2547-4940-870c-87d47e8c79d2-1797367200000-1797367200000.jpg"
+  },
+  {
+   "id": "cc597caa-eea5-41e7-8a50-c50f47deb3f3",
+   "name": "BBQ Show 2027 — Paraíba — Cabedelo/PB",
+   "description": "Festival de churrasco open food com mais de 30 estações e 6 horas de churrasco liberado, no UNIESP, em Cabedelo/PB. Entrada Premium às 15h e Padrão Solidário às 17h, com doação de 1 lata de leite em pó ou contribuição equivalente.",
+   "branch": "comida",
+   "startAt": 1801332000000,
+   "endAt": 1801360800000,
+   "lat": -7.0859,
+   "lng": -34.845,
+   "uf": "PB",
+   "imageUrl": "https://motovoz.com.br/api/public-places/cc597caa-eea5-41e7-8a50-c50f47deb3f3/image?v=1798062222367-a06950f2",
+   "banner": "banners/cc597caa-eea5-41e7-8a50-c50f47deb3f3-1798062222367-a06950f2.jpg"
   },
   {
    "id": "af844341-4f70-4668-b3e5-258abd9ad662",
@@ -2550,6 +2602,19 @@
    "uf": "SC",
    "imageUrl": "https://motovoz.com.br/api/public-places/e7d9665d-8921-495f-b069-387f55a935ad/image?v=1797373819976-013ae02c",
    "banner": "banners/e7d9665d-8921-495f-b069-387f55a935ad-1797373819976-013ae02c.jpg"
+  },
+  {
+   "id": "c6b7a63f-c003-418c-8a7e-29703e017e0b",
+   "name": "Festival BBQ Show 2027 — Maceió/AL",
+   "description": "Festival de churrasco open food com mais de 30 estações, 6 horas de open food e shows ao vivo, no Estacionamento do Jaraguá, em Maceió/AL. Entrada Premium às 16h e Padrão às 17h.",
+   "branch": "comida",
+   "startAt": 1804964400000,
+   "endAt": 1804989600000,
+   "lat": -9.668,
+   "lng": -35.73,
+   "uf": null,
+   "imageUrl": "https://motovoz.com.br/api/public-places/c6b7a63f-c003-418c-8a7e-29703e017e0b/image?v=1798062222367-ce2f2295",
+   "banner": "banners/c6b7a63f-c003-418c-8a7e-29703e017e0b-1798062222367-ce2f2295.jpg"
   },
   {
    "id": "30728a09-984f-4180-a942-01e16eaa4ce2",
@@ -4671,6 +4736,19 @@
    "banner": "banners/ef7b15b0-743b-4d34-ad1b-99fd69253dcd-1797368400000-1797368400000.jpg"
   },
   {
+   "id": "3cf59204-8f8b-4b03-abfe-e5f5fa2290eb",
+   "name": "Hot Wheels Monster Trucks Live 2027 — Natal/RN",
+   "description": "Espetáculo de monster trucks com caminhões gigantes, manobras e acrobacias, na Arena das Dunas, em Natal/RN, sessão das 18h.",
+   "branch": "carros",
+   "startAt": 1814043600000,
+   "endAt": 1814050800000,
+   "lat": -5.8267,
+   "lng": -35.2125,
+   "uf": "RN",
+   "imageUrl": "https://motovoz.com.br/api/public-places/3cf59204-8f8b-4b03-abfe-e5f5fa2290eb/image?v=1798062222367-8b54024a",
+   "banner": "banners/3cf59204-8f8b-4b03-abfe-e5f5fa2290eb-1798062222367-8b54024a.jpg"
+  },
+  {
    "id": "9249a051-0aff-48af-a82e-063cf6281aff",
    "name": "18º Balneário Saboroso 2027 — Balneário Camboriú/SC",
    "description": "De 2 a 31 de julho de 2027, festival gastronômico nos restaurantes participantes de Balneário Camboriú/SC e região, sem local único; pino no centro da cidade. Fonte oficial: Instagram @balneariosaboroso (https://www.instagram.com/p/Dg-QCOQl0JP/) e Balneário Camboriú Convention & Visitors Bureau (https://www.visitebalneariocamboriu.com.br/noticia/balneario-saboroso-evidenciou-a-gastronomia-durante-julho-e-gerou-impacto-de-r-2-milhoes-no-setor).",
@@ -5189,6 +5267,19 @@
    "uf": "MG",
    "imageUrl": "https://motovoz.com.br/api/public-places/817267f4-8629-410b-89ce-871894d01e0f/image?v=1797373819976-25df9748",
    "banner": "banners/817267f4-8629-410b-89ce-871894d01e0f-1797373819976-25df9748.jpg"
+  },
+  {
+   "id": "cff31420-4456-4fb3-9800-6fef27fb2d16",
+   "name": "Hot Wheels Monster Trucks Live 2027 — Fortaleza/CE",
+   "description": "Espetáculo de monster trucks com caminhões gigantes, manobras e acrobacias, no Estádio Presidente Vargas, em Fortaleza/CE, sessão das 18h.",
+   "branch": "carros",
+   "startAt": 1818277200000,
+   "endAt": 1818284400000,
+   "lat": -3.741,
+   "lng": -38.535,
+   "uf": "CE",
+   "imageUrl": "https://motovoz.com.br/api/public-places/cff31420-4456-4fb3-9800-6fef27fb2d16/image?v=1798062222367-2c7c3366",
+   "banner": "banners/cff31420-4456-4fb3-9800-6fef27fb2d16-1798062222367-2c7c3366.jpg"
   },
   {
    "id": "5eba9c32-1fad-4e0f-9965-a856c47fcc98",
