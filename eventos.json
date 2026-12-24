@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T14:55:20.043Z",
+ "updatedAt": "2026-12-24T20:43:15.331Z",
  "source": "https://motovoz.com.br/api/public-places",
  "count": 460,
  "stats": {
@@ -343,7 +343,7 @@
   },
   {
    "id": "8a882d8f-4a4a-436f-ab7c-49b69faf01eb",
-   "name": "2º Encontro Nacional de Motociclistas de Bragança Paulista — Bragança Paulista/S",
+   "name": "2º Encontro Nacional de Motociclistas — Bragança Paulista/SP",
    "description": "De 8 a 10 de janeiro de 2027, em Local ainda não divulgado, Bragança Paulista/SP. Encontro nacional de motociclistas com três dias de shows, área de camping e motorhome, praça de alimentação e exposição de carros e motos antigos no domingo; realização da União dos Motoclubes de Bragança Paulista e Região. Abertura na sexta às 17h e encerramento no domingo às 14h. Fonte: https://www.fetimoto.com.br/eventos/2-encontro-nacional-de-motociclistas-de-braganca-paulista-13272",
    "branch": "moto",
    "startAt": 1799438400000,
@@ -351,8 +351,8 @@
    "lat": -22.95134,
    "lng": -46.54089,
    "uf": "SP",
-   "imageUrl": "https://motovoz.com.br/api/public-places/8a882d8f-4a4a-436f-ab7c-49b69faf01eb/image?v=1797373819976-e826df84",
-   "banner": "banners/8a882d8f-4a4a-436f-ab7c-49b69faf01eb-1797373819976-e826df84.jpg"
+   "imageUrl": "https://motovoz.com.br/api/public-places/8a882d8f-4a4a-436f-ab7c-49b69faf01eb/image?v=1798144491135-e826df84",
+   "banner": "banners/8a882d8f-4a4a-436f-ab7c-49b69faf01eb-1798144491135-e826df84.jpg"
   },
   {
    "id": "5fed59aa-e673-4779-b906-cec12faf0a44",
@@ -2969,29 +2969,16 @@
   },
   {
    "id": "f801c45b-2260-4541-a602-f902b41b43f1",
-   "name": "5º Encontro Nacional de Motociclistas de Carmópolis de Minas — Carmópolis de Min",
+   "name": "5º Encontro Nacional de Motociclistas — Carmópolis de Minas/MG",
    "description": "2 a 4 de abril de 2027, Praça dos Passos, Carmópolis de Minas/MG. Águias Rota 381 MC (@aguiasrota381), apoio Secretaria de Cultura e Artes; camping coberto, café da manhã, shows de rock, troféus. Fonte: Feti Moto / Portal Motociclistas Unidos (cartaz oficial). Fonte: https://www.fetimoto.com.br/eventos?page=4",
    "branch": "moto",
    "startAt": 1806634800000,
-   "endAt": 1806893999000,
+   "endAt": 1806893940000,
    "lat": -20.5339,
    "lng": -44.6328,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f801c45b-2260-4541-a602-f902b41b43f1/image?v=1797675639867-755a098c",
-   "banner": "banners/f801c45b-2260-4541-a602-f902b41b43f1-1797675639867-755a098c.jpg"
-  },
-  {
-   "id": "b48258e2-1593-4ce1-8bca-f1c6474fa6e2",
-   "name": "5º Encontro Nacional de Motociclistas de Carmópolis de Minas — Carmópolis de Min",
-   "description": "De 2 a 4 de abril de 2027, em Praça dos Passos, Carmópolis de Minas/MG. Encontro organizado pelo Águias Rota 381 Moto Clube na Praça dos Passos, com shows de rock, sorteio de brindes, entrega de troféus, camping coberto e café da manhã. Fonte: https://www.fetimoto.com.br/eventos/5-encontro-nacional-de-motociclistas-de-carmopolis-de-minas-11869",
-   "branch": "moto",
-   "startAt": 1806667200000,
-   "endAt": 1806893940000,
-   "lat": -20.53995,
-   "lng": -44.63912,
-   "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/b48258e2-1593-4ce1-8bca-f1c6474fa6e2/image?v=1797373819976-5c60bdf2",
-   "banner": "banners/b48258e2-1593-4ce1-8bca-f1c6474fa6e2-1797373819976-5c60bdf2.jpg"
+   "imageUrl": "https://motovoz.com.br/api/public-places/f801c45b-2260-4541-a602-f902b41b43f1/image?v=1798144662548-755a098c",
+   "banner": "banners/f801c45b-2260-4541-a602-f902b41b43f1-1798144662548-755a098c.jpg"
   },
   {
    "id": "aadec88f-5dc9-4e8c-a61c-272831518851",
@@ -3005,6 +2992,19 @@
    "uf": "GO",
    "imageUrl": "https://motovoz.com.br/api/public-places/aadec88f-5dc9-4e8c-a61c-272831518851/image?v=1797373819976-e8458aae",
    "banner": "banners/aadec88f-5dc9-4e8c-a61c-272831518851-1797373819976-e8458aae.jpg"
+  },
+  {
+   "id": "b48258e2-1593-4ce1-8bca-f1c6474fa6e2",
+   "name": "5º Encontro Nacional de Motociclistas — Carmópolis de Minas/MG",
+   "description": "De 2 a 4 de abril de 2027, em Praça dos Passos, Carmópolis de Minas/MG. Encontro organizado pelo Águias Rota 381 Moto Clube na Praça dos Passos, com shows de rock, sorteio de brindes, entrega de troféus, camping coberto e café da manhã. Fonte: https://www.fetimoto.com.br/eventos/5-encontro-nacional-de-motociclistas-de-carmopolis-de-minas-11869",
+   "branch": "moto",
+   "startAt": 1806667200000,
+   "endAt": 1806893940000,
+   "lat": -20.53995,
+   "lng": -44.63912,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/b48258e2-1593-4ce1-8bca-f1c6474fa6e2/image?v=1798144606416-5c60bdf2",
+   "banner": "banners/b48258e2-1593-4ce1-8bca-f1c6474fa6e2-1798144606416-5c60bdf2.jpg"
   },
   {
    "id": "6ce43e1c-7279-4551-a926-331ee8a606eb",
