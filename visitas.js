@@ -34,8 +34,8 @@
   function send(body) {
     try {
       var payload = JSON.stringify(body);
-      if (navigator.sendBeacon && navigator.sendBeacon(API, new Blob([payload], { type: 'application/json' }))) return;
-      fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: payload, keepalive: true }).catch(function () {});
+      if (navigator.sendBeacon && navigator.sendBeacon(API, new Blob([payload], { type: 'text/plain;charset=UTF-8' }))) return;
+      fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: payload, keepalive: true }).catch(function () {});
     } catch (e) {}
   }
   function view(uf) {
@@ -43,23 +43,22 @@
   }
   var cachedUf = null;
   try { cachedUf = sessionStorage.getItem('mv-uf'); } catch (e) {}
-  if (!newSession || cachedUf) {
-    view(cachedUf);
-  } else {
-    // Estado aproximado pelo IP, mesmo serviço do Calendário; só a UF é usada.
+  // A visita é registrada imediatamente. Antes ela esperava a consulta de UF;
+  // sair da página, bloquear essa consulta ou demorar nela perdia a contagem.
+  view(cachedUf);
+  if (newSession && !cachedUf) {
     var done = false;
     var finish = function (uf) {
-      if (done) return; done = true;
-      try { if (uf) sessionStorage.setItem('mv-uf', uf); } catch (e) {}
-      view(uf);
+      if (done || !uf) return; done = true;
+      try { sessionStorage.setItem('mv-uf', uf); } catch (e) {}
+      send({ type: 'uf', page: page, uf: uf });
     };
-    setTimeout(function () { finish(null); }, 3500);
     fetch('https://ipwho.is/').then(function (r) { return r.json(); }).then(function (d) {
       finish(d && d.country_code === 'BR' ? d.region_code : null);
     }).catch(function () {
       fetch('https://ipapi.co/json/').then(function (r) { return r.json(); }).then(function (d) {
         finish(d && d.country_code === 'BR' ? d.region_code : null);
-      }).catch(function () { finish(null); });
+      }).catch(function () {});
     });
   }
   var start = Date.now(), sentLeave = false;
