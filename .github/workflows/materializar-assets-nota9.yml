@@ -1,0 +1,52 @@
+name: Materializar assets da reforma nota 9 (temporario)
+
+# O envio pelo conector do Muse so aceita arquivos de texto UTF-8.
+# Os assets binarios novos da reforma (capturas reais, fontes woff2 e
+# imagens externalizadas) viajam empacotados em base64 em
+# .nota9-assets.json; este workflow decodifica, confere o SHA-256 de
+# cada arquivo, commita os binarios e remove o pacote e a si mesmo.
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.nota9-assets.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: materializar-assets-nota9
+  cancel-in-progress: false
+
+jobs:
+  materializar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decodificar e conferir SHA-256
+        run: |
+          python3 - <<'PY'
+          import json, base64, hashlib, os, sys
+          pacote = json.load(open('.nota9-assets.json'))
+          for item in pacote['files']:
+              caminho = item['path']
+              if caminho.startswith('/') or '..' in caminho.split('/'):
+                  sys.exit(f'caminho recusado: {caminho}')
+              dados = base64.b64decode(item['b64'])
+              if hashlib.sha256(dados).hexdigest() != item['sha256']:
+                  sys.exit(f'SHA-256 nao confere: {caminho}')
+              os.makedirs(os.path.dirname(caminho), exist_ok=True)
+              with open(caminho, 'wb') as f:
+                  f.write(dados)
+              print('ok', caminho, len(dados))
+          print(len(pacote['files']), 'arquivos materializados')
+          PY
+      - name: Commitar assets e remover o temporario
+        run: |
+          git config user.name "Moto Voz Site"
+          git config user.email "actions@github.com"
+          git add assets
+          git rm -q .nota9-assets.json .github/workflows/materializar-assets-nota9.yml
+          git commit -m "Reforma nota 9: capturas reais, fontes e imagens do site"
+          git push
