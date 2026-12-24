@@ -572,3 +572,105 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
 }
 
 @media(max-width:380px){.top{gap:7px;padding-inline:10px}.brand img{width:30px;height:30px}.brand img.wordmark{height:17px}.top .btn.small{padding:7px 8px;font-size:10px}}
+
+
+/* ===== Reforma nota 9 (preparo 24/12/2026, sem publicar) =====
+   Fonte display da marca (Barlow Condensed, já usada em Testadores),
+   contraste, piso tipográfico, foco visível e componentes de prova/reserva. */
+:root{--mv-muted:#c9c0b0;--mv-orange-text:#ffa200;--mv-ink:#201000}
+h1,h2,.cta h2,.sec h2,.map-title,.cal-head b{font-family:"Barlow Condensed","Arial Narrow",Inter,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.012em}
+h1{font-size:clamp(44px,6.4vw,76px);line-height:.98}
+.sec h2{font-size:clamp(34px,4.8vw,52px);line-height:1.02}
+.cta h2{font-size:clamp(38px,5.4vw,58px);line-height:1}
+.btn{color:var(--mv-ink)}
+.btn.ghost{color:#f5f2ec}
+.btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.kick{color:var(--mv-orange-text);font-size:13px}
+.stats span,figcaption,.foot p,.copy a,.lgpd-note,.filter-caption,.brasao span{color:var(--mv-muted)}
+.card p{color:#cfc6b6}
+.copy{color:#a99f8e}
+.trust-line{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 0;color:#e8e0d0;font-weight:700;font-size:15px}
+.trust-line span:before{content:"✓ ";color:var(--mv-orange-text);font-weight:900}
+.partner-formation{margin-top:18px;padding:18px 20px;border:1px dashed #8a5a24;border-radius:18px;background:rgba(255,122,0,.07);color:#e8e0d0}
+.partner-formation b{color:var(--mv-orange-text)}
+.partner-formation a{color:#ffb25e;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.reserve-note{color:var(--mv-muted);font-size:14px;margin:0 0 16px}
+.reserve-note b{color:#ffb25e}
+.dynamic-alert{margin:0 0 16px;padding:14px 16px;border:1px solid #8a5a24;border-radius:14px;background:rgba(255,122,0,.08);color:#f5f2ec}
+.faq-group{margin:0 0 34px}
+.faq-group>h2{font-size:clamp(28px,3.6vw,38px);margin:0 0 16px}
+.faq-group>h2 em{color:#ff7a00}
+.hero .actions{margin-top:26px}
+@media(min-width:901px) and (max-width:1180px){.nav a{font-size:11px}.top .btn.small{font-size:11px}}
+@media(min-width:901px){.ev-filters .ev-chip{font-size:clamp(11px,.82vw,12.5px)}.ev-filters select{font-size:clamp(11px,.95vw,13px);color:var(--mv-ink)}}
+.ev-chip.on{color:var(--mv-ink)}
+@media(max-width:640px){.cal-hol{font-size:11px;line-height:1}.cal-week span{font-size:11px}.rank-table th{font-size:11px!important;white-space:normal}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media(max-width:560px){.brand img.wordmark{height:15px}.brand img{width:30px;height:30px}.top .btn.small{font-size:11px;padding:8px 10px}.top{gap:6px;padding-inline:10px}}
+.faq-chips{display:flex;flex-wrap:wrap;gap:10px}
+.faq-chips span{border:1px solid #4a4234;border-radius:999px;padding:8px 14px;font-weight:700}
+.faq-chips a{color:#ffb25e}
+@media(max-width:560px){.rank-medals-th,.rank-medals-td{display:none!important}.rank-table th,.rank-table td{padding:10px 5px}.rank-pilot{min-width:0}}
+
+/* ===== Acessibilidade + performance (nota 9, frente A, 24/12/2026) =====
+   Contraste medido (WCAG): tema escuro já passa folgado; corrigidos só os
+   pares reprovados — texto branco sobre laranja (2,02–2,87:1) vira tinta
+   escura #201000 (6,44:1 no #ff6a00, 9,18:1 no #ffa200) e bordas de campo/
+   botão fantasma sobem para >=3:1. Marca #ff7a00 intacta. */
+[hidden]{display:none!important}
+img{height:auto}
+.skip-link{position:absolute;left:16px;top:-64px;z-index:200;background:#ff7a00;color:#201000;font-weight:900;padding:12px 20px;border-radius:0 0 14px 14px;transition:top .15s}
+.skip-link:focus{top:0}
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px rgba(255,122,0,.85)}
+.ptype:focus-within,.club-accept:focus-within{outline:3px solid #fff;outline-offset:3px}
+::placeholder{color:#b3a893;opacity:1}
+.ev-badge{color:var(--mv-ink)}
+.ev-filters select{color:var(--mv-ink)}
+.btn.partner:hover{color:var(--mv-ink)}
+body .club-search-box button{color:var(--mv-ink)}
+.club-form .pt-btn{color:var(--mv-ink)}
+.club-form input,.club-form select,.club-form textarea,.ptype{border-color:#77694f}
+.btn.ghost{border-color:#77694f}
+.toc a,.pill-list span,.faq-chips span{border-color:#6b5d45}
+.form-label{display:block;font-weight:800;font-size:14px;margin:0 0 14px;color:#f5f2ec}
+/* Alvos de toque >= 44px nos controles principais */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+.brand{min-height:44px}
+.nav a{display:inline-flex;align-items:center;min-height:44px}
+.burger{min-width:44px;min-height:44px}
+.toc a{display:inline-flex;align-items:center;min-height:44px}
+.app2 .a2-toc a{display:inline-flex;align-items:center;min-height:44px}
+.ev-chip{display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+.ev-filters select{min-height:44px}
+.foot nav a{display:inline-flex;align-items:center;min-height:44px}
+.faq-chips span{padding:0}
+.faq-chips a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px}
+.club-card .links a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:640px){
+ .cal-head button{width:44px;height:44px}
+ .brasao span{font-size:11px}
+ .update-inline span{font-size:11px}
+}
+/* Movimento reduzido: além do bloco anterior, sem zoom/hover animado */
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+ .ev-card:hover .ev-photo img{transform:none}
+ .brasao.zoom:active{transform:none}
+ .skip-link{transition:none}
+}
+/* ===== Capturas reais do aplicativo (nota 9, frente B) =====
+   Grade pronta para as capturas que o Jorge vai mandar. As seções nascem
+   ocultas (hidden + data-aguardando-capturas): sem os arquivos, nada de
+   imagem quebrada nem espaço vazio. Ativação documentada no HTML. */
+.capturas-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.capturas-grid figure{margin:0}
+.capturas-grid img{width:100%;height:auto;display:block;border-radius:28px;border:1px solid #3a2f20;background:#0d0c0b;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.capturas-grid figcaption{color:#e8e0d0;font-weight:700;font-size:15px;line-height:1.45;margin-top:14px;text-align:center}
+.capturas-grid figure.larga{grid-column:span 2}
+.capturas-grid figcaption small{display:block;color:#a89f8f;font-weight:600;font-size:12.5px;margin-top:4px}
+.capturas--home .capturas-grid{grid-template-columns:repeat(3,minmax(0,320px));justify-content:center}
+@media(max-width:900px){.capturas-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media(max-width:480px){.capturas-grid{gap:12px}.capturas-grid figcaption{font-size:13.5px}}
+@media(max-width:900px){.app2 .a2-toc{top:64px}}
+@media(max-width:900px){.capturas--home .capturas-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -20,7 +20,7 @@
   function photo(e) {
     var src = (typeof e.photo === 'string' &&
       /^data:image\/(jpeg|png|webp);base64,/.test(e.photo)) ? e.photo : logo;
-    return '<img class="rank-photo" alt="" loading="lazy" src="' + src + '">';
+    return '<img class="rank-photo" alt="" width="46" height="46" loading="lazy" decoding="async" src="' + src + '">';
   }
   function pos(e) {
     var p = num(e.position);
@@ -38,7 +38,7 @@
       var src = window.MV_MEDALHAS && m && window.MV_MEDALHAS[m.img];
       if (!src) return '';
       var label = esc(m.name) + (m.points ? ' · ' + num(m.points) + ' pts' : '');
-      return '<img class="rank-medal" loading="lazy" alt="' + label + '" title="' + label + '" src="' + src + '">';
+      return '<img class="rank-medal" width="42" height="42" loading="lazy" decoding="async" alt="' + label + '" title="' + label + '" src="' + src + '">';
     }).join('');
     return '<span class="rank-medals">' + imgs + '</span>';
   }
@@ -60,7 +60,7 @@
     var full = document.getElementById('rankFull');
     if (full) {
       full.innerHTML = entries.length
-        ? '<table class="rank-table"><thead><tr><th>#</th><th>Piloto</th><th>Estado</th><th class="rank-medals-th">Medalhas</th><th>Pontuação</th><th>Km rodados</th><th>Conquistas</th></tr></thead><tbody>' +
+        ? '<table class="rank-table"><thead><tr><th scope="col">#</th><th scope="col">Piloto</th><th scope="col">UF</th><th scope="col" class="rank-medals-th">Medalhas</th><th scope="col">Pts</th><th scope="col">Km</th><th scope="col" aria-label="Conquistas">🏅</th></tr></thead><tbody>' +
           entries.map(function (e) {
             return '<tr class="' + (num(e.position) <= 3 ? 'podio' : '') + '"><td>' + pos(e) + '</td><td>' +
               '<span class="rank-pilot">' + photo(e) + esc(e.name) + '</span></td><td>' + esc(e.uf) +
@@ -77,12 +77,15 @@
   }
   function falhou() {
     var el = document.getElementById('rankTop5') || document.getElementById('rankFull');
-    if (!el) return;
-    el.innerHTML = '<p class="sub">Não consegui carregar o ranking agora. ' +
-      '<button type="button" class="ev-chip" id="rankRetry">Tentar de novo</button></p>';
-    var btn = document.getElementById('rankRetry');
-    if (btn) btn.addEventListener('click', function () {
-      el.innerHTML = '<p class="sub">Carregando ranking…</p>';
+    if (!el || document.getElementById('rankRetry')) return;
+    // Reserva datada continua visível: falha de rede nunca vira buraco.
+    var alerta = document.createElement('p');
+    alerta.className = 'dynamic-alert';
+    alerta.innerHTML = 'Não consegui atualizar o ranking agora — mostrando a reserva datada abaixo. ' +
+      '<button type="button" class="ev-chip" id="rankRetry">Tentar de novo</button>';
+    el.insertBefore(alerta, el.firstChild);
+    document.getElementById('rankRetry').addEventListener('click', function () {
+      alerta.remove();
       carregar(1);
     });
   }

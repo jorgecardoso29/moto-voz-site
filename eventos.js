@@ -101,9 +101,13 @@
       var dots = evs.slice(0, 4).map(function (ev) {
         var bb = BRANCH[branchOf(ev)]; return '<i style="background:' + bb.color + (bb.outline ? ';box-shadow:0 0 0 1px ' + bb.outline : '') + '"></i>'; }).join('');
       var hol = holidays[key];
+      var dayLabel = new Intl.DateTimeFormat('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(y, m, d))
+        + (evs.length ? ' — ' + evs.length + (evs.length === 1 ? ' evento' : ' eventos') : ' — nenhum evento')
+        + (hol ? ' — feriado de ' + hol.name : '');
       cells += '<button type="button" class="cal-cell' + (key === dayKey(now) ? ' today' : '')
         + (key === selectedDay ? ' sel' : '') + (evs.length ? ' has' : '') + (hol ? ' holiday' : '')
-        + '" data-day="' + key + '"' + (hol ? ' title="Feriado: ' + esc(hol.name) + '" aria-label="' + d + ' — feriado de ' + esc(hol.name) + '"' : '') + '>'
+        + '" data-day="' + key + '" aria-pressed="' + (key === selectedDay) + '" aria-label="' + esc(dayLabel) + '"'
+        + (hol ? ' title="Feriado: ' + esc(hol.name) + '"' : '') + '>'
         + '<b>' + d + '</b>' + (hol ? '<span class="cal-hol">' + esc(hol.short) + '</span>' : '')
         + '<span class="cal-dots">' + dots + '</span></button>';
     }
@@ -111,7 +115,7 @@
     var ufs = Array.from(new Set(events.map(function (e) { return e.uf; }).filter(Boolean))).sort();
     var chips = ['todos'].concat(Object.keys(BRANCH)).map(function (b) {
       var n = b === 'todos' ? events.length : events.filter(function (e) { return branchOf(e) === b; }).length;
-      return '<button type="button" class="ev-chip' + (branch === b ? ' on' : '') + '" data-branch="' + b + '" title="' + esc(b === 'todos' ? 'Todos os temas de evento' : BRANCH[b].label + ' — ' + BRANCH[b].desc) + '">'
+      return '<button type="button" class="ev-chip' + (branch === b ? ' on' : '') + '" data-branch="' + b + '" aria-pressed="' + (branch === b) + '" title="' + esc(b === 'todos' ? 'Todos os temas de evento' : BRANCH[b].label + ' — ' + BRANCH[b].desc) + '">'
         + (b === 'todos' ? 'Todos' : starHtml(BRANCH[b]) + BRANCH[b].label) + ' · ' + n + '</button>';
     }).join('');
 
@@ -124,7 +128,7 @@
     var cards = upcoming.slice(0, 60).map(function (ev) {
       var b = BRANCH[branchOf(ev)];
       return '<article class="ev-card">'
-        + ((ev.banner || ev.imageUrl) ? '<figure class="ev-photo"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + esc(ev.banner || ev.imageUrl) + '" data-fallback="' + esc(ev.imageUrl || '') + '" alt="Banner oficial de ' + esc(ev.name) + '" onerror="if(this.dataset.fallback&&this.src.indexOf(this.dataset.fallback)<0){this.src=this.dataset.fallback}else{this.closest(\'figure\').remove()}"></figure>' : '')
+        + ((ev.banner || ev.imageUrl) ? '<figure class="ev-photo"><img width="600" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + esc(ev.banner || ev.imageUrl) + '" data-fallback="' + esc(ev.imageUrl || '') + '" alt="Banner oficial de ' + esc(ev.name) + '" onerror="if(this.dataset.fallback&&this.src.indexOf(this.dataset.fallback)<0){this.src=this.dataset.fallback}else{this.closest(\'figure\').remove()}"></figure>' : '')
         + '<div class="ev-body"><div class="ev-meta"><span class="ev-branch">' + starHtml(b) + b.label + '</span>'
         + badge(ev) + (ev.uf ? '<span class="ev-uf">' + esc(ev.uf) + '</span>' : '') + '</div>'
         + '<h3>' + esc(ev.name) + '</h3>'
@@ -134,6 +138,11 @@
         + '</div></article>';
     }).join('');
 
+    var focoAntes = document.activeElement && root.contains(document.activeElement)
+      ? (document.activeElement.id ? '#' + document.activeElement.id
+        : document.activeElement.dataset && document.activeElement.dataset.branch ? '[data-branch="' + document.activeElement.dataset.branch + '"]'
+        : document.activeElement.dataset && document.activeElement.dataset.day ? '[data-day="' + document.activeElement.dataset.day + '"]' : null)
+      : null;
     root.innerHTML =
       '<div class="ev-filters">' + chips
       + '<select id="ev-branch" aria-label="Filtrar por tipo de evento">' + branchOptions + '</select>'
@@ -172,6 +181,7 @@
     });
     var clear = document.getElementById('cal-clear');
     if (clear) clear.addEventListener('click', function () { selectedDay = null; render(); });
+    if (focoAntes) { var alvo = root.querySelector(focoAntes); if (alvo) alvo.focus(); }
   }
 
   // Estado do visitante pelo IP (só a UF é usada). Se ele já escolheu um
@@ -196,7 +206,7 @@
       .catch(function () { /* sem detecção: fica Todos os estados */ });
   }
 
-  root.innerHTML = '<p class="sub">Carregando os eventos do aplicativo…</p>';
+  // Reserva datada já vem no HTML; só troca quando o calendário novo chega.
   fetch('eventos.json', { cache: 'no-cache' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (data) {
@@ -207,7 +217,10 @@
       detectUf();
     })
     .catch(function () {
-      root.innerHTML = '<p class="sub">Não consegui carregar os eventos agora. '
-        + '<a href="testadores.html" style="color:#ffa200;font-weight:700">🧪 QUERO SER TESTADOR</a> para participar do teste do Moto Voz.</p>';
+      var alerta = document.createElement('p');
+      alerta.className = 'dynamic-alert';
+      alerta.innerHTML = 'Não consegui atualizar o calendário agora — mostrando a reserva datada abaixo. '
+        + '<a href="testadores.html" style="color:#ffb25e;font-weight:800;text-decoration:underline">🧪 QUERO SER TESTADOR</a>';
+      root.insertBefore(alerta, root.firstChild);
     });
 })();
