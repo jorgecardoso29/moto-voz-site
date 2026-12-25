@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T20:43:15.331Z",
+ "updatedAt": "2026-12-25T01:26:18.883Z",
  "source": "https://motovoz.com.br/api/public-places",
  "count": 460,
  "stats": {
@@ -485,19 +485,6 @@
    "banner": "banners/20c15df8-2f34-416a-82e8-b9269f530ec9-1797488738912-b1c07d85.jpg"
   },
   {
-   "id": "f4d603a9-6989-45a3-a4ed-19d9a19a6c29",
-   "name": "115ª Festa de Janeiro (Festa do Padroeiro São Sebastião) 2027 — São Sebastião do",
-   "description": "10 a 20 de janeiro de 2027, praça pública em frente à Igreja Matriz de São Sebastião, São Sebastião do Umbuzeiro/PB (coordenada do centro da cidade; local exato da praça não georreferenciado nas fontes). Festa do padroeiro São Sebastião, com programação religiosa e shows. Fonte oficial: https://www.instagram.com/p/DhCDV2Km59c/ (@festjaneiro) e https://ssdoumbuzeiro.pb.gov.br/noticia/sao-sebastiao-do-umbuzeiro-se-prepara-para-mais-uma-edicao-da-festa-de-janeiro",
-   "branch": "religiao",
-   "startAt": 1799550000000,
-   "endAt": 1800500399000,
-   "lat": -8.1522871,
-   "lng": -37.0090722,
-   "uf": "PB",
-   "imageUrl": "https://motovoz.com.br/api/public-places/f4d603a9-6989-45a3-a4ed-19d9a19a6c29/image?v=1797684486485-4db38c5e",
-   "banner": "banners/f4d603a9-6989-45a3-a4ed-19d9a19a6c29-1797684486485-4db38c5e.jpg"
-  },
-  {
    "id": "a472a424-f5f3-4c43-a64e-8fdf3ed822aa",
    "name": "Festejo de São Sebastião 2027 — Uruçuí/PI",
    "description": "Festejo do padroeiro São Sebastião de 10 a 20 de janeiro de 2027, na Paróquia de São Sebastião (Igreja Mãe/Igreja Nova), em Uruçuí/PI, com novenário de 11 a 19 de janeiro, carreata, quermesse e procissão de encerramento no dia 20 de janeiro, saindo da Igreja Mãe até a Igreja Nova. Tema: 'Um em Cristo, unidos na missão com São Sebastião'. Fonte oficial (Prefeitura de Uruçuí): https://urucui.pi.gov.br/festejo-de-sao-sebastiao-2027-tem-novenario-missas-e-procissao-de-10-a-20-de-janeiro/",
@@ -509,6 +496,19 @@
    "uf": "PI",
    "imageUrl": "https://motovoz.com.br/api/public-places/a472a424-f5f3-4c43-a64e-8fdf3ed822aa/image?v=1797857330696-5e93cf45",
    "banner": "banners/a472a424-f5f3-4c43-a64e-8fdf3ed822aa-1797857330696-5e93cf45.jpg"
+  },
+  {
+   "id": "f4d603a9-6989-45a3-a4ed-19d9a19a6c29",
+   "name": "115ª Festa de Janeiro (São Sebastião) 2027 — São Sebastião do Umbuzeiro/PB",
+   "description": "10 a 20 de janeiro de 2027, praça pública em frente à Igreja Matriz de São Sebastião, São Sebastião do Umbuzeiro/PB (coordenada do centro da cidade; local exato da praça não georreferenciado nas fontes). Festa do padroeiro São Sebastião, com programação religiosa e shows. Fonte oficial: https://www.instagram.com/p/DhCDV2Km59c/ (@festjaneiro) e https://ssdoumbuzeiro.pb.gov.br/noticia/sao-sebastiao-do-umbuzeiro-se-prepara-para-mais-uma-edicao-da-festa-de-janeiro",
+   "branch": "religiao",
+   "startAt": 1799550000000,
+   "endAt": 1800500340000,
+   "lat": -8.1522871,
+   "lng": -37.0090722,
+   "uf": "PB",
+   "imageUrl": "https://motovoz.com.br/api/public-places/f4d603a9-6989-45a3-a4ed-19d9a19a6c29/image?v=1798145231418-4db38c5e",
+   "banner": "banners/f4d603a9-6989-45a3-a4ed-19d9a19a6c29-1798145231418-4db38c5e.jpg"
   },
   {
    "id": "6ca8447e-6d07-4f43-ae6d-e017e54f73d7",
@@ -902,16 +902,16 @@
   },
   {
    "id": "bf1bf99c-a69f-4724-9d40-41d97b5555f7",
-   "name": "Festa do Padroeiro São Sebastião (Comunidade do Alagamar) 2027 — São João do Car",
+   "name": "Festa do Padroeiro São Sebastião (Alagamar) 2027 — São João do Cariri/PB",
    "description": "16 de janeiro de 2027, Comunidade do Alagamar, São João do Cariri/PB (coordenada do centro da cidade). Festa tradicional de São Sebastião com apresentações musicais. Fonte oficial: https://saojoaodocariri.pb.gov.br/noticias/comunidade-do-alagamar-celebra-festa-de-sao-sebastiao-em-16-de-janeiro-de-2027",
    "branch": "religiao",
    "startAt": 1800068400000,
-   "endAt": 1800154799000,
+   "endAt": 1800154740000,
    "lat": -7.38459,
    "lng": -36.52794,
    "uf": "PB",
-   "imageUrl": "https://motovoz.com.br/api/public-places/bf1bf99c-a69f-4724-9d40-41d97b5555f7/image?v=1797770913652-e6c66816",
-   "banner": "banners/bf1bf99c-a69f-4724-9d40-41d97b5555f7-1797770913652-e6c66816.jpg"
+   "imageUrl": "https://motovoz.com.br/api/public-places/bf1bf99c-a69f-4724-9d40-41d97b5555f7/image?v=1798145300052-e6c66816",
+   "banner": "banners/bf1bf99c-a69f-4724-9d40-41d97b5555f7-1798145300052-e6c66816.jpg"
   },
   {
    "id": "b9468501-019c-4a71-b298-35475dc0ea46",
@@ -1123,16 +1123,16 @@
   },
   {
    "id": "9caf60d5-a3e3-4f7e-99ea-12264fdac235",
-   "name": "24º Encontro Nacional de Motociclistas de Afogados da Ingazeira — Afogados da In",
+   "name": "24º Encontro Nacional de Motociclistas — Afogados da Ingazeira/PE",
    "description": "De 21 a 24 de janeiro de 2027, em Afogados da Ingazeira/PE, com local exato ainda não divulgado e coordenada no centro da cidade. Encontro nacional de motociclistas incluído no calendário oficial do município. Fonte: Empetur/Governo de Pernambuco, com cartaz oficial do evento.",
    "branch": "moto",
    "startAt": 1800500400000,
-   "endAt": 1800845999000,
+   "endAt": 1800845940000,
    "lat": -7.751,
    "lng": -37.639,
    "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/9caf60d5-a3e3-4f7e-99ea-12264fdac235/image?v=1797935263419-c4129f36",
-   "banner": "banners/9caf60d5-a3e3-4f7e-99ea-12264fdac235-1797935263419-c4129f36.jpg"
+   "imageUrl": "https://motovoz.com.br/api/public-places/9caf60d5-a3e3-4f7e-99ea-12264fdac235/image?v=1798145560143-c4129f36",
+   "banner": "banners/9caf60d5-a3e3-4f7e-99ea-12264fdac235-1798145560143-c4129f36.jpg"
   },
   {
    "id": "7f377c1a-c420-4edd-838d-74c49bcee818",
@@ -1461,16 +1461,16 @@
   },
   {
    "id": "0be84b42-cbc2-4a25-a7b8-50b6ef4a9ce9",
-   "name": "Festival Mistura Capixaba – Saboreando as Raízes do ES (Edição Mucurici) 2027 — ",
+   "name": "Festival Mistura Capixaba (Edição Mucurici) 2027 — Mucurici/ES",
    "description": "Festival gastronômico e de economia criativa de 29 a 31 de janeiro de 2027, no Balneário de Mucurici, em Mucurici/ES, com espaço gastronômico de comida de boteco, hamburguerias, pizzarias, churrascos, docerias e cervejarias artesanais. Coordenada do centro da cidade. Fonte oficial (Prefeitura de Mucurici): https://mucurici.es.gov.br/festival-mistura-capixaba-abre-chamamento-publico-para-expositores-em-mucurici/",
    "branch": "comida",
    "startAt": 1801191600000,
-   "endAt": 1801450799000,
+   "endAt": 1801450740000,
    "lat": -18.09451,
    "lng": -40.51814,
    "uf": "ES",
-   "imageUrl": "https://motovoz.com.br/api/public-places/0be84b42-cbc2-4a25-a7b8-50b6ef4a9ce9/image?v=1797857330696-dc56ce9c",
-   "banner": "banners/0be84b42-cbc2-4a25-a7b8-50b6ef4a9ce9-1797857330696-dc56ce9c.jpg"
+   "imageUrl": "https://motovoz.com.br/api/public-places/0be84b42-cbc2-4a25-a7b8-50b6ef4a9ce9/image?v=1798145495345-dc56ce9c",
+   "banner": "banners/0be84b42-cbc2-4a25-a7b8-50b6ef4a9ce9-1798145495345-dc56ce9c.jpg"
   },
   {
    "id": "cf47a916-c369-45fc-a65b-232ca531fdc3",
@@ -2266,19 +2266,6 @@
    "banner": "banners/cda3b3db-3fd8-4714-b496-bc0ce895bfe7-1797373819976-eff15591.jpg"
   },
   {
-   "id": "e4394b4c-d9d4-4e73-9287-423144d20876",
-   "name": "Aniversário 30 Anos Garrotes do Asfalto e 12 Anos Velhos Irmãos — Leandro Ferrei",
-   "description": "5 a 7 de março de 2027, Leandro Ferreira/MG, integrado ao festival Lefer Gastronômico. @GarrotesdoAsfalto e @VelhosIrmaos; camping, expositores, praça de alimentação, shows. Fonte: Feti Moto (cartaz oficial). Fonte: https://www.fetimoto.com.br/eventos?page=3",
-   "branch": "moto",
-   "startAt": 1804215600000,
-   "endAt": 1804474799000,
-   "lat": -19.7167,
-   "lng": -44.8167,
-   "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/e4394b4c-d9d4-4e73-9287-423144d20876/image?v=1797510700860-0a8039ab",
-   "banner": "banners/e4394b4c-d9d4-4e73-9287-423144d20876-1797510700860-0a8039ab.jpg"
-  },
-  {
    "id": "f86b3a54-98d3-4c5e-b6d0-2bd1924a94af",
    "name": "2º Evento Trovões do Asfalto — Manhuaçu/MG",
    "description": "5 a 7 de março de 2027, distrito de Ponte do Silva, Manhuaçu/MG. @trovao.do.asfalto; bandas de rock, feira gastronômica, camping coberto, almoço e café da manhã gratuitos. Fonte: Feti Moto (cartaz oficial). Fonte: https://www.fetimoto.com.br/eventos?page=3",
@@ -2303,6 +2290,19 @@
    "uf": "SP",
    "imageUrl": "https://motovoz.com.br/api/public-places/68d46c1e-ee45-44e2-b721-3187f535070e/image?v=1797770764659-ce557479",
    "banner": "banners/68d46c1e-ee45-44e2-b721-3187f535070e-1797770764659-ce557479.jpg"
+  },
+  {
+   "id": "e4394b4c-d9d4-4e73-9287-423144d20876",
+   "name": "Aniversário Garrotes 30 Anos e Velhos Irmãos 12 Anos — Leandro Ferreira/MG",
+   "description": "5 a 7 de março de 2027, Leandro Ferreira/MG, integrado ao festival Lefer Gastronômico. @GarrotesdoAsfalto e @VelhosIrmaos; camping, expositores, praça de alimentação, shows. Fonte: Feti Moto (cartaz oficial). Fonte: https://www.fetimoto.com.br/eventos?page=3",
+   "branch": "moto",
+   "startAt": 1804215600000,
+   "endAt": 1804474740000,
+   "lat": -19.7167,
+   "lng": -44.8167,
+   "uf": "MG",
+   "imageUrl": "https://motovoz.com.br/api/public-places/e4394b4c-d9d4-4e73-9287-423144d20876/image?v=1798145161822-0a8039ab",
+   "banner": "banners/e4394b4c-d9d4-4e73-9287-423144d20876-1798145161822-0a8039ab.jpg"
   },
   {
    "id": "4bdd3d03-3594-4bef-8c26-5bd7549b2a85",
@@ -3437,16 +3437,16 @@
   },
   {
    "id": "93a9a494-7769-4183-abe0-90c5ff486645",
-   "name": "3º Encontro Nacional de Motociclistas, Triciclistas e Motorhomes Caveirões — San",
+   "name": "3º Encontro Nacional Caveirões — Santa Bárbara/MG",
    "description": "3º Encontro Nacional de Motociclistas, Triciclistas e Motorhomes, organizado pelo Moto Clube Caveirões, de 23 a 25 de abril de 2027, em Santa Bárbara/MG. Local exato não divulgado no cartaz; coordenada do centro da cidade. Fonte: agenda Feti Moto (fetimoto.com.br/eventos?page=4), com o cartaz oficial do evento.",
    "branch": "moto",
    "startAt": 1808449200000,
-   "endAt": 1808708399000,
+   "endAt": 1808708340000,
    "lat": -19.959444,
    "lng": -43.415278,
    "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/93a9a494-7769-4183-abe0-90c5ff486645/image?v=1797857309480-3ab29449",
-   "banner": "banners/93a9a494-7769-4183-abe0-90c5ff486645-1797857309480-3ab29449.jpg"
+   "imageUrl": "https://motovoz.com.br/api/public-places/93a9a494-7769-4183-abe0-90c5ff486645/image?v=1798145361929-3ab29449",
+   "banner": "banners/93a9a494-7769-4183-abe0-90c5ff486645-1798145361929-3ab29449.jpg"
   },
   {
    "id": "dc81fadb-ae84-495a-b301-4eca7500aeea",
@@ -3684,16 +3684,16 @@
   },
   {
    "id": "6eb01307-017c-4324-a3b7-ab1c31468960",
-   "name": "9ª Festa Nacional da Semente Crioula e 3º Festival Gastronômico do Milho Crioulo",
+   "name": "9ª Festa da Semente Crioula e Festival do Milho Crioulo — Anchieta/SC",
    "description": "Festa da agricultura familiar com o 3º Festival Gastronômico do Milho Crioulo, nos dias 1º e 2 de maio de 2027, na Praça Municipal Orestes Gueller, Rua Vereador Geraldo Garlet, 2, Centro, em Anchieta/SC. Fonte oficial (portal Descubra SC, Governo de Santa Catarina): https://descubra.sc.gov.br/content/event/50b93814-f579-43fe-aa04-2a79c151ba6e",
    "branch": "comida",
    "startAt": 1809140400000,
-   "endAt": 1809313199000,
+   "endAt": 1809313140000,
    "lat": -26.53478,
    "lng": -53.33215,
    "uf": "SC",
-   "imageUrl": "https://motovoz.com.br/api/public-places/6eb01307-017c-4324-a3b7-ab1c31468960/image?v=1797857330696-78558d8c",
-   "banner": "banners/6eb01307-017c-4324-a3b7-ab1c31468960-1797857330696-78558d8c.jpg"
+   "imageUrl": "https://motovoz.com.br/api/public-places/6eb01307-017c-4324-a3b7-ab1c31468960/image?v=1798145430326-78558d8c",
+   "banner": "banners/6eb01307-017c-4324-a3b7-ab1c31468960-1798145430326-78558d8c.jpg"
   },
   {
    "id": "92da3bc3-c771-46d3-bea6-202429a39d37",
