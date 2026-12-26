@@ -1,34 +1,21 @@
 {
- "updatedAt": "2026-12-26T02:25:40.559Z",
+ "updatedAt": "2026-12-26T10:16:45.511Z",
  "source": "https://motovoz.com.br/api/public-places",
- "count": 460,
+ "count": 459,
  "stats": {
-  "totalPlaces": 3025,
-  "totalEvents": 464,
+  "totalPlaces": 3024,
+  "totalEvents": 463,
   "categories": {
    "Mirante": 198,
    "Ponto de visitação": 731,
    "Praia": 327,
    "Cachoeira": 262,
-   "Evento": 464,
+   "Evento": 463,
    "Motoclube": 997,
    "Monumento Biker": 46
   }
  },
  "events": [
-  {
-   "id": "08c57a00-64c9-4de0-9469-a4644208340e",
-   "name": "Sextou do Motociclista — Garanhuns",
-   "description": "18 de dezembro de 2026, a partir das 19h. Encontro mensal de motociclistas na Rua Maria Ramos (próximo à Toca do Pastel), Garanhuns/PE, com Os Visitantes, Beatles-PE e Projeto Flashback. Fonte: instagram.com/sextoudomotociclista.",
-   "branch": "moto",
-   "startAt": 1797631200000,
-   "endAt": 1797649140000,
-   "lat": -8.88184,
-   "lng": -36.48562,
-   "uf": "PE",
-   "imageUrl": "https://motovoz.com.br/api/public-places/08c57a00-64c9-4de0-9469-a4644208340e/image?v=1797301500000-1797301500000",
-   "banner": "banners/08c57a00-64c9-4de0-9469-a4644208340e-1797301500000-1797301500000.jpg"
-  },
   {
    "id": "7ca6a319-43cd-4ec8-8e9a-4dd2d0cd2de7",
    "name": "Aniversário Selvagens da Noite Brasil MC — Itaboraí",
