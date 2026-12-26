@@ -1,6 +1,7 @@
 // Contagem anônima de visitas do site (painel ADM).
-// O IP nunca é guardado: no servidor ele vira um código irreversível,
-// usado só para contar visitante único. Sem cookies de rastreamento.
+// O IP nunca é guardado. Um código aleatório deste navegador (localStorage)
+// vira hash irreversível no servidor, só para contar visitante único e
+// reconhecer aparelho interno marcado no ADM. Sem nome nem localização.
 (function () {
   'use strict';
   var API = 'https://motovoz.com.br/api/site/visit';
@@ -31,8 +32,18 @@
     if (/Mobi|Android|iPhone/i.test(ua)) return 'celular';
     return 'computador';
   }
+  var visitorId = '';
+  try {
+    visitorId = localStorage.getItem('mv-stats-id') || '';
+    if (!/^[A-Za-z0-9_-]{32,100}$/.test(visitorId)) {
+      visitorId = (window.crypto && crypto.randomUUID ? crypto.randomUUID().replace(/-/g, '') + crypto.randomUUID().replace(/-/g, '')
+        : String(Date.now()) + Math.random().toString(36).slice(2) + Math.random().toString(36).slice(2));
+      localStorage.setItem('mv-stats-id', visitorId);
+    }
+  } catch (e) { visitorId = ''; }
   function send(body) {
     try {
+      if (visitorId) body.visitorId = visitorId;
       var payload = JSON.stringify(body);
       if (navigator.sendBeacon && navigator.sendBeacon(API, new Blob([payload], { type: 'text/plain;charset=UTF-8' }))) return;
       fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: payload, keepalive: true }).catch(function () {});
