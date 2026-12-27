@@ -1,34 +1,21 @@
 {
- "updatedAt": "2026-12-27T00:55:54.824Z",
+ "updatedAt": "2026-12-27T07:23:03.757Z",
  "source": "https://motovoz.com.br/api/public-places",
- "count": 459,
+ "count": 456,
  "stats": {
-  "totalPlaces": 3024,
-  "totalEvents": 463,
+  "totalPlaces": 3021,
+  "totalEvents": 460,
   "categories": {
    "Mirante": 198,
    "Ponto de visitação": 731,
    "Praia": 327,
    "Cachoeira": 262,
-   "Evento": 463,
+   "Evento": 460,
    "Motoclube": 997,
    "Monumento Biker": 46
   }
  },
  "events": [
-  {
-   "id": "7ca6a319-43cd-4ec8-8e9a-4dd2d0cd2de7",
-   "name": "Aniversário Selvagens da Noite Brasil MC — Itaboraí",
-   "description": "19 de dez de 2026. Aniversário de motoclube em Itaboraí, a partir das 12h, com bandas, almoço e churrasco.",
-   "branch": "moto",
-   "startAt": 1797649200000,
-   "endAt": 1797735599000,
-   "lat": -22.7491,
-   "lng": -42.8751,
-   "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/7ca6a319-43cd-4ec8-8e9a-4dd2d0cd2de7/image?v=1797035565432-1797035565432",
-   "banner": "banners/7ca6a319-43cd-4ec8-8e9a-4dd2d0cd2de7-1797035565432-1797035565432.jpg"
-  },
   {
    "id": "5598dc5b-fcdc-47c8-9d2a-b8524347755b",
    "name": "1º Ipojuca Moto Fest — Ipojuca",
@@ -41,32 +28,6 @@
    "uf": null,
    "imageUrl": "https://motovoz.com.br/api/public-places/5598dc5b-fcdc-47c8-9d2a-b8524347755b/image?v=1797301500000-1797301500000",
    "banner": "banners/5598dc5b-fcdc-47c8-9d2a-b8524347755b-1797301500000-1797301500000.jpg"
-  },
-  {
-   "id": "d97b0dae-5417-46f1-94f0-60c663144d0e",
-   "name": "Encontro de Veículos Antigos de Guapó — Guapó/GO",
-   "description": "19 de dezembro de 2026 na Rua 6, Vila Boa, com gastronomia no local e clubes de veículos antigos de Goiás. Organização: Buteco Simprão Di Tudo, Volks Clube de Goiás e AlfaLub. Fonte: agenda Old Stuff Garage (@oldstuff_garage), com cartaz oficial do evento. Fonte: https://oldstuffgarage.com.br/encontros-carros-antigos/",
-   "branch": "carros",
-   "startAt": 1797681600000,
-   "endAt": 1797735540000,
-   "lat": -16.8306942,
-   "lng": -49.5404102,
-   "uf": "GO",
-   "imageUrl": "https://motovoz.com.br/api/public-places/d97b0dae-5417-46f1-94f0-60c663144d0e/image?v=1797510701056-2eb8334d",
-   "banner": "banners/d97b0dae-5417-46f1-94f0-60c663144d0e-1797510701056-2eb8334d.jpg"
-  },
-  {
-   "id": "3c857d40-0fd5-4ce5-b53f-35dc4af4d67a",
-   "name": "5º Aniversário Cabeças de Fósforo — Contagem/MG",
-   "description": "19 de dezembro de 2026, a partir das 19h. Aniversário de 5 anos do motoclube Cabeças de Fósforo no Trash Quengo Bar, Av. Frei Henrique Soares, 304, Inconfidentes, Contagem/MG. Shows das bandas Óxido de Ferro e Sabotage. Traga a bandeira do seu motoclube.",
-   "branch": "moto",
-   "startAt": 1797717600000,
-   "endAt": 1797735540000,
-   "lat": -19.95855,
-   "lng": -44.03991,
-   "uf": "MG",
-   "imageUrl": "https://motovoz.com.br/api/public-places/3c857d40-0fd5-4ce5-b53f-35dc4af4d67a/image?v=1797339245351-1797339245351",
-   "banner": "banners/3c857d40-0fd5-4ce5-b53f-35dc4af4d67a-1797339245351-1797339245351.jpg"
   },
   {
    "id": "a9fc8041-6ab5-4db9-a9a7-13096ef6f9a5",
