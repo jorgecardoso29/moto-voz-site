@@ -1,34 +1,21 @@
 {
- "updatedAt": "2026-12-27T15:26:39.255Z",
+ "updatedAt": "2026-12-27T20:45:14.592Z",
  "source": "https://motovoz.com.br/api/public-places",
- "count": 456,
+ "count": 455,
  "stats": {
-  "totalPlaces": 3021,
-  "totalEvents": 460,
+  "totalPlaces": 3020,
+  "totalEvents": 459,
   "categories": {
    "Mirante": 198,
    "Ponto de visitação": 731,
    "Praia": 327,
    "Cachoeira": 262,
-   "Evento": 460,
+   "Evento": 459,
    "Motoclube": 997,
    "Monumento Biker": 46
   }
  },
  "events": [
-  {
-   "id": "5598dc5b-fcdc-47c8-9d2a-b8524347755b",
-   "name": "1º Ipojuca Moto Fest — Ipojuca",
-   "description": "19 e 20 de dezembro de 2026. Primeira edição na Praia de Maracaípe, Av. Beira Mar, Ipojuca/PE: encontro de motociclistas, exposição de motos e carros antigos, shows, camping e praça de alimentação. Fonte: instagram.com/ipojucamotofest_.",
-   "branch": "moto",
-   "startAt": 1797678000000,
-   "endAt": 1797789600000,
-   "lat": -8.52519,
-   "lng": -35.00736,
-   "uf": null,
-   "imageUrl": "https://motovoz.com.br/api/public-places/5598dc5b-fcdc-47c8-9d2a-b8524347755b/image?v=1797301500000-1797301500000",
-   "banner": "banners/5598dc5b-fcdc-47c8-9d2a-b8524347755b-1797301500000-1797301500000.jpg"
-  },
   {
    "id": "a9fc8041-6ab5-4db9-a9a7-13096ef6f9a5",
    "name": "7º Natal Solidário do Jardim Serrinha — Balsa Nova/PR",
