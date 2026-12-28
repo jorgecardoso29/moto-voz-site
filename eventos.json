@@ -1,47 +1,21 @@
 {
- "updatedAt": "2026-12-28T01:20:24.298Z",
+ "updatedAt": "2026-12-28T09:56:37.051Z",
  "source": "https://motovoz.com.br/api/public-places",
- "count": 455,
+ "count": 453,
  "stats": {
-  "totalPlaces": 3020,
-  "totalEvents": 459,
+  "totalPlaces": 3018,
+  "totalEvents": 457,
   "categories": {
    "Mirante": 198,
    "Ponto de visitação": 731,
    "Praia": 327,
    "Cachoeira": 262,
-   "Evento": 459,
+   "Evento": 457,
    "Motoclube": 997,
    "Monumento Biker": 46
   }
  },
  "events": [
-  {
-   "id": "a9fc8041-6ab5-4db9-a9a7-13096ef6f9a5",
-   "name": "7º Natal Solidário do Jardim Serrinha — Balsa Nova/PR",
-   "description": "20 de dezembro de 2026, a partir das 13h, Jardim Serrinha, Balsa Nova/PR (coordenada do centro da cidade; a organização divulga apenas o bairro, sem endereço exato). Ação solidária comunitária com distribuição de presentes e guloseimas para as crianças, organizada por moradores e voluntários. Fonte oficial: https://www.instagram.com/p/DhF-1SExYVh/ (@natalsolidario_js)",
-   "branch": "solidario",
-   "startAt": 1797735600000,
-   "endAt": 1797821999000,
-   "lat": -25.5842234,
-   "lng": -49.6312741,
-   "uf": "PR",
-   "imageUrl": "https://motovoz.com.br/api/public-places/a9fc8041-6ab5-4db9-a9a7-13096ef6f9a5/image?v=1797684486485-38878bee",
-   "banner": "banners/a9fc8041-6ab5-4db9-a9a7-13096ef6f9a5-1797684486485-38878bee.jpg"
-  },
-  {
-   "id": "79164149-b076-4179-a9e4-1956b16a323c",
-   "name": "10º Aniversário Bárbaros MC — Magé",
-   "description": "20 de dezembro de 2026, a partir das 12h. Aniversário de 10 anos do Bárbaros MC na sede, Rua Niterói nº 109, Saco, Magé/RJ, com bandas Barrones e Plug and Play, almoço 0800 e churrasco 0500. Fonte: instagram.com/barbaros_moto_clube.",
-   "branch": "moto",
-   "startAt": 1797778800000,
-   "endAt": 1797821940000,
-   "lat": -22.65128,
-   "lng": -43.02631,
-   "uf": "RJ",
-   "imageUrl": "https://motovoz.com.br/api/public-places/79164149-b076-4179-a9e4-1956b16a323c/image?v=1797301500000-1797301500000",
-   "banner": "banners/79164149-b076-4179-a9e4-1956b16a323c-1797301500000-1797301500000.jpg"
-  },
   {
    "id": "21dbc189-87ab-4afc-99a0-a2a7265746be",
    "name": "Virada Recife 2027 — Recife/PE",
