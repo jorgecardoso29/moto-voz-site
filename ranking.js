@@ -4,7 +4,7 @@
 // ranking.json do próprio site (rotina horária, último bom). Mostra o
 // top 5 na inicial e a tabela completa na página de ranking.
 (function () {
-  var logo = (window.MV_ASSETS && window.MV_ASSETS.logo) || '';
+  var logo = 'assets/img/marca-logo.webp';
   function esc(s) {
     return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
       .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -39,13 +39,14 @@
   function medals(e) {
     var list = Array.isArray(e.medals) ? e.medals.slice(0, 7) : [];
     var imgs = list.map(function (m) {
-      var src = window.MV_MEDALHAS && m && (window.MV_MEDALHAS[m.img] ||
-        window.MV_MEDALHAS[String(m.img || '').replace('-thumb.webp', '.png')]);
-      if (!src && m && /^-thumb\.webp$/.test(String(m.img || '').slice(-11)))
-        src = 'https://motovoz.com.br/' + m.img;
-      if (!src) return '';
+      var img = String((m && m.img) || '');
+      // Miniatura leve servida pelo aplicativo (WebP 128px, cache longo):
+      // o site nao baixa mais o medalhas.js de 379 KB com a colecao inteira.
+      if (/^emblema-[a-z0-9-]+-thumb\.webp$/.test(img)) img = 'https://motovoz.com.br/' + img;
+      else if (/^emblema-[a-z0-9-]+\.png$/.test(img)) img = 'https://motovoz.com.br/' + img.replace(/\.png$/, '-thumb.webp');
+      else return '';
       var label = esc(m.name) + (m.points ? ' · ' + num(m.points) + ' pts' : '');
-      return '<img class="rank-medal" width="42" height="42" loading="lazy" decoding="async" alt="' + label + '" title="' + label + '" src="' + src + '">';
+      return '<img class="rank-medal" width="42" height="42" loading="lazy" decoding="async" alt="' + label + '" title="' + label + '" src="' + img + '" onerror="this.remove()">';
     }).join('');
     return '<span class="rank-medals">' + imgs + '</span>';
   }
@@ -101,7 +102,7 @@
     var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 10000) : null;
     function buscar(url) {
       return fetch(url, {
-        cache: 'no-store',
+        cache: 'default',
         signal: ctrl ? ctrl.signal : undefined
       }).then(function (r) {
         if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -122,33 +123,20 @@
       else falhou();
     });
   }
-  var lastData = null;
-  var renderOrig = render;
-  render = function (d) { lastData = d; renderOrig(d); };
-  // Miniaturas das medalhas: carrega em qualquer largura (computador e
-  // celular no mesmo padrão), só quando algum piloto tiver medalha.
-  var medalhasPedidas = false;
-  var renderComMedalhas = render;
-  render = function (d) {
-    renderComMedalhas(d);
-    var temMedalha = d && Array.isArray(d.entries) &&
-      d.entries.some(function (e) { return Array.isArray(e.medals) && e.medals.length; });
-    if (temMedalha && !window.MV_MEDALHAS && !medalhasPedidas) {
-      medalhasPedidas = true;
-      var sc = document.createElement('script');
-      sc.src = 'medalhas.js?v=20261218-1';
-      sc.onload = function () { if (lastData) renderOrig(lastData); };
-      document.head.appendChild(sc);
-    }
-  };
   carregar(1);
-  // Regra do Jorge (21/12/2026): atualizar tudo junto — aplicativo,
-  // site, página inicial e ranking. Página aberta relê o ranking do
-  // aplicativo a cada minuto e ao voltar para a aba.
-  setInterval(function () {
-    if (document.visibilityState !== 'hidden') carregar(1);
-  }, 60000);
-  document.addEventListener('visibilitychange', function () {
-    if (document.visibilityState === 'visible') carregar(1);
-  });
+  // Leveza: na inicial le uma vez; na pagina Ranking rele a cada 5 minutos
+  // com a aba visivel. Aba oculta nao pede nada; ao voltar, so rele se venceu.
+  var INTERVALO = 5 * 60 * 1000, ultimaLeitura = Date.now();
+  if (document.getElementById('rankFull')) {
+    setInterval(function () {
+      if (document.visibilityState !== 'hidden' && Date.now() - ultimaLeitura >= INTERVALO) {
+        ultimaLeitura = Date.now(); carregar(1);
+      }
+    }, 30000);
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'visible' && Date.now() - ultimaLeitura >= INTERVALO) {
+        ultimaLeitura = Date.now(); carregar(1);
+      }
+    });
+  }
 })();

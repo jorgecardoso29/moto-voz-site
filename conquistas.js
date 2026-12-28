@@ -8,7 +8,7 @@
   }
   document.querySelectorAll('.brasao.zoom').forEach(function(b){
     b.addEventListener('click',function(){
-      var i=b.querySelector('img'); img.src=i.src; img.alt=i.alt;
+      var i=b.querySelector('img'); img.src=i.dataset.brasao?('https://motovoz.com.br/'+i.dataset.brasao):i.src; img.alt=i.alt;
       name.textContent=b.dataset.name; rule.textContent=b.dataset.rule;
       lastFocus=b;
       lb.hidden=false; document.body.style.overflow='hidden';

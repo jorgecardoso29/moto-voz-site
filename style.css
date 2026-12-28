@@ -690,3 +690,14 @@ body .club-search-box button{color:var(--mv-ink)}
 .enxuto .fecho a{color:#ff9a3d;font-weight:700}
 .enxuto .fecho .btn{color:#1a1208}
 @media(max-width:640px){.enxuto .icone{width:28px;height:28px}.enxuto .card{padding:16px}}
+
+ /* leva3-acessibilidade: foco visivel, alvos de toque, topo estreito, movimento reduzido */
+:focus-visible{outline:3px solid #ff7a00!important;outline-offset:3px}
+.copy a,.lgpd-note a{display:inline-block;padding:8px 4px}
+.foot nav a,.nav a{padding-block:10px}
+summary{min-height:44px}
+.btn,.burger,.ev-chip{min-height:44px}
+img[width][height]{height:auto}
+.rank-medal{width:42px;height:42px;object-fit:contain}
+@media(max-width:380px){.wordmark{display:none!important}.top .btn.small{font-size:11px;padding-inline:10px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

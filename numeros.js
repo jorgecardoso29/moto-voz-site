@@ -75,16 +75,33 @@
       if (item.el.hasAttribute('data-count')) return;
       var valor = null;
       if (stats){
-        // Total soma lugares + rotas/desafios fixos (Serra, Via Urbana,
-        // Eu e Você), para bater com a soma das categorias exibidas.
-        if (item.el.dataset.num === 'total') valor = stats.totalPlaces + itens.reduce(function(soma, outro){
-          return soma + (outro.el.hasAttribute('data-count') ? outro.reserva : 0);
-        }, 0);
-        else if (item.el.dataset.num === 'events') valor = stats.totalEvents;
-        else if (item.el.dataset.cat && stats.categories) valor = stats.categories[item.el.dataset.cat];
+        var cats = stats.canonicalCategories || stats.categories || {};
+        if (item.el.dataset.num === 'total'){
+          var somaCats = 0, temCat = false;
+          itens.forEach(function(outro){
+            if (outro.el.dataset && outro.el.dataset.cat){
+              temCat = true;
+              // Evento: contagem canonica (duplicado fora). A API publica de
+              // 28/12/2026 ainda soma o bruto (457); a reserva canonica do
+              // HTML (452) vale ate a API expor canonicalCategories.
+              somaCats += (outro.el.dataset.cat === 'Evento' && !stats.canonicalCategories)
+                ? outro.reserva : (Number(cats[outro.el.dataset.cat]) || outro.reserva);
+            }
+          });
+          valor = (temCat ? somaCats : (stats.canonicalTotal || stats.totalPlaces)) + itens.reduce(function(soma, outro){
+            return soma + (outro.el.hasAttribute('data-count') ? outro.reserva : 0);
+          }, 0);
+          if (!temCat && stats.canonicalTotal) valor = stats.canonicalTotal + itens.reduce(function(soma, outro){
+            return soma + (outro.el.hasAttribute('data-count') ? outro.reserva : 0);
+          }, 0);
+        }
+        else if (item.el.dataset.num === 'events') valor = stats.canonicalEvents || item.reserva;
+        else if (item.el.dataset.cat){
+          valor = (item.el.dataset.cat === 'Evento' && !stats.canonicalCategories)
+            ? item.reserva : cats[item.el.dataset.cat];
+        }
       }
-      // Fallback velho (eventos.json parado) nunca regride abaixo da
-      // reserva do HTML: o numero so aumenta.
+      // Reserva datada: sem dado vivo canonico, mantem a reserva do HTML.
       if (reserva && typeof valor === 'number' && valor < item.reserva) valor = item.reserva;
       if (typeof valor === 'number'){
         // Atualização periódica: se o número mudou no aplicativo, a
@@ -138,7 +155,7 @@
   // aplicativo a cada minuto e ao voltar para a aba.
   setInterval(function(){
     if (document.visibilityState !== 'hidden') carregarNumeros();
-  }, 60000);
+  }, 5 * 60 * 1000);
   document.addEventListener('visibilitychange', function(){
     if (document.visibilityState === 'visible') carregarNumeros();
   });
