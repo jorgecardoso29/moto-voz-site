@@ -18,8 +18,12 @@
     return Number(e.km).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' km';
   }
   function photo(e) {
-    var src = (typeof e.photo === 'string' &&
-      /^data:image\/(jpeg|png|webp);base64,/.test(e.photo)) ? e.photo : logo;
+    // Versao 383: a lista leva photoUrl (foto por URL com hash, cache longo);
+    // photo em data URL continua aceita p/ a reserva ranking.json antiga.
+    var src = (typeof e.photoUrl === 'string' && /^\/api\/ranking\/foto\/[a-f0-9]{20}\.jpg$/.test(e.photoUrl))
+      ? 'https://motovoz.com.br' + e.photoUrl
+      : (typeof e.photo === 'string' &&
+        /^data:image\/(jpeg|png|webp);base64,/.test(e.photo)) ? e.photo : logo;
     return '<img class="rank-photo" alt="" width="46" height="46" loading="lazy" decoding="async" src="' + src + '">';
   }
   function pos(e) {
@@ -35,7 +39,10 @@
   function medals(e) {
     var list = Array.isArray(e.medals) ? e.medals.slice(0, 7) : [];
     var imgs = list.map(function (m) {
-      var src = window.MV_MEDALHAS && m && window.MV_MEDALHAS[m.img];
+      var src = window.MV_MEDALHAS && m && (window.MV_MEDALHAS[m.img] ||
+        window.MV_MEDALHAS[String(m.img || '').replace('-thumb.webp', '.png')]);
+      if (!src && m && /^-thumb\.webp$/.test(String(m.img || '').slice(-11)))
+        src = 'https://motovoz.com.br/' + m.img;
       if (!src) return '';
       var label = esc(m.name) + (m.points ? ' · ' + num(m.points) + ' pts' : '');
       return '<img class="rank-medal" width="42" height="42" loading="lazy" decoding="async" alt="' + label + '" title="' + label + '" src="' + src + '">';
