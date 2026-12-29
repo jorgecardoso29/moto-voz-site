@@ -1,206 +1,389 @@
 {
  "week": "2026-12-28",
- "generatedAt": 1798539755133,
+ "generatedAt": 1798553919895,
  "entries": [
   {
    "position": 1,
    "name": "Cardoso",
    "uf": "RJ",
-   "photo": null,
    "points": 272,
-   "km": 277.3,
    "achievements": 3,
-   "medals": []
+   "km": 297.5,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    },
+    {
+     "id": "sagaz",
+     "name": "SAGAZ",
+     "points": 100,
+     "img": "emblema-sagaz-thumb.webp"
+    },
+    {
+     "id": "desafio-brt-ida",
+     "name": "Desafio BRT — Ida",
+     "points": 20,
+     "img": "emblema-urbana-desafio-brt-ida-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": "/api/ranking/foto/1a089206370890eb48f8.jpg"
   },
   {
    "position": 2,
    "name": "SAMPAIO 77",
    "uf": "RJ",
-   "photo": null,
    "points": 170,
-   "km": 369.5,
    "achievements": 1,
-   "medals": []
+   "km": 379,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": "/api/ranking/foto/5bd652e07668470e963a.jpg"
   },
   {
    "position": 3,
    "name": "Pode ser",
    "uf": "RJ",
-   "photo": null,
    "points": 160,
-   "km": 60.9,
    "achievements": 1,
-   "medals": []
+   "km": 77,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": null
   },
   {
    "position": 4,
    "name": "William G. Mohamed",
    "uf": "RJ",
-   "photo": null,
    "points": 120,
-   "km": 127.6,
    "achievements": 1,
-   "medals": []
+   "km": 127.6,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": "/api/ranking/foto/860202d6765b48e263c7.jpg"
   },
   {
    "position": 5,
    "name": "Bigode",
    "uf": "RJ",
-   "photo": null,
    "points": 100,
-   "km": 28.3,
    "achievements": 1,
-   "medals": []
+   "km": 28.3,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": "/api/ranking/foto/d8d0942fdc2d1d75c95c.jpg"
   },
   {
    "position": 6,
-   "name": "Gaucho",
+   "name": "Katatal",
    "uf": "RJ",
-   "photo": null,
    "points": 100,
-   "km": 17.9,
    "achievements": 1,
-   "medals": []
+   "km": 18.4,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": null
   },
   {
    "position": 7,
-   "name": "Hanniel",
+   "name": "Gaucho",
    "uf": "RJ",
-   "photo": null,
    "points": 100,
-   "km": 9.3,
    "achievements": 1,
-   "medals": []
+   "km": 17.9,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": "/api/ranking/foto/6c02c09e5df76ec82c3c.jpg"
   },
   {
    "position": 8,
-   "name": "VITOR 021",
+   "name": "Pinheiro Cachinho",
    "uf": "RJ",
-   "photo": null,
    "points": 100,
-   "km": 7.8,
    "achievements": 1,
-   "medals": []
+   "km": 11.4,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": null
   },
   {
    "position": 9,
-   "name": "Gaucho",
+   "name": "Hanniel",
    "uf": "RJ",
-   "photo": null,
    "points": 100,
-   "km": 6,
    "achievements": 1,
-   "medals": []
+   "km": 9.3,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": "/api/ranking/foto/e41b9adf83e8adf0f93d.jpg"
   },
   {
    "position": 10,
-   "name": "Ravi",
+   "name": "VITOR 021",
    "uf": "RJ",
-   "photo": null,
    "points": 100,
-   "km": 0.8,
    "achievements": 1,
-   "medals": []
+   "km": 7.8,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": "/api/ranking/foto/b6be5777a571c31d1f5a.jpg"
   },
   {
    "position": 11,
-   "name": "Eddie",
+   "name": "Gaucho",
    "uf": "RJ",
-   "photo": null,
    "points": 100,
-   "km": 0.1,
    "achievements": 1,
-   "medals": []
+   "km": 6,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": "/api/ranking/foto/070c2efa35a3c867f9fc.jpg"
   },
   {
    "position": 12,
-   "name": "Pinheiro Cachinho",
+   "name": "Ravi",
    "uf": "RJ",
-   "photo": null,
    "points": 100,
-   "km": 0.1,
    "achievements": 1,
-   "medals": []
+   "km": 0.8,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": null
   },
   {
    "position": 13,
-   "name": "Alvaperador",
+   "name": "Eddie",
    "uf": "RJ",
-   "photo": null,
    "points": 100,
-   "km": 0,
    "achievements": 1,
-   "medals": []
+   "km": 0.1,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": "/api/ranking/foto/f3f80e13831a826e1879.jpg"
   },
   {
    "position": 14,
-   "name": "Jack",
+   "name": "Alvaperador",
    "uf": "RJ",
-   "photo": null,
    "points": 100,
-   "km": 0,
    "achievements": 1,
-   "medals": []
+   "km": 0,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": "/api/ranking/foto/ce447ce6ce21f22e369f.jpg"
   },
   {
    "position": 15,
-   "name": "Katatal",
+   "name": "Jack",
    "uf": "RJ",
-   "photo": null,
    "points": 100,
-   "km": 0,
    "achievements": 1,
-   "medals": []
+   "km": 0,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": "/api/ranking/foto/be31f8ad354fdcea5e60.jpg"
   },
   {
    "position": 16,
-   "name": "LUIZ FERNANDO",
-   "uf": "MG",
-   "photo": null,
+   "name": "Jack",
+   "uf": "RJ",
    "points": 100,
-   "km": 0,
    "achievements": 1,
-   "medals": []
+   "km": 0,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": "/api/ranking/foto/252b954f7847ed200368.jpg"
   },
   {
    "position": 17,
-   "name": "Nando",
-   "uf": "RJ",
-   "photo": null,
+   "name": "LUIZ FERNANDO",
+   "uf": "MG",
    "points": 100,
-   "km": 0,
    "achievements": 1,
-   "medals": []
+   "km": 0,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": "/api/ranking/foto/e8c9fa476a1392b5b964.jpg"
   },
   {
    "position": 18,
-   "name": "R. Garroux",
+   "name": "Nando",
    "uf": "RJ",
-   "photo": null,
    "points": 100,
-   "km": 0,
    "achievements": 1,
-   "medals": []
+   "km": 0,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": null
   },
   {
    "position": 19,
-   "name": "themigshadow",
+   "name": "R. Garroux",
    "uf": "RJ",
-   "photo": null,
    "points": 100,
-   "km": 0,
    "achievements": 1,
-   "medals": []
+   "km": 0,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": "/api/ranking/foto/0d07b1f2b7c7ef87c49b.jpg"
   },
   {
    "position": 20,
+   "name": "themigshadow",
+   "uf": "RJ",
+   "points": 100,
+   "achievements": 1,
+   "km": 0,
+   "medals": [
+    {
+     "id": "piloto-de-teste",
+     "name": "Piloto de Teste 2026",
+     "points": 100,
+     "img": "emblema-piloto-de-teste-thumb.webp"
+    }
+   ],
+   "photo": null,
+   "photoUrl": null
+  },
+  {
+   "position": 21,
    "name": "Lindão",
    "uf": "RJ",
-   "photo": null,
    "points": 0,
-   "km": 0,
    "achievements": 1,
-   "medals": []
+   "km": 0,
+   "medals": [],
+   "photo": null,
+   "photoUrl": null
   }
  ]
 }
