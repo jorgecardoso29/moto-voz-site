@@ -1,14 +1,14 @@
 {
  "week": "2026-12-28",
- "generatedAt": 1798467679598,
+ "generatedAt": 1798504075126,
  "entries": [
   {
    "position": 1,
    "name": "Cardoso",
    "uf": "RJ",
    "photo": null,
-   "points": 262,
-   "km": 228.3,
+   "points": 272,
+   "km": 271.4,
    "achievements": 3,
    "medals": []
   },
@@ -34,36 +34,26 @@
   },
   {
    "position": 4,
-   "name": "William Gomes",
+   "name": "William G. Mohamed",
    "uf": "RJ",
    "photo": null,
-   "points": 110,
-   "km": 80.7,
+   "points": 120,
+   "km": 127.6,
    "achievements": 1,
    "medals": []
   },
   {
    "position": 5,
-   "name": "Alvaperador",
+   "name": "Bigode",
    "uf": "RJ",
    "photo": null,
    "points": 100,
-   "km": 0,
+   "km": 28.3,
    "achievements": 1,
    "medals": []
   },
   {
    "position": 6,
-   "name": "Bigode",
-   "uf": "RJ",
-   "photo": null,
-   "points": 100,
-   "km": 14.8,
-   "achievements": 1,
-   "medals": []
-  },
-  {
-   "position": 7,
    "name": "Gaucho",
    "uf": "RJ",
    "photo": null,
@@ -73,7 +63,7 @@
    "medals": []
   },
   {
-   "position": 8,
+   "position": 7,
    "name": "Hanniel",
    "uf": "RJ",
    "photo": null,
@@ -83,47 +73,7 @@
    "medals": []
   },
   {
-   "position": 9,
-   "name": "Jack",
-   "uf": "RJ",
-   "photo": null,
-   "points": 100,
-   "km": 0,
-   "achievements": 1,
-   "medals": []
-  },
-  {
-   "position": 10,
-   "name": "LUIZ FERNANDO",
-   "uf": "MG",
-   "photo": null,
-   "points": 100,
-   "km": 0,
-   "achievements": 1,
-   "medals": []
-  },
-  {
-   "position": 11,
-   "name": "Nando",
-   "uf": "RJ",
-   "photo": null,
-   "points": 100,
-   "km": 0,
-   "achievements": 1,
-   "medals": []
-  },
-  {
-   "position": 12,
-   "name": "themigshadow",
-   "uf": "RJ",
-   "photo": null,
-   "points": 100,
-   "km": 0,
-   "achievements": 1,
-   "medals": []
-  },
-  {
-   "position": 13,
+   "position": 8,
    "name": "VITOR 021",
    "uf": "RJ",
    "photo": null,
@@ -133,17 +83,87 @@
    "medals": []
   },
   {
-   "position": 14,
-   "name": "William G. Mohamed",
+   "position": 9,
+   "name": "Eddie",
    "uf": "RJ",
    "photo": null,
    "points": 100,
-   "km": 46.9,
+   "km": 0.1,
+   "achievements": 1,
+   "medals": []
+  },
+  {
+   "position": 10,
+   "name": "Pinheiro Cachinho",
+   "uf": "RJ",
+   "photo": null,
+   "points": 100,
+   "km": 0.1,
+   "achievements": 1,
+   "medals": []
+  },
+  {
+   "position": 11,
+   "name": "Alvaperador",
+   "uf": "RJ",
+   "photo": null,
+   "points": 100,
+   "km": 0,
+   "achievements": 1,
+   "medals": []
+  },
+  {
+   "position": 12,
+   "name": "Jack",
+   "uf": "RJ",
+   "photo": null,
+   "points": 100,
+   "km": 0,
+   "achievements": 1,
+   "medals": []
+  },
+  {
+   "position": 13,
+   "name": "Katatal",
+   "uf": "RJ",
+   "photo": null,
+   "points": 100,
+   "km": 0,
+   "achievements": 1,
+   "medals": []
+  },
+  {
+   "position": 14,
+   "name": "LUIZ FERNANDO",
+   "uf": "MG",
+   "photo": null,
+   "points": 100,
+   "km": 0,
    "achievements": 1,
    "medals": []
   },
   {
    "position": 15,
+   "name": "Nando",
+   "uf": "RJ",
+   "photo": null,
+   "points": 100,
+   "km": 0,
+   "achievements": 1,
+   "medals": []
+  },
+  {
+   "position": 16,
+   "name": "themigshadow",
+   "uf": "RJ",
+   "photo": null,
+   "points": 100,
+   "km": 0,
+   "achievements": 1,
+   "medals": []
+  },
+  {
+   "position": 17,
    "name": "Lindão",
    "uf": "RJ",
    "photo": null,
