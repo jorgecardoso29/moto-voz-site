@@ -176,7 +176,7 @@ footer a:hover{color:var(--orange2)}
         <button class="btn full" type="submit" id="testerSubmit">Quero participar do teste →</button>
         <div class="msg" id="testerMsg" role="status"></div>
       </form>
-      <p class="privacy-note"><b>Privacidade:</b> seu e-mail serve para incluir você na lista do teste fechado e enviar o convite e avisos do teste; seu WhatsApp, se você informar, serve só para avisar e enviar o link do teste. Para sair da lista ou pedir acesso, correção ou exclusão dos seus dados, escreva para app.motovoz@gmail.com; você também pode peticionar à ANPD. Nada disso é publicado, vendido ou usado para propaganda — quem vê seus dados é só a equipe do Moto Voz, na fila interna de inscrições. Para pedir a remoção dos seus dados, escreva para <a href="mailto:app.motovoz@gmail.com">app.motovoz@gmail.com</a>.<br>
+      <p class="privacy-note"><b>Privacidade:</b> seu e-mail serve para incluir você na lista do teste fechado e enviar o convite e avisos do teste; seu WhatsApp, se você informar, serve só para avisar e enviar o link do teste. Para sair da lista ou pedir acesso, correção ou exclusão dos seus dados, escreva para app.motovoz@gmail.com; você também pode peticionar à ANPD. Nada disso é publicado, vendido ou usado para propaganda — quem vê seus dados é só a equipe do Moto Voz, na fila interna de inscrições. Junto da inscrição guardamos de forma mínima como você chegou aqui (rótulos de campanha do link, origem classificada como Instagram ou WhatsApp — só o nome do site, nunca o endereço completo — e a primeira página aberta), para saber quais divulgações trazem testadores. Para pedir a remoção dos seus dados, escreva para <a href="mailto:app.motovoz@gmail.com">app.motovoz@gmail.com</a>.<br>
       <a href="https://motovoz.com.br/privacy.html">Política de Privacidade</a></p>
     </div>
   </div>
@@ -248,6 +248,17 @@ form.addEventListener('submit',function(ev){
   var fd=new FormData(form),d={};
   ['name','email','whatsapp','city','empresa'].forEach(function(k){d[k]=String(fd.get(k)||'').trim();});
   d.accept=!!form.accept.checked;
+  // v379: origem (UTM/referrer/entrada) guardada na sessao pelo visitas.js;
+  // sem ela, le os rotulos da propria URL. So rotulos curtos e host.
+  try{
+    var o=null;try{o=JSON.parse(sessionStorage.getItem('mv-origem')||'null');}catch(e){}
+    if(!o){var q=new URLSearchParams(location.search);var rot=function(v){v=String(v||'').trim().toLowerCase();return /^[a-z0-9][a-z0-9._-]{0,59}$/.test(v)?v:'';};
+      var hr='';try{if(document.referrer)hr=new URL(document.referrer).hostname.replace(/^www\./,'');}catch(e){}
+      if(hr===location.hostname)hr='';
+      o={fonte:rot(q.get('utm_source')),midia:rot(q.get('utm_medium')),campanha:rot(q.get('utm_campaign')),referrer:hr?'outro':'direto',host:hr.slice(0,80),paginaEntrada:'testadores.html'};}
+    d.origemFonte=o.fonte||'';d.origemMidia=o.midia||'';d.origemCampanha=o.campanha||'';
+    d.origemReferrer=o.referrer||'';d.origemHost=o.host||'';d.paginaEntrada=o.paginaEntrada||'';
+  }catch(e){}
   var bad=false;
   if(d.name.length<2){fieldErr(fName,'err-name',true);bad=true;}
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email)){fieldErr(fEmail,'err-email',true);bad=true;}
@@ -281,5 +292,5 @@ form.addEventListener('submit',function(ev){
 });
 })();
 </script>
-<script src="visitas.js?v=20261224-1"></script></body>
+<script src="visitas.js?v=20261228-origem"></script></body>
 </html>

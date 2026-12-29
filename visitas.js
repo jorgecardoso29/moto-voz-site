@@ -26,6 +26,22 @@
       return 'outro';
     } catch (e) { return 'outro'; }
   }
+  // v379: origem da sessao (primeiro toque) para a inscricao de testador.
+  // Minimo por privacidade: rotulos UTM curtos, referrer classificado +
+  // so o host, pagina de entrada. Nunca URL completa nem query.
+  try {
+    var q = new URLSearchParams(location.search);
+    var rot = function (v) { v = String(v || '').trim().toLowerCase(); return /^[a-z0-9][a-z0-9._-]{0,59}$/.test(v) ? v : ''; };
+    var hostRef = '';
+    try { if (document.referrer) hostRef = new URL(document.referrer).hostname.replace(/^www\./, ''); } catch (e) {}
+    if (hostRef === location.hostname) hostRef = '';
+    var atual = { fonte: rot(q.get('utm_source')), midia: rot(q.get('utm_medium')), campanha: rot(q.get('utm_campaign')),
+      referrer: referrer(), host: hostRef.slice(0, 80), paginaEntrada: page };
+    var guardada = null;
+    try { guardada = JSON.parse(sessionStorage.getItem('mv-origem') || 'null'); } catch (e) {}
+    // Primeiro toque vence; UTM novo na mesma sessao atualiza os rotulos.
+    if (!guardada || atual.fonte) sessionStorage.setItem('mv-origem', JSON.stringify(atual));
+  } catch (e) {}
   function device() {
     var ua = navigator.userAgent || '';
     if (/iPad|Tablet/i.test(ua)) return 'tablet';
