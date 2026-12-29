@@ -749,3 +749,15 @@ h1,h2,h3{overflow-wrap:break-word}
  .brand{flex:0 1 auto;min-width:0}
  .top .btn.small{flex:none}
 }
+
+/* v395 (29/12/2026): menu mobile aberto cortado no print do Jorge.
+   Causa: estilo inline cabecalho-fixo nas paginas forca
+   .nav{margin-left:20px!important;padding-left:0!important} em toda largura;
+   no celular o painel absoluto (left:0;right:0) deslocava 20px, deixava
+   faixa da pagina aparecendo a esquerda e itens colados na borda.
+   Correcao: no mobile painel encosta nas duas bordas, sem margem,
+   com respiro interno; itens com padding proprio. */
+@media(max-width:900px){
+ .top .nav{margin-left:0!important;margin-right:0!important;padding:16px 20px 22px!important;left:0;right:0;width:auto;max-width:100%;overflow:visible;align-items:stretch}
+ .top .nav a{padding:13px 14px!important;font-size:16px;justify-content:flex-start;text-align:left}
+}
