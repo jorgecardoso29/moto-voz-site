@@ -1,1 +1,60 @@
-{"atualizadoEm": "2026-12-30", "itens": [{"categoria": "mercado", "credito": "Foto: Rouv1505 · CC BY-SA 4.0", "data": "29/12/2026", "fonte": "MOTOO", "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Royal-Enfield-Himalayan-450.jpg/1280px-Royal-Enfield-Himalayan-450.jpg", "link": "https://www.motoo.com.br/royal-enfield-himalayan-450-8-mil-unidades-brasil-2026/", "resumo": "Até 29 de dezembro foram 8.012 unidades registradas, 19% acima de todo o ano de 2025 e acima da projeção da Royal Enfield.", "tipo": "noticia", "titulo": "Himalayan 450 passa de 8 mil emplacamentos no Brasil em 2026"}, {"categoria": "mercado", "credito": "Foto: Ganesh Mohan T · CC BY-SA 4.0", "data": "29/12/2026", "fonte": "MOTOO", "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Dominar_400.jpg/1280px-Dominar_400.jpg", "link": "https://www.motoo.com.br/bajaj-chega-a-24-lojas-no-nordeste-segunda-maior-concentracao-da-marca-no-brasil/", "resumo": "A nova unidade é a terceira da marca no Piauí e eleva a rede nacional para 86 lojas, com o Nordeste como segunda maior concentração do país.", "tipo": "noticia", "titulo": "Bajaj abre loja em Picos (PI) e chega a 24 concessionárias no Nordeste"}, {"categoria": "competicao", "credito": "Foto: Lukas Raich · CC BY-SA 4.0", "data": "29/12/2026", "fonte": "Grande Prêmio", "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/MotoGP_2026_Austria_Nr._63_Bagnaia_%282%29.jpg/1280px-MotoGP_2026_Austria_Nr._63_Bagnaia_%282%29.jpg", "link": "https://grandepremio.com/br/motogp/motogp-hoje-dovizioso-e-doohan-exaltam-marquez-aprilia-mira-recuperacao-de-bagnaia-e-mais/", "resumo": "Após duas temporadas difíceis na Ducati e o 9º lugar em 2026, o italiano será companheiro de Bezzecchi e prioridade da equipe.", "tipo": "noticia", "titulo": "Aprilia quer recuperar a confiança de Bagnaia na MotoGP em 2027"}, {"categoria": "lancamentos", "credito": "Foto: Honda · divulgação oficial", "data": "29/12/2026", "fonte": "MOTOO", "imagem": "https://delivery.contenthub.honda.com.au/api/public/content/1b652bbaf05747f6a459087a8851d34c?v=786fec74", "link": "https://www.motoo.com.br/honda-xr190ct-190-fazendeira-dois-pezinhos-trava-embreagem/", "resumo": "Vendida na Austrália para o trabalho rural, ela traz dois bagageiros, partida elétrica e a pedal e semelhanças com a XRE 190 brasileira.", "tipo": "noticia", "titulo": "Honda XR190CT, a 'fazendeira' de 190 cc, tem dois pezinhos e trava de embreagem"}, {"categoria": "parceiro", "credito": "", "data": "", "fonte": "Moto Voz Parceiros", "imagem": "", "link": "https://site.motovoz.com.br/parceiro.html", "resumo": "Espaço de parceiro no widget de notícias do Moto Voz.", "tipo": "publicidade", "titulo": "Sua loja, hotel ou restaurante aqui: anuncie para quem roda de moto"}]}
+{
+ "atualizadoEm": "2026-12-31",
+ "itens": [
+  {
+   "tipo": "noticia",
+   "categoria": "lancamentos",
+   "titulo": "Suzuki GSX-8T chega às lojas em janeiro por R$ 59.990",
+   "resumo": "A naked retrô de 83 cv, inspirada na clássica T500, começa a ser vendida no Brasil em janeiro de 2027 sem pré-venda, direto pela rede Suzuki.",
+   "fonte": "MOTOO",
+   "data": "30/12/2026",
+   "link": "https://www.motoo.com.br/suzuki-gsx-8t-chega-em-janeiro-de-2027-veja-quanto-vai-custar/",
+   "imagem": "https://www.globalsuzuki.com/motorcycle/smgs/products/2026gsx-8t/img/main_ph.jpg",
+   "credito": "Foto: Suzuki · divulgação oficial"
+  },
+  {
+   "tipo": "noticia",
+   "categoria": "lancamentos",
+   "titulo": "KTM 790 Duke de 105 cv chega ao Brasil no 1º semestre de 2027",
+   "resumo": "A naked bicilíndrica de 799 cm³ vem na linha 2027, com visual novo, freios WP e pneus Pirelli Diablo Rosso IV de fábrica.",
+   "fonte": "MOTOO",
+   "data": "30/12/2026",
+   "link": "https://www.motoo.com.br/ktm-790-duke-conheca-a-naked-que-chega-ao-brasil-em-2027/",
+   "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3c/KTM_790_Duke_2027_EICMA_2026.jpg",
+   "credito": "Foto: 802xr · CC BY 4.0"
+  },
+  {
+   "tipo": "noticia",
+   "categoria": "mercado",
+   "titulo": "BMW estuda nova monocilíndrica após aposentar a G 310 GS",
+   "resumo": "O CEO da BMW Motorrad Brasil confirmou estudos globais para voltar a ter uma moto de um cilindro, ainda sem definição nem prazo curto.",
+   "fonte": "MOTOO",
+   "data": "30/12/2026",
+   "link": "https://www.motoo.com.br/bmw-estuda-nova-monocilindrica-apos-aposentar-g-310-gs/",
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/BMW_G310_GS_2023-08.jpg/1280px-BMW_G310_GS_2023-08.jpg",
+   "credito": "Foto: Wikisympathisant · CC BY-SA 4.0"
+  },
+  {
+   "tipo": "noticia",
+   "categoria": "competicao",
+   "titulo": "Márquez fecha a era das 1000 cc na MotoGP como maior vencedor",
+   "resumo": "A temporada 2026 terminou com 326 quedas, 6,6% menos que em 2025, e a categoria volta em 29 de janeiro com o shakedown de Sepang.",
+   "fonte": "Grande Prêmio",
+   "data": "30/12/2026",
+   "link": "https://grandepremio.com/br/motogp/motogp-hoje-veterinario-e-preso-em-adelaide-marquez-domina-era-1000cc-e-fernandez-explica-escolha-da-ducati/",
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/MotoGP_2026_Austria_Nr._93_M%C3%A1rquez_%281%29.jpg/1280px-MotoGP_2026_Austria_Nr._93_M%C3%A1rquez_%281%29.jpg",
+   "credito": "Foto: Lukas Raich · CC BY-SA 4.0"
+  },
+  {
+   "tipo": "publicidade",
+   "categoria": "parceiro",
+   "titulo": "Sua loja, hotel ou restaurante aqui: anuncie para quem roda de moto",
+   "resumo": "Espaço de parceiro no widget de notícias do Moto Voz.",
+   "fonte": "Moto Voz Parceiros",
+   "data": "",
+   "link": "https://site.motovoz.com.br/parceiro.html",
+   "imagem": "",
+   "credito": ""
+  }
+ ]
+}
