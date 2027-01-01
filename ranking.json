@@ -44,6 +44,16 @@
   },
   {
    "position": 5,
+   "name": "Pinheiro Cachinho",
+   "uf": "RJ",
+   "photo": null,
+   "points": 110,
+   "km": 53.7,
+   "achievements": 1,
+   "medals": []
+  },
+  {
+   "position": 6,
    "name": "Katatal",
    "uf": "RJ",
    "photo": null,
@@ -53,7 +63,7 @@
    "medals": []
   },
   {
-   "position": 6,
+   "position": 7,
    "name": "Bigode",
    "uf": "RJ",
    "photo": null,
@@ -63,7 +73,7 @@
    "medals": []
   },
   {
-   "position": 7,
+   "position": 8,
    "name": "Gaucho",
    "uf": "RJ",
    "photo": null,
@@ -73,22 +83,12 @@
    "medals": []
   },
   {
-   "position": 8,
+   "position": 9,
    "name": "Gaucho",
    "uf": "RJ",
    "photo": null,
    "points": 100,
    "km": 13.9,
-   "achievements": 1,
-   "medals": []
-  },
-  {
-   "position": 9,
-   "name": "Pinheiro Cachinho",
-   "uf": "RJ",
-   "photo": null,
-   "points": 100,
-   "km": 11.8,
    "achievements": 1,
    "medals": []
   },
