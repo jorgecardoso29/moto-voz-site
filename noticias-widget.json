@@ -1,60 +1,60 @@
 {
- "atualizadoEm": "2026-12-31",
+ "atualizadoEm": "2027-01-01",
  "itens": [
   {
-   "tipo": "noticia",
-   "categoria": "lancamentos",
-   "titulo": "Suzuki GSX-8T chega às lojas em janeiro por R$ 59.990",
-   "resumo": "A naked retrô de 83 cv, inspirada na clássica T500, começa a ser vendida no Brasil em janeiro de 2027 sem pré-venda, direto pela rede Suzuki.",
-   "fonte": "MOTOO",
-   "data": "30/12/2026",
-   "link": "https://www.motoo.com.br/suzuki-gsx-8t-chega-em-janeiro-de-2027-veja-quanto-vai-custar/",
-   "imagem": "https://www.globalsuzuki.com/motorcycle/smgs/products/2026gsx-8t/img/main_ph.jpg",
-   "credito": "Foto: Suzuki · divulgação oficial"
-  },
-  {
-   "tipo": "noticia",
-   "categoria": "lancamentos",
-   "titulo": "KTM 790 Duke de 105 cv chega ao Brasil no 1º semestre de 2027",
-   "resumo": "A naked bicilíndrica de 799 cm³ vem na linha 2027, com visual novo, freios WP e pneus Pirelli Diablo Rosso IV de fábrica.",
-   "fonte": "MOTOO",
-   "data": "30/12/2026",
-   "link": "https://www.motoo.com.br/ktm-790-duke-conheca-a-naked-que-chega-ao-brasil-em-2027/",
-   "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3c/KTM_790_Duke_2027_EICMA_2026.jpg",
-   "credito": "Foto: 802xr · CC BY 4.0"
-  },
-  {
-   "tipo": "noticia",
    "categoria": "mercado",
-   "titulo": "BMW estuda nova monocilíndrica após aposentar a G 310 GS",
-   "resumo": "O CEO da BMW Motorrad Brasil confirmou estudos globais para voltar a ter uma moto de um cilindro, ainda sem definição nem prazo curto.",
+   "credito": "Foto: Rouv1505 · CC BY-SA 4.0",
+   "data": "31/12/2026",
    "fonte": "MOTOO",
-   "data": "30/12/2026",
-   "link": "https://www.motoo.com.br/bmw-estuda-nova-monocilindrica-apos-aposentar-g-310-gs/",
-   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/BMW_G310_GS_2023-08.jpg/1280px-BMW_G310_GS_2023-08.jpg",
-   "credito": "Foto: Wikisympathisant · CC BY-SA 4.0"
-  },
-  {
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Royal-Enfield-Himalayan-450.jpg/1280px-Royal-Enfield-Himalayan-450.jpg",
+   "link": "https://www.motoo.com.br/royal-enfield-fabrica-manaus-inauguracao-2027/",
+   "resumo": "As máquinas já chegaram e as contratações começaram; a marca quer assumir 100% da montagem das suas motos no Brasil.",
    "tipo": "noticia",
-   "categoria": "competicao",
-   "titulo": "Márquez fecha a era das 1000 cc na MotoGP como maior vencedor",
-   "resumo": "A temporada 2026 terminou com 326 quedas, 6,6% menos que em 2025, e a categoria volta em 29 de janeiro com o shakedown de Sepang.",
-   "fonte": "Grande Prêmio",
-   "data": "30/12/2026",
-   "link": "https://grandepremio.com/br/motogp/motogp-hoje-veterinario-e-preso-em-adelaide-marquez-domina-era-1000cc-e-fernandez-explica-escolha-da-ducati/",
-   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/MotoGP_2026_Austria_Nr._93_M%C3%A1rquez_%281%29.jpg/1280px-MotoGP_2026_Austria_Nr._93_M%C3%A1rquez_%281%29.jpg",
-   "credito": "Foto: Lukas Raich · CC BY-SA 4.0"
+   "titulo": "Royal Enfield prevê abrir fábrica própria em Manaus em meados de 2027"
   },
   {
-   "tipo": "publicidade",
+   "categoria": "lancamentos",
+   "credito": "Foto: Kawasaki · divulgação oficial",
+   "data": "31/12/2026",
+   "fonte": "MOTOO",
+   "imagem": "https://www.kawasaki-motors.co.nz/content/dam/products/pim/gallery/Resource_302199_23KV230A_343GN2ALSCOOD_A.jpg/_jcr_content/renditions/cq5dam.web.1280.1280.png",
+   "link": "https://www.motoo.com.br/kawasaki-230-cc-2027-roca-abrir-porteira-stockman/",
+   "resumo": "Parente da KLX 230 vendida no Brasil, a moto de trabalho tem dois pezinhos, bagageiros e trava de embreagem.",
+   "tipo": "noticia",
+   "titulo": "Kawasaki Stockman 230 2027 é feita para a roça, até para abrir porteira"
+  },
+  {
+   "categoria": "lancamentos",
+   "credito": "Foto: Italjet · divulgação oficial",
+   "data": "30/12/2026",
+   "fonte": "MOTOO",
+   "imagem": "https://cdn.shopify.com/s/files/1/0817/0032/3676/files/Roadster_Rosso_Bologna.png?v=1794566246&width=1280",
+   "link": "https://www.motoo.com.br/essa-scooter-carrega-um-motor-de-42-cv-e-equipamentos-de-moto-grande/",
+   "resumo": "A versão de série abre pré-pedidos na Itália por 7.995 euros, com freios Brembo e suspensão Marzocchi.",
+   "tipo": "noticia",
+   "titulo": "Italjet Roadster 400: scooter de 42 cv com equipamentos de moto grande"
+  },
+  {
+   "categoria": "lancamentos",
+   "credito": "Foto: AlbertoSossella · CC BY-SA 4.0",
+   "data": "30/12/2026",
+   "fonte": "MOTOO",
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/HAYABUSA_2021_limited.jpg/1280px-HAYABUSA_2021_limited.jpg",
+   "link": "https://www.motoo.com.br/suzuki-hayabusa-188-cv-street-fighter-compradores-sorteio/",
+   "resumo": "A edição Tuned by JURI terá só 30 unidades no Japão, com inscrições a partir de 15 de fevereiro de 2027.",
+   "tipo": "noticia",
+   "titulo": "Hayabusa 'Street Fighter' de 188 cv terá compradores definidos por sorteio"
+  },
+  {
    "categoria": "parceiro",
-   "titulo": "Sua loja, hotel ou restaurante aqui: anuncie para quem roda de moto",
-   "resumo": "Espaço de parceiro no widget de notícias do Moto Voz.",
-   "fonte": "Moto Voz Parceiros",
+   "credito": "",
    "data": "",
-   "link": "https://site.motovoz.com.br/parceiro.html",
+   "fonte": "Moto Voz Parceiros",
    "imagem": "",
-   "credito": ""
+   "link": "https://site.motovoz.com.br/parceiro.html",
+   "resumo": "Espaço de parceiro no widget de notícias do Moto Voz.",
+   "tipo": "publicidade",
+   "titulo": "Sua loja, hotel ou restaurante aqui: anuncie para quem roda de moto"
   }
  ]
 }
