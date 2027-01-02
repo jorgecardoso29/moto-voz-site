@@ -1,49 +1,49 @@
 {
- "atualizadoEm": "2027-01-01",
+ "atualizadoEm": "2027-01-02",
  "itens": [
   {
+   "categoria": "lancamentos",
+   "credito": "Foto: Chanokchon · CC BY-SA 4.0",
+   "data": "01/01/2027",
+   "fonte": "MOTOO",
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2023_Honda_Super_Cub_110.jpg/1280px-2023_Honda_Super_Cub_110.jpg",
+   "link": "https://www.motoo.com.br/prima-biz-honda-110-cc-67-km-l-batente/",
+   "resumo": "Feita para entregas no Japão, a Super Cub 110 Pro tem cestão dianteiro, bagageiro ampliado, trava de freio e consumo declarado de 67,4 km/l.",
+   "tipo": "noticia",
+   "titulo": "Honda Super Cub 110 Pro, 'prima da Biz', faz mais de 67 km/l no batente"
+  },
+  {
    "categoria": "mercado",
-   "credito": "Foto: Rouv1505 · CC BY-SA 4.0",
-   "data": "31/12/2026",
+   "credito": "Foto: Pintu dasaundhi · CC BY-SA 4.0",
+   "data": "01/01/2027",
    "fonte": "MOTOO",
-   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Royal-Enfield-Himalayan-450.jpg/1280px-Royal-Enfield-Himalayan-450.jpg",
-   "link": "https://www.motoo.com.br/royal-enfield-fabrica-manaus-inauguracao-2027/",
-   "resumo": "As máquinas já chegaram e as contratações começaram; a marca quer assumir 100% da montagem das suas motos no Brasil.",
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Hunter_350_side_view_India_Model.png/1280px-Hunter_350_side_view_India_Model.png",
+   "link": "https://www.motoo.com.br/royal-enfield-vende-quase-5-mil-motos-por-dia-recorde-historico/",
+   "resumo": "Foram 151.474 motos vendidas no mundo em dezembro, alta de 46%, com os modelos acima de 350 cc quase dobrando no período.",
    "tipo": "noticia",
-   "titulo": "Royal Enfield prevê abrir fábrica própria em Manaus em meados de 2027"
+   "titulo": "Royal Enfield bate recorde e vende quase 5 mil motos por dia"
   },
   {
-   "categoria": "lancamentos",
-   "credito": "Foto: Kawasaki · divulgação oficial",
-   "data": "31/12/2026",
-   "fonte": "MOTOO",
-   "imagem": "https://www.kawasaki-motors.co.nz/content/dam/products/pim/gallery/Resource_302199_23KV230A_343GN2ALSCOOD_A.jpg/_jcr_content/renditions/cq5dam.web.1280.1280.png",
-   "link": "https://www.motoo.com.br/kawasaki-230-cc-2027-roca-abrir-porteira-stockman/",
-   "resumo": "Parente da KLX 230 vendida no Brasil, a moto de trabalho tem dois pezinhos, bagageiros e trava de embreagem.",
+   "categoria": "competicao",
+   "credito": "Foto: Liauzh · CC BY-SA 4.0",
+   "data": "01/01/2027",
+   "fonte": "Grande Prêmio",
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/MotoGP_2025_Malaysian_Grand_Prix_-_Monster_Energy_Yamaha_-_Fabio_Quartararo.jpg/1280px-MotoGP_2025_Malaysian_Grand_Prix_-_Monster_Energy_Yamaha_-_Fabio_Quartararo.jpg",
+   "link": "https://grandepremio.com/br/motogp/honda-agenda-para-jacarta-lancamento-das-motos-de-quartararo-e-moreira-para-motogp-2027/",
+   "resumo": "As motos de 850 cc de Diogo Moreira e Fabio Quartararo serão apresentadas em 27 de janeiro, em Jacarta, na Indonésia.",
    "tipo": "noticia",
-   "titulo": "Kawasaki Stockman 230 2027 é feita para a roça, até para abrir porteira"
+   "titulo": "Honda marca para Jacarta o lançamento das motos de Quartararo e Moreira"
   },
   {
-   "categoria": "lancamentos",
-   "credito": "Foto: Italjet · divulgação oficial",
-   "data": "30/12/2026",
+   "categoria": "mercado",
+   "credito": "Foto: AVMOTO · CC BY-SA 4.0",
+   "data": "01/01/2027",
    "fonte": "MOTOO",
-   "imagem": "https://cdn.shopify.com/s/files/1/0817/0032/3676/files/Roadster_Rosso_Bologna.png?v=1794566246&width=1280",
-   "link": "https://www.motoo.com.br/essa-scooter-carrega-um-motor-de-42-cv-e-equipamentos-de-moto-grande/",
-   "resumo": "A versão de série abre pré-pedidos na Itália por 7.995 euros, com freios Brembo e suspensão Marzocchi.",
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Fantic_Caballero_700_2025.jpg/1280px-Fantic_Caballero_700_2025.jpg",
+   "link": "https://www.motoo.com.br/fabricante-motores-yamaha-minarelli-fusao-fantic/",
+   "resumo": "Aos 75 anos, a fabricante italiana de motores forma uma única empresa com a Fantic, após reestruturação e aporte de 20 milhões de euros.",
    "tipo": "noticia",
-   "titulo": "Italjet Roadster 400: scooter de 42 cv com equipamentos de moto grande"
-  },
-  {
-   "categoria": "lancamentos",
-   "credito": "Foto: AlbertoSossella · CC BY-SA 4.0",
-   "data": "30/12/2026",
-   "fonte": "MOTOO",
-   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/HAYABUSA_2021_limited.jpg/1280px-HAYABUSA_2021_limited.jpg",
-   "link": "https://www.motoo.com.br/suzuki-hayabusa-188-cv-street-fighter-compradores-sorteio/",
-   "resumo": "A edição Tuned by JURI terá só 30 unidades no Japão, com inscrições a partir de 15 de fevereiro de 2027.",
-   "tipo": "noticia",
-   "titulo": "Hayabusa 'Street Fighter' de 188 cv terá compradores definidos por sorteio"
+   "titulo": "Minarelli, que já foi da Yamaha, se funde com a italiana Fantic"
   },
   {
    "categoria": "parceiro",
